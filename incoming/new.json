@@ -1,0 +1,58 @@
+[
+  {
+    "date": "2026-11-16",
+    "sourceDate": "2026-11-16",
+    "company": "Martin Audio",
+    "brand": "Martin Audio",
+    "productName": "Wavefront Precision WPC·WPS (Cardiff Students' Union)",
+    "type": "행사",
+    "summary": "SWG Events가 영국 카디프 학생회관의 두 공연장 Great Hall과 Y Plas 음향을 Martin Audio Wavefront Precision 시스템으로 업그레이드했습니다. Great Hall 주 어레이는 기존 WPS에서 대형 WPC로 교체해 측당 6개씩 설치했고, FlexPoint FP15 아웃필을 새로 달고 기존 SX218 서브우퍼 8대는 유지했습니다. Y Plas는 기존 W8LM을 Great Hall에서 옮긴 WPS로 교체했습니다.",
+    "link": "https://martin-audio.com/news/press-release/swg-events-brings-martin-audio-wavefront-precision-upgrades-to-cardiff-students-union-venues",
+    "evidence": "Cardiff Students’ Union is set to welcome students for the new academic year with major audio upgrades across two of its flagship venues: The Great Hall and Y Plas.",
+    "status": "published",
+    "isDomestic": false,
+    "category": "프로오디오"
+  },
+  {
+    "date": "2026-11-24",
+    "sourceDate": "2026-11-24",
+    "company": "AVNetwork",
+    "brand": "Sennheiser",
+    "productName": "On Audio: Sennheiser",
+    "type": "업데이트",
+    "summary": "젠하이저의 옌스 필츠 스펙트럼·이노베이션 매니저가 AVNetwork 인터뷰에서 무선 오디오 동향을 설명했습니다. 벽과 천장에 설치하는 다중 캡슐 디바이스와 빔포밍 신호 처리를 결합한 콘택트리스 오디오가 기업, 고등교육, 라이브 행사 시장을 바꾸고 있다고 밝혔습니다. WMAS 규제 체계와 DECT NR+ 같은 새 기술, 오디오 오버 IP 표준 인터페이스 확대가 차세대 디바이스를 좌우할 것이라고 전했습니다.",
+    "link": "https://www.avnetwork.com/news/on-audio-sennheiser",
+    "evidence": "Jens Pilz, Spectrum and Innovation Manager at Sennheiser, shares insights and trends on audio developments for enterprise, higher ed, live events, and similar markets.",
+    "status": "published",
+    "isDomestic": false,
+    "category": "프로오디오"
+  },
+  {
+    "date": "2026-11-27",
+    "sourceDate": "2026-11-27",
+    "company": "AVNetwork",
+    "brand": "Legrand",
+    "productName": "On Audio: Legrand Integrated AV",
+    "type": "업데이트",
+    "summary": "르그랑 통합 AV의 알리사 아드나니 수석 제품 매니저가 AVNetwork 인터뷰에서 음향 처리가 회의실 리프레시에서 사후 고려 사항에서 표준 범위로 이동하고 있다고 설명했습니다. 벽 타일과 천장 타일이 잔향을 측정 가능한 수준으로 줄여 음성 명료도를 높인다고 밝혔습니다. TruTile과 Nivo를 함께 쓰면 여러 표면에서 소리를 흡수하도록 설계할 수 있다고 전했습니다.",
+    "link": "https://www.avnetwork.com/news/on-audio-legrand-integrated-av",
+    "evidence": "Alyssa Adnani, Senior Product Manager, Power and Furniture at Legrand Integrated AV, shares insights and trends on audio developments for enterprise, higher ed, live events, and similar markets.",
+    "status": "published",
+    "isDomestic": false,
+    "category": "프로오디오"
+  },
+  {
+    "date": "2026-11-18",
+    "sourceDate": "2026-11-18",
+    "company": "다산SR",
+    "brand": "Yamaha",
+    "productName": "DM5 시리즈 온라인 강좌",
+    "type": "행사",
+    "summary": "다산에스알이 야마하 온라인 교육 플랫폼 Audioversity Online의 DM5 시리즈 강좌 2개를 소개했습니다. DM5 Series – Getting Started는 처음 DM5를 다루는 사용자를 위한 기본 조작 강좌이고, DM5 Series – Features & Workflows는 DM5 기능을 현장 작업에 적용하는 방법을 다룹니다. Glass Keys, User Defined 컨트롤, Dante, Premium Rack을 살펴볼 수 있습니다.",
+    "link": "https://blog.naver.com/dasansr/224481779236",
+    "evidence": "야마하의 공식 온라인 교육 플랫폼 Audioversity Online에서 DM5와 DM5 Compact를 살펴볼 수 있는 두 강좌를 소개합니다.",
+    "status": "published",
+    "isDomestic": true,
+    "category": "프로오디오"
+  }
+]
