@@ -1,0 +1,72 @@
+[
+ {
+  "brand": "Audient",
+  "category": "프로오디오",
+  "company": "ProSoundWeb",
+  "date": "2026-11-24",
+  "evidence": "The Ambisonics research studio uses ORIA to drive a 16-loudspeaker Genelec 8010A array, eliminating the need for additional signal switchers or complicated routing.",
+  "isDomestic": false,
+  "link": "https://www.prosoundweb.com/audient-at-the-heart-of-new-studios-at-the-glasgow-school-of-art-in-scotland/",
+  "productName": "ORIA, Genelec 8010A 어레이",
+  "sourceDate": "2026-11-24",
+  "status": "published",
+  "summary": "글래스고 예술대학교가 새 중앙 오디오 제작 시설에 오디언트 ORIA 오디오 인터페이스와 모니터 컨트롤러를 도입했습니다. 앰비소닉스 연구 스튜디오는 ORIA로 지니렉 8010A 스피커 16대를 구동하며, 별도 신호 전환기 없이 라우팅합니다. 5.1 서라운드와 돌비 애트모스, 앰비소닉스 믹싱 스위트가 단테 네트워크로 연결됐습니다.",
+  "type": "행사"
+ },
+ {
+  "brand": "HK Audio",
+  "category": "기타",
+  "company": "ProSoundWeb",
+  "date": "2026-11-25",
+  "evidence": "has appointed Isabelle Wear as head of sales EMEA, effective December 1, expanding her responsibilities to include Europe alongside her existing international territories.",
+  "isDomestic": false,
+  "link": "https://www.prosoundweb.com/hk-audio-names-isabelle-wear-as-head-of-sales-emea/",
+  "productName": "Isabelle Wear EMEA 영업 총괄 임명",
+  "sourceDate": "2026-11-25",
+  "status": "published",
+  "summary": "HK오디오가 이자벨 웨어를 EMEA 영업 총괄로 임명했습니다. 12월 1일부터 유럽을 맡아 기존 중동·아프리카와 아시아태평양 지역까지 책임집니다. 웨어는 2025년 11월 신흥시장 영업 총괄로 입사해 중동·아프리카 사업을 이끌었고, 이후 아시아태평양까지 맡았습니다. HK오디오는 웨어의 업계 지식과 인맥이 이번 승진의 배경이라고 밝혔습니다.",
+  "type": "행사"
+ },
+ {
+  "brand": "Genelec",
+  "category": "기타",
+  "company": "ProSoundWeb",
+  "date": "2026-11-25",
+  "evidence": "has appointed Gilles Pétrotey and Nicolas Cherencq to its Western Europe team, where they will focus on sales and customer support in French-speaking markets.",
+  "isDomestic": false,
+  "link": "https://www.prosoundweb.com/genelec-adds-sales-support-staff-in-western-europe/",
+  "productName": "Gilles Pétrotey·Nicolas Cherencq 서유럽팀 합류",
+  "sourceDate": "2026-11-25",
+  "status": "published",
+  "summary": "지니렉이 서유럽팀에 질 페트로테와 니콜라 셰렝크를 영입해 프랑스어권 시장의 영업과 고객 지원을 맡깁니다. 페트로테는 프랑스·벨기에 사업을 총괄하는 서유럽 영업 매니저로, 오디오테크니카 프랑스에서 지니렉 브랜드 매니저를 지냈습니다. 셰렝크는 덴마크에 거주하며 다이나디오와 TC그룹에서 25년 넘게 일했고, 영어·프랑스어·스페인어·덴마크어를 구사합니다.",
+  "type": "행사"
+ },
+ {
+  "brand": "Sound Radix",
+  "category": "레코딩소프트웨어",
+  "company": "ProSoundWeb",
+  "date": "2026-11-25",
+  "evidence": "New plugins include POWAIR 2, MuteØmatic Studio and Radical1; the seven-plugin bundle also offers Auto-Align 2, Drum Leveler, SurferEQ 2 and Pi.",
+  "isDomestic": false,
+  "link": "https://www.prosoundweb.com/sound-radix-updates-radical-bundle-5-offering-three-new-plugins/",
+  "productName": "Radical Bundle 5",
+  "sourceDate": "2026-11-25",
+  "status": "published",
+  "summary": "사운드 래딕스가 래디컬 번들 5를 내놨습니다. 새로 들어간 파우에어 2는 트루피크 리미터와 델타 덕 기능을 갖춘 라우드니스 프로세서이고, 뮤트오매틱 스튜디오는 DAW 기반 토크백·큐 시스템입니다. 래디컬1은 수만 개 오실레이터를 실시간으로 돌리는 애디티브 신시사이저입니다. 번들은 기존 오토얼라인 2와 드럼 레벨러, 서퍼EQ 2, 파이를 포함해 모두 7개 플러그인으로 구성됩니다.",
+  "type": "신제품"
+ },
+ {
+  "brand": "fedDSP",
+  "category": "레코딩소프트웨어",
+  "company": "Sound on Sound",
+  "date": "2026-11-29",
+  "evidence": "Said to be “the easiest way to turn your sound all the way to 11”, fedDSP’s latest release brings together compression, transformer-style saturation and tone shaping in a simple plug-in.",
+  "isDomestic": false,
+  "link": "https://www.soundonsound.com/news/boroz-free-plug-feddsp",
+  "productName": "Boroz",
+  "sourceDate": "2026-11-29",
+  "status": "published",
+  "summary": "fedDSP가 무료 플러그인 보로즈를 출시했습니다. 컴프레션과 트랜스포머 방식 새추레이션, 톤 셰이핑을 하나로 묶어 패럴렐 버스 처리에 쓰기 쉽게 만들었습니다. 슬램과 애티튜드, 스컬프트 세 단계로 구성되고 믹스 조절과 입출력 필터, 출력 리미터를 갖췄습니다. 윈도우와 맥에서 VST3·AU·AAX로 쓸 수 있고, 무료로 내려받을 수 있습니다.",
+  "type": "신제품"
+ }
+]
