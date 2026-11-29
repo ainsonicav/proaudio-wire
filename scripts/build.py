@@ -331,6 +331,13 @@ def product_key(item):
     return re.sub(r"\s+", " ", raw).strip()[:48]
 
 
+def product_tokens(item):
+    """브랜드+제품명 토큰 집합. 표기가 조금 달라도 같은 제품을 잡기 위한 보조 키."""
+    raw = f"{item.get('productName') or ''}".lower()
+    raw = re.sub(r"[^0-9a-z가-힣]+", " ", raw)
+    return {w for w in raw.split() if len(w) >= 2}
+
+
 def add(items, path):
     """새 항목 파일을 id 붙여 맨 앞에 넣음. 이미 있는 원문 링크·같은 제품 기사는 건너뜀."""
     new = json.loads(Path(path).read_text(encoding="utf-8"))
@@ -340,6 +347,7 @@ def add(items, path):
     # 같은 브랜드+제품명이 14일 안에 이미 게시돼 있으면 중복으로 봅니다(발행 주체가 둘일 때
     # 서로의 게시 이력을 몰라 같은 제품을 두 번 올리는 일이 있었다, 2026-11-28).
     recent_keys = {}
+    recent_brands = []  # (브랜드, 토큰집합, 날짜) — 표기가 달라도 같은 제품을 잡기 위함
     for i in items:
         if i.get("status") == "hidden":
             continue
@@ -347,6 +355,9 @@ def add(items, path):
         d = str(i.get("date") or "")
         if k and (k not in recent_keys or d > recent_keys[k]):
             recent_keys[k] = d
+        toks = product_tokens(i)
+        if toks and i.get("brand"):
+            recent_brands.append((str(i["brand"]).strip().lower(), toks, d))
     nums = [int(i["id"].split("-")[-1]) for i in items if i["id"].split("-")[-1].isdigit()]
     n = max(nums, default=0)
     fresh = []
@@ -364,6 +375,23 @@ def add(items, path):
                 gap = 99
             if gap <= 14:
                 print(f"  건너뜀(같은 제품이 {prev}에 이미 게시됨): {it.get('brand')} — {it.get('productName')}")
+                continue
+        # 표기만 다른 같은 제품: 같은 브랜드 + 제품명 토큰 2개 이상 겹치면 중복으로 본다.
+        toks = product_tokens(it)
+        brand_l = str(it.get("brand") or "").strip().lower()
+        if toks and brand_l:
+            for b_l, b_toks, b_date in recent_brands:
+                if b_l != brand_l or not b_date:
+                    continue
+                try:
+                    gap = abs((_parse_ymd(it.get("date")) - _parse_ymd(b_date)).days)
+                except (TypeError, AttributeError):
+                    continue
+                if gap <= 30 and len(toks & b_toks) >= 2:
+                    print(f"  건너뜀(같은 제품으로 보임, {b_date} 기사와 토큰 중복): {it.get('brand')} — {it.get('productName')}")
+                    toks = set()
+                    break
+            if not toks:
                 continue
         recent_keys[k] = str(it.get("date") or "")
         it.setdefault("status", "published")

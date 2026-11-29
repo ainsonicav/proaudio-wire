@@ -165,6 +165,16 @@ class AddDedupTests(unittest.TestCase):
         self.assertEqual(len(errs), 1)
         self.assertIn("addedDate", errs[0])
 
+    def test_skips_same_product_with_different_wording(self):
+        """제품명 표기가 달라도(구분자·수식어) 같은 브랜드에서 토큰이 겹치면 중복으로 건너뛴다."""
+        existing = [{**make_item(link="https://prosoundweb.com/a", date="2026-11-16", sourceDate="2026-11-16", brand="Martin Audio", productName="WPC, WPS, FlexPoint"), "id": "news-337"}]
+        incoming_path = _write_incoming([make_item(link="https://martin-audio.com/b", date="2026-11-16", sourceDate="2026-11-16", brand="Martin Audio", productName="WPC WPS Cardiff Students Union")])
+        try:
+            merged, fresh = build.add(existing, incoming_path)
+        finally:
+            os.unlink(incoming_path)
+        self.assertEqual(fresh, [])
+
     def test_skips_same_product_from_other_source(self):
         """같은 브랜드+제품명이 14일 안에 있으면, 링크가 달라도 중복으로 건너뛴다."""
         existing = [{**make_item(link="https://example.com/a", date="2026-11-24", sourceDate="2026-11-24"), "id": "news-7"}]

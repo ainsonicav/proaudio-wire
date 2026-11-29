@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-28T23:46:39Z",
+  "generated_at": "2026-11-29T00:17:53Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 35,
-    "month": 171,
-    "total": 431
+    "week": 32,
+    "month": 158,
+    "total": 427
   },
   "top_brands_week": [
     {
@@ -27,58 +27,58 @@
       "count": 2
     },
     {
-      "brand": "Legrand",
+      "brand": "Audient",
       "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 17,
-      "pct": 49
+      "count": 15,
+      "pct": 47
     },
     {
       "category": "컨슈머오디오",
       "count": 7,
-      "pct": 20
+      "pct": 22
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 6,
-      "pct": 17
+      "count": 5,
+      "pct": 16
     },
     {
       "category": "기타",
       "count": 5,
-      "pct": 14
+      "pct": 16
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 121,
-      "pct": 71
+      "count": 110,
+      "pct": 70
     },
     {
       "category": "컨슈머오디오",
       "count": 11,
-      "pct": 6
+      "pct": 7
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 28,
-      "pct": 16
+      "count": 27,
+      "pct": 17
     },
     {
       "category": "기타",
-      "count": 11,
+      "count": 10,
       "pct": 6
     }
   ],
   "latency_hours_month": {
     "median": 24.0,
-    "p90": 192.0,
-    "sample": 171
+    "p90": 144.0,
+    "sample": 158
   },
   "source_health": [
     {
@@ -93,7 +93,7 @@
     },
     {
       "host": "blog.naver.com",
-      "items": 26,
+      "items": 25,
       "last": "2026-11-26"
     },
     {
@@ -108,18 +108,18 @@
     },
     {
       "host": "martin-audio.com",
-      "items": 11,
+      "items": 10,
       "last": "2026-11-25"
-    },
-    {
-      "host": "avnetwork.com",
-      "items": 9,
-      "last": "2026-11-27"
     },
     {
       "host": "soundcat.co.kr",
       "items": 9,
       "last": "2026-11-27"
+    },
+    {
+      "host": "avnetwork.com",
+      "items": 7,
+      "last": "2026-11-25"
     },
     {
       "host": "ikmultimedia.com",
