@@ -1,19 +1,15 @@
 {
-  "generated_at": "2026-11-29T23:35:44Z",
+  "generated_at": "2026-11-30T04:21:29Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 37,
+    "week": 34,
     "month": 163,
     "total": 432
   },
   "top_brands_week": [
-    {
-      "brand": "qdc",
-      "count": 3
-    },
     {
       "brand": "Audient",
       "count": 2
@@ -23,34 +19,38 @@
       "count": 2
     },
     {
-      "brand": "K-array",
+      "brand": "qdc",
       "count": 2
     },
     {
-      "brand": "Martin Audio",
-      "count": 2
+      "brand": "fedDSP",
+      "count": 1
+    },
+    {
+      "brand": "HK Audio",
+      "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 16,
-      "pct": 43
+      "count": 14,
+      "pct": 41
     },
     {
       "category": "컨슈머오디오",
-      "count": 7,
-      "pct": 19
+      "count": 6,
+      "pct": 18
     },
     {
       "category": "레코딩소프트웨어",
       "count": 7,
-      "pct": 19
+      "pct": 21
     },
     {
       "category": "기타",
       "count": 7,
-      "pct": 19
+      "pct": 21
     }
   ],
   "category_ratio_month": [
