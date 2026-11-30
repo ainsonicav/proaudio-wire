@@ -6,7 +6,57 @@
     <atom:link href="https://news.ainsonic.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>국내외 프로오디오 신제품, 펌웨어 업데이트, 공식 런칭 실시간 소식 피드</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+
+    <item>
+      <title>[업데이트] Novation - Launch Control XL Mk3, Audient iD2+·iD4+, Expressive E Osmose CE</title>
+      <link>https://news.ainsonic.com/n/news-442.html</link>
+      <description>MusicTech가 뽑은 2026년 스튜디오 장비에 노베이션 Launch Control XL Mk3, 오디언트 iD2+·iD4+, Expressive E Osmose CE가 선정됐다. Launch Control XL Mk3는 여러 DAW 지원과 USB-C·5핀 MIDI 3포트를, iD 시리즈는 클래스 A 프리앰프와 Analogue Tone Suite·RoomTune을, Osmose CE는 개별 피치 벤드와 다성 애프터터치를 강점으로 꼽혔다.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-442</guid>
+      <category>업데이트</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[업데이트] ADAM Audio - Addictive Drums 2 Studio Rock Kit (TheCollective 무료 제공)</title>
+      <link>https://news.ainsonic.com/n/news-443.html</link>
+      <description>ADAM Audio 사용자 플랫폼 TheCollective를 통해 XLN Audio의 Addictive Drums 2 Studio Rock Drum Kit를 ADAM Audio 제품 소유자에게 무료로 제공한다. Tama Starclassic·Pearl Masterworks 킥과 Ferrone 스네어, Paiste·Sabian 심벌로 구성됐고 수천 개 리듬 비트와 믹스 레디 프리셋, DAW 템포 동기화를 지원한다. VST·VST3·AU·AAX와 스탠드얼론을 지원한다.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-443</guid>
+      <category>업데이트</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[업데이트] SCN - SCN Top 50 Systems Integrators 2026</title>
+      <link>https://news.ainsonic.com/n/news-444.html</link>
+      <description>상업용 AV 설치 매출이 2025년 81억6천만 달러에서 2026년 90억5천만 달러로, 총매출은 148억 달러에서 164억 달러로 각각 약 10% 성장할 전망이다. 1위는 AVI-SPL, 2위는 EOS IT Solutions, 3위는 Diversified 순이다. 올해 처음 집계한 관리형 서비스 매출은 Top 50 합계 16억6천만 달러로 시스템 매출의 약 18.4%를 차지했다.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-444</guid>
+      <category>업데이트</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[업데이트] Diversified - Pro AV Newsmakers: Diversified CFO 외 인사 소식</title>
+      <link>https://news.ainsonic.com/n/news-445.html</link>
+      <description>Diversified가 Mark Pritchard를 새 CFO로 임명했고, Adder Technology는 Nick Singh를 CTO로, Genelec은 Gilles Pétrotey와 Nicolas Cherencq를 서유럽 팀에 합류시켰다. AIMS·VSF·EBU는 2027년 1월 18~22일 제네바에서 IPMX 테스트·인증 행사를 열고, ZoomISO Cloud가 Grass Valley AMPP에서 네이티브로 실행된다.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-445</guid>
+      <category>업데이트</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[업데이트] Universal Audio - Paradise Guitar Studio 2</title>
+      <link>https://news.ainsonic.com/n/news-446.html</link>
+      <description>Universal Audio가 기타 톤 라이브러리 Paradise Guitar Studio 2를 내놨다. Beast '83, ANTI 1992, Knuckles '92 등 앰프 3종을 추가해 총 15개 앰프, 50개 이상 마이크·캐비닛 조합, 30개 이상 이펙트를 담았고 프리셋 약 200개가 늘었다. 아티스트·톤 설명으로 검색하는 기능과 베이스용 1x15·2x15 캐비닛도 더했다. 12월 31일까지 출시 특가로 판매한다.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-446</guid>
+      <category>업데이트</category>
+      <category>레코딩소프트웨어</category>
+    </item>
 
     <item>
       <title>[신제품] fedDSP - Boroz</title>
@@ -355,56 +405,6 @@
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">news-388</guid>
       <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] Martin Audio - TORUS, SX218, FlexPoint FP15</title>
-      <link>https://news.ainsonic.com/n/news-386.html</link>
-      <description>네덜란드 로테르담에서 1981년 문을 연 록·메탈 공연장 바로크(Baroeg)가 2024년 4월부터 진행한 대규모 보수를 마치고 Martin Audio TORUS 시스템으로 다시 열었습니다. 깊이 16m 규모의 홀에 TORUS 인클로저 4발을 한 조로 한 행을 좌우 수평으로 배치하고, 18인치 서브우퍼 SX218 4대와 무대 아래 FlexPoint FP15 2대를 더했습니다. 발코니 딜레이는 FlexPoint 12 3대, 무대 모니터는 XE300 8대와 드럼용 SXP118 1대가 맡고, 메인·딜레이·모니터 구동은 iKON 앰프 6대로 구성됐습니다. 설계는 네덜란드 유통사 Ampco Flashlight가 DISPLAY 3 예측으로 진행했습니다.</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-386</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] qdc - FSF Blink Bound BD01</title>
-      <link>https://news.ainsonic.com/n/news-387.html</link>
-      <description>qdc가 게이밍 시장을 겨냥해 만든 서브 브랜드 FSF(Fire So Fast)의 첫 제품 Blink Bound BD01이 일본에서 먼저 출시됐습니다. 2026년 8월 8일 발매됐고 일본 희망소매가는 세금 포함 16,500엔입니다. 새로 개발한 10mm 풀레인지 다이내믹 드라이버(재생 대역 10Hz~30kHz)를 쓰고 USB-C(UAC 2.0, 최대 384kHz/32bit PCM)로 직결하며, 본체 물리 스위치로 e스포츠 모드와 ACG 뮤직 모드를 전환합니다. PC 브라우저용 FSF Audio Tuning에서 게임별 EQ 프리셋을 적용하면 설정이 이어폰 내 DSP에 저장되고, 마이크는 Goertek MEMS가 들어갔습니다. 케이블은 120cm 일체형입니다.</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-387</guid>
-      <category>신제품</category>
-      <category>컨슈머오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] 13X Audio; Audiolatry; Phil Speiser - LOFT, UZAT, THE_PITCH 2 MINI</title>
-      <link>https://news.ainsonic.com/n/news-385.html</link>
-      <description>무료 플러그인 3종이 소개됐습니다. 13X Audio의 리버브 LOFT는 빈티지 디지털 리버브 엔진에 리버브 테일을 비트 그리드 위에 직접 그리는 기능을 갖췄습니다. Audiolatry의 로파이 멀티이펙트 UZAT은 다섯 모듈로 낡은 녹음 같은 질감을 더합니다. Phil Speiser의 피치 보정 플러그인 THE_PITCH 2 MINI는 키·스케일 자동 감지와 3가지 지연 모드를 제공합니다. 세 플러그인 모두 macOS와 Windows에서 무료로 쓸 수 있습니다.</description>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-385</guid>
-      <category>신제품</category>
-      <category>레코딩소프트웨어</category>
-    </item>
-
-    <item>
-      <title>[신제품] Neve - Neve Elements (88R EQ, 88R Dynamics, 1084 EQ), 8424E</title>
-      <link>https://news.ainsonic.com/n/news-374.html</link>
-      <description>Neve가 소프트웨어로 제어하는 아날로그 프로세서 라인업 Neve Elements와 리셋 가능한 24채널 콘솔 8424E를 발표했습니다. Elements는 88R EQ, 88R 다이나믹스, 1084 EQ 세 종류로 각 2U 유닛에 8채널을 담았고, DAW 플러그인과 앱으로 제어하며 설정을 저장하고 호출할 수 있습니다. 8424E는 마리네어 트랜스포머 믹스 버스를 쓰며 2027년 1분기 출하 예정이고, Elements 88R EQ는 4,895달러부터 시작합니다.</description>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-374</guid>
-      <category>신제품</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] IK Multimedia - ARC Studio+</title>
-      <link>https://news.ainsonic.com/n/news-375.html</link>
-      <description>IK Multimedia가 하드웨어 룸 보정 시스템 ARC Studio+를 출시했습니다. 측정 마이크를 본체에 직접 연결하면 컴퓨터 없이 버튼 하나로 1포인트·3포인트 보정을 할 수 있고, 서브우퍼의 크로스오버·레벨·위상을 자동으로 맞춰줍니다. USB-C 디지털 오디오와 광 S/PDIF 입출력을 갖춰 순수 디지털 경로를 유지하며 동적 범위는 120dB(A)입니다. 출하 중이며 출시 특가는 399.99달러입니다.</description>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-375</guid>
-      <category>신제품</category>
       <category>프로오디오</category>
     </item>
 
