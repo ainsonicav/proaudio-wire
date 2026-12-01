@@ -13,7 +13,8 @@
     "summary": "라이브 공연용 플러그인 호스트 겸 셋리스트 관리 프로그램 StageBox가 버전 2로 올라갔다. 오디오 입력과 오디오 트랙 재생, PDF 뷰어, 개선된 MIDI 라우팅과 MIDI 클럭, 악기 2종과 샘플러를 포함한 StageBox 플러그인 모음을 새로 담았다. 가격은 99달러이고 버전 1 사용자는 무료로 업그레이드할 수 있으며 기존에 만든 셋리스트 파일을 그대로 불러온다. 배포는 Tracktion이 아니라 StageBox Software가 직접 맡는다.",
     "evidence": "The new version of the plugin host and setlist manager adds much-requested features like audio input, audio track playback, a PDF viewer, better MIDI routing, MIDI clock, a StageBox plugin suite including two instruments and a sampler, and more.",
     "status": "published",
-    "addedDate": "2026-12-01"
+    "addedDate": "2026-12-01",
+    "imageTried": "2026-12-01:g"
   },
   {
     "id": "news-450",
@@ -29,7 +30,9 @@
     "summary": "Sonicware가 ELZ_1 play의 사운드 엔진과 기능 대부분을 그대로 담은 데스크톱 모듈 ELZ_1 core를 전 세계에 출시했다. 키보드와 루퍼, Sync 입출력을 덜어낸 대신 USB 버스 파워로 도는 USB MIDI 입력을 넣었고 128스텝 시퀀서를 갖췄다. 보이스당 오실레이터 3개를 FM·그래뉼러·물리모델링·가상아날로그·노이즈·로우비트 엔진으로 조합할 수 있고, Serum 웨이브테이블과 Waldorf PPG Wave·Microwave에서 뽑은 16종 웨이브테이블을 지원한다. 2in/2out 48kHz/16bit USB 오디오 인터페이스로도 쓸 수 있으며 가격은 485달러(529유로·449파운드)다.",
     "evidence": "In place of the missing keyboard and Sync connections, there is a dedicated USB, bus-powered connection for connecting USB MIDI keyboards and controllers. ... Our affiliate partner has them at $485.00/€529.00/£449.00 with immediate availability.",
     "status": "published",
-    "addedDate": "2026-12-01"
+    "addedDate": "2026-12-01",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.gearnews.com%2Fwp-content%2Fuploads%2F2026%2F11%2FELZ_1-core_4.jpg&w=640&default=1",
+    "imageSource": "original"
   },
   {
     "id": "news-447",
