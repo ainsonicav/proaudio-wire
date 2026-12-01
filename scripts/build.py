@@ -274,6 +274,29 @@ def _link_scheme_ok(link):
     return False
 
 
+# 게시 금지 패턴(2026-12-01). 발행 주체가 여럿이라 프롬프트 규칙만으로는 자사 PR·라운드업이
+# 계속 올라왔다. 누가 올리든 파이프라인에서 막도록 제목·요약 기준으로 검사한다.
+BLOCKED_PATTERNS = [
+    (r"(뉴스메이커|newsmakers|인사\s*이동|임명)", "인사 라운드업"),
+    (r"(top\s*50|탑\s*50|top\s*\d+\s*(systems|integrators))", "업계 순위·목록"),
+    (r"(선물|기프트)\s*가이드|gift\s*guide", "선물 가이드"),
+    (r"(할인|프로모션|판촉|증정\s*이벤트|쿠폰)", "판촉·할인"),
+    (r"(교육\s*(안내|신청|마감|일정)|세미나\s*(안내|신청)|온라인\s*강좌|정기교육)", "자사 교육 안내"),
+    (r"(채용|모집\s*공고|구인)", "채용"),
+    (r"(견학|교육\s*후기|다녀왔습니다)", "자사 PR·후기"),
+    (r"(구매처|판매처)\s*안내", "구매처 안내"),
+    (r"(텔레캐스터|telecaster|스트라토캐스터|stratocaster|레스폴|les\s*paul|일렉\s*기타|베이스\s*기타|기타\s*앰프)", "악기(기타·베이스·앰프)"),
+]
+
+
+def blocked_reason(item):
+    text = " ".join(str(item.get(k) or "") for k in ("productName", "summary", "evidence"))
+    for pattern, reason in BLOCKED_PATTERNS:
+        if re.search(pattern, text, re.I):
+            return reason
+    return ""
+
+
 def validate_incoming(fresh):
     errors = []
     # 2026-10-22: addedDate를 KST로 기록하므로 검증 기준일도 KST여야 함.
@@ -286,6 +309,9 @@ def validate_incoming(fresh):
         if not _link_scheme_ok(link):
             errors.append(f"{tag}: 새 소식 link는 https:// 절대 URL이어야 함 "
                           f"(http는 {sorted(HTTP_ALLOWED_DOMAINS)}만 허용, 받은 값: {link[:70]!r})")
+        reason = blocked_reason(it)
+        if reason:
+            errors.append(f"{tag}: 게시 금지 유형({reason}) — 자사 PR·라운드업·판촉은 사이트에 올리지 않음")
         evidence = str(it.get("evidence", "")).strip()
         product = str(it.get("productName", "")).strip()
         if not evidence and not product:

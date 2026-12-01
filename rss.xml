@@ -59,31 +59,11 @@
     </item>
 
     <item>
-      <title>[업데이트] ADAM Audio - Addictive Drums 2 Studio Rock Kit (TheCollective 무료 제공)</title>
+      <title>[업데이트] XLN Audio - Addictive Drums 2 Studio Rock Kit (ADAM Audio 사용자 무료)</title>
       <link>https://news.ainsonic.com/n/news-443.html</link>
       <description>ADAM Audio 사용자 플랫폼 TheCollective를 통해 XLN Audio의 Addictive Drums 2 Studio Rock Drum Kit를 ADAM Audio 제품 소유자에게 무료로 제공한다. Tama Starclassic·Pearl Masterworks 킥과 Ferrone 스네어, Paiste·Sabian 심벌로 구성됐고 수천 개 리듬 비트와 믹스 레디 프리셋, DAW 템포 동기화를 지원한다. VST·VST3·AU·AAX와 스탠드얼론을 지원한다.</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">news-443</guid>
-      <category>업데이트</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[업데이트] SCN - SCN Top 50 Systems Integrators 2026</title>
-      <link>https://news.ainsonic.com/n/news-444.html</link>
-      <description>상업용 AV 설치 매출이 2025년 81억6천만 달러에서 2026년 90억5천만 달러로, 총매출은 148억 달러에서 164억 달러로 각각 약 10% 성장할 전망이다. 1위는 AVI-SPL, 2위는 EOS IT Solutions, 3위는 Diversified 순이다. 올해 처음 집계한 관리형 서비스 매출은 Top 50 합계 16억6천만 달러로 시스템 매출의 약 18.4%를 차지했다.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-444</guid>
-      <category>업데이트</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[업데이트] Diversified - Pro AV Newsmakers: Diversified CFO 외 인사 소식</title>
-      <link>https://news.ainsonic.com/n/news-445.html</link>
-      <description>Diversified가 Mark Pritchard를 새 CFO로 임명했고, Adder Technology는 Nick Singh를 CTO로, Genelec은 Gilles Pétrotey와 Nicolas Cherencq를 서유럽 팀에 합류시켰다. AIMS·VSF·EBU는 2027년 1월 18~22일 제네바에서 IPMX 테스트·인증 행사를 열고, ZoomISO Cloud가 Grass Valley AMPP에서 네이티브로 실행된다.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-445</guid>
       <category>업데이트</category>
       <category>프로오디오</category>
     </item>
@@ -406,6 +386,26 @@
       <guid isPermaLink="false">news-399</guid>
       <category>신제품</category>
       <category>기타</category>
+    </item>
+
+    <item>
+      <title>[업데이트] AFMG - EASE 5 Fourth Edition (v5.87)</title>
+      <link>https://news.ainsonic.com/n/news-393.html</link>
+      <description>AFMG가 음향 시뮬레이션 소프트웨어 EASE 5를 4판(Fourth Edition, 버전 5.87)으로 업데이트했습니다. 초고속 계산 엔진 Acousteer에 '실시간 레이 트레이싱'이 통합되어 스피커를 옮기거나 벽면 각도를 기울이면 반사 경로와 시간축 반사도(Reflectogram)가 즉시 다시 그려집니다. 반사 차수는 1차부터 최대 20차까지 설정할 수 있고 특정 청취 위치나 벽면을 거치는 경로만 골라 볼 수 있으며, 도착 경로 계산에는 최대 음압 대비 레벨 범위 필터가 붙습니다. Standard·Pro 라이선스는 신규 기능을 모두 지원하고 EASE JR은 반사음 기능만 3차까지 지원하며, 기존 사용자는 무료로 업그레이드할 수 있습니다.</description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-393</guid>
+      <category>업데이트</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[행사] Inter-M - IP 방송장비 4종 (IP-1015BX 등)</title>
+      <link>https://news.ainsonic.com/n/news-394.html</link>
+      <description>인터엠이 IP 방송장비 4종에 대해 국제 사이버 보안 표준 ETSI EN 303 645:2020 기반의 IECEE CB 인증을 획득했습니다. 전관방송장비 분야 국내 최초 사례로, 국제전기기술위원회(IEC)의 시험인증 상호인정 제도인 IECEE CB 기준 평가를 통과했습니다. 인증 제품은 IP 앰프 IP-1015BX와 IP 스피커 IP-1015HSA·IP-1015WS·IP-1015CS 4종입니다.</description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-394</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
     </item>
 
   </channel>

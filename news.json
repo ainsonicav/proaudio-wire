@@ -90,14 +90,14 @@
   },
   {
     "id": "news-443",
-    "brand": "ADAM Audio",
+    "brand": "XLN Audio",
     "category": "프로오디오",
-    "company": "사운드캣",
+    "company": "ADAM Audio (TheCollective)",
     "date": "2026-11-30",
     "evidence": "ADAM AUDIO의 사용자 전용 플랫폼 The Collective를 통해 XLN Audio의 Addictive Drums 2: Studio Rock Drum Kit를 무료로 제공합니다.",
     "isDomestic": true,
     "link": "https://soundcat.co.kr/product_news/?idx=176108724&bmode=view",
-    "productName": "Addictive Drums 2 Studio Rock Kit (TheCollective 무료 제공)",
+    "productName": "Addictive Drums 2 Studio Rock Kit (ADAM Audio 사용자 무료)",
     "sourceDate": "2026-11-30",
     "status": "published",
     "summary": "ADAM Audio 사용자 플랫폼 TheCollective를 통해 XLN Audio의 Addictive Drums 2 Studio Rock Drum Kit를 ADAM Audio 제품 소유자에게 무료로 제공한다. Tama Starclassic·Pearl Masterworks 킥과 Ferrone 스네어, Paiste·Sabian 심벌로 구성됐고 수천 개 리듬 비트와 믹스 레디 프리셋, DAW 템포 동기화를 지원한다. VST·VST3·AU·AAX와 스탠드얼론을 지원한다.",
@@ -116,12 +116,13 @@
     "link": "https://www.avnetwork.com/news/scn-top-50-systems-integrators",
     "productName": "SCN Top 50 Systems Integrators 2026",
     "sourceDate": "2026-11-30",
-    "status": "published",
+    "status": "hidden",
     "summary": "상업용 AV 설치 매출이 2025년 81억6천만 달러에서 2026년 90억5천만 달러로, 총매출은 148억 달러에서 164억 달러로 각각 약 10% 성장할 전망이다. 1위는 AVI-SPL, 2위는 EOS IT Solutions, 3위는 Diversified 순이다. 올해 처음 집계한 관리형 서비스 매출은 Top 50 합계 16억6천만 달러로 시스템 매출의 약 18.4%를 차지했다.",
     "type": "업데이트",
     "addedDate": "2026-12-01",
     "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2Fozk9WBi9caxjarQuHdm4vT.jpg&w=640&default=1",
-    "imageSource": "body"
+    "imageSource": "body",
+    "hiddenReason": "업계 순위 라운드업(SCN Top 50) — 유형 부적합"
   },
   {
     "id": "news-445",
@@ -134,12 +135,13 @@
     "link": "https://www.avnetwork.com/news/pro-av-newsmakers-diversified-has-a-new-cfo-plus-more-moves-you-missed",
     "productName": "Pro AV Newsmakers: Diversified CFO 외 인사 소식",
     "sourceDate": "2026-11-30",
-    "status": "published",
+    "status": "hidden",
     "summary": "Diversified가 Mark Pritchard를 새 CFO로 임명했고, Adder Technology는 Nick Singh를 CTO로, Genelec은 Gilles Pétrotey와 Nicolas Cherencq를 서유럽 팀에 합류시켰다. AIMS·VSF·EBU는 2027년 1월 18~22일 제네바에서 IPMX 테스트·인증 행사를 열고, ZoomISO Cloud가 Grass Valley AMPP에서 네이티브로 실행된다.",
     "type": "업데이트",
     "addedDate": "2026-12-01",
     "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FBrAS8DEPGeo5VPfufcXyK4.jpg&w=640&default=1",
-    "imageSource": "body"
+    "imageSource": "body",
+    "hiddenReason": "Pro AV Newsmakers 인사 라운드업 — 유형 부적합"
   },
   {
     "id": "news-446",

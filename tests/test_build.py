@@ -165,6 +165,23 @@ class AddDedupTests(unittest.TestCase):
         self.assertEqual(len(errs), 1)
         self.assertIn("addedDate", errs[0])
 
+    def test_rejects_roundup_and_self_promotion(self):
+        """라운드업·자사 교육·할인은 게시 단계에서 거부한다(발행 주체가 여럿이라 프롬프트만으로는 부족)."""
+        cases = [
+            ("SCN Top 50 Systems Integrators 2026", "순위"),
+            ("Pro AV Newsmakers: Diversified CFO", "인사"),
+            ("Yamaha DM5 온라인 강좌", "교육"),
+            ("Shure ANX4 할인 프로그램", "할인"),
+            ("인터엠 대림대 견학", "견학"),
+        ]
+        for title, label in cases:
+            errs = build.validate_incoming([make_item(productName=title, summary=title)])
+            self.assertTrue(any("게시 금지 유형" in e for e in errs), f"{label}: {errs}")
+
+    def test_allows_normal_product_news(self):
+        item = make_item(productName="Universal Audio Paradise Guitar Studio 2", summary="기타 톤 플러그인이 새로 나왔습니다.")
+        self.assertEqual(build.validate_incoming([item]), [])
+
     def test_skips_same_product_with_different_wording(self):
         """제품명 표기가 달라도(구분자·수식어) 같은 브랜드에서 토큰이 겹치면 중복으로 건너뛴다."""
         existing = [{**make_item(link="https://prosoundweb.com/a", date="2026-11-16", sourceDate="2026-11-16", brand="Martin Audio", productName="WPC, WPS, FlexPoint"), "id": "news-337"}]
