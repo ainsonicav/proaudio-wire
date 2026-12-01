@@ -9,6 +9,26 @@
     <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
 
     <item>
+      <title>[업데이트] Kodamo - EssenceFM MKII 펌웨어 8.0</title>
+      <link>https://news.ainsonic.com/n/news-447.html</link>
+      <description>Kodamo가 6-op FM 신시사이저 EssenceFM의 펌웨어 8.0을 공개했다. 6dB/oct 필터를 MASK 1에서 가져온 12dB/oct로 교체했고, DX7처럼 피드백을 더 세게 밀어붙일 수 있게 했으며 내부 파형은 512샘플 보간 방식에서 1024샘플 무보간으로 늘렸다. 저장된 패치 가운데 필터나 피드백을 쓰는 사운드는 이전과 다르게 들릴 수 있어 필요하면 7.1로 되돌릴 수 있고, 새 팩토리 보이스도 예정돼 있다.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-447</guid>
+      <category>업데이트</category>
+      <category>기타</category>
+    </item>
+
+    <item>
+      <title>[업데이트] Polyend - MESS 펌웨어 1.3 (Endless Player)</title>
+      <link>https://news.ainsonic.com/n/news-448.html</link>
+      <description>Polyend가 멀티이펙트 스텝 시퀀서 페달 MESS의 펌웨어 1.3을 공개했다. 새로 추가된 Endless Player로 AI 프롬프트에 맞춰 만들어진 Endless 이펙트를 MESS의 네 트랙 어디에든 올려 시퀀싱과 퍼포먼스에 함께 쓸 수 있다. 업데이트는 Polyend 사이트에서 무료로 받을 수 있고, MESS 가격은 549달러·599유로다.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-448</guid>
+      <category>업데이트</category>
+      <category>기타</category>
+    </item>
+
+    <item>
       <title>[업데이트] Novation - Launch Control XL Mk3, Audient iD2+·iD4+, Expressive E Osmose CE</title>
       <link>https://news.ainsonic.com/n/news-442.html</link>
       <description>MusicTech가 뽑은 2026년 스튜디오 장비에 노베이션 Launch Control XL Mk3, 오디언트 iD2+·iD4+, Expressive E Osmose CE가 선정됐다. Launch Control XL Mk3는 여러 DAW 지원과 USB-C·5핀 MIDI 3포트를, iD 시리즈는 클래스 A 프리앰프와 Analogue Tone Suite·RoomTune을, Osmose CE는 개별 피치 벤드와 다성 애프터터치를 강점으로 꼽혔다.</description>
@@ -384,26 +404,6 @@
       <description>인터엠이 IP 방송장비 4종에 대해 국제 사이버 보안 표준 ETSI EN 303 645:2020 기반의 IECEE CB 인증을 획득했습니다. 전관방송장비 분야 국내 최초 사례로, 국제전기기술위원회(IEC)의 시험인증 상호인정 제도인 IECEE CB 기준 평가를 통과했습니다. 인증 제품은 IP 앰프 IP-1015BX와 IP 스피커 IP-1015HSA·IP-1015WS·IP-1015CS 4종입니다.</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">news-394</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] HEDD Audio - HEDDphone DX</title>
-      <link>https://news.ainsonic.com/n/news-395.html</link>
-      <description>HEDD Audio가 오픈백 헤드폰 HEDDphone D1의 상위 모델인 HEDDphone DX를 발표하고 사전 주문을 받고 있습니다. 50mm 고진폭 TPCD(Thin-Ply Carbon Diaphragm) 드라이버를 새로 채택해 서브베이스가 더 깊어지고 고역 해상도가 올라갔으며, 밀도 높은 믹스에서도 질감 구분이 쉬워졌습니다. Capra Audio와 함께 만든 서스펜션 헤드밴드를 적용했고 이 헤드밴드는 12월 초부터 D1 업그레이드 키트로 판매되며 D1은 내년 1월 말부터 업그레이드 사양으로 출고됩니다. 임피던스 32Ω, 감도 100dB/mW이고 2.2m 브레이디드 케이블과 케이스가 포함됩니다.</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-395</guid>
-      <category>신제품</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] K-array - K-framework 3</title>
-      <link>https://news.ainsonic.com/n/news-388.html</link>
-      <description>K-array 본사 엔지니어가 다산에스알을 방문해 음향 시뮬레이션 소프트웨어 K-framework 3 활용 교육을 진행했습니다. 가상 공간에서 스피커 배치와 소리 분포를 시뮬레이션하고 E.B.S.로 소리 방향과 각도를 조정하는 방법, 마감재를 반영한 STI·RT 예측과 AutoSplay 등을 다뤘습니다. 2027년 차기 버전에서 청취 영역 평균 음압 확인과 Horizontal Array 지원을 소개할 예정이라고 밝혔습니다.</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-388</guid>
       <category>행사</category>
       <category>프로오디오</category>
     </item>
