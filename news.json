@@ -13,7 +13,9 @@
     "summary": "Algoriddim이 DJ 소프트웨어 djay Pro의 새 버전 6을 공개했습니다. 핵심은 트랙을 코러스·빌드업·드롭 같은 구간으로 분석해 파형 위에 표시하는 Track Sense로, 같은 분석을 바탕으로 주요 지점에 큐 포인트를 자동 배치하는 Magic Cue Points, 곡의 구간을 맞춰 주는 Phrase Sync, 사전 트리거, Automix 2.0이 함께 동작합니다. 분석은 외부 서버가 아니라 기기 안에서 처리되고 4덱 모드가 추가됐으며 새 MacBook Pro에 최적화됐습니다. Mac App Store와 Microsoft Store에서 무료로 받을 수 있고 기존 구독자는 무료로 업데이트됩니다.",
     "evidence": "The banner feature of the new update is Track Sense, a smart function that looks at your tracks, identifies all of the pertinent sections like chorus, build-up and drop, and displays them in the waveform. djay Pro 6 is available as a free download on the Mac App Store and the Microsoft Store and is a free update for existing subscribers.",
     "status": "published",
-    "addedDate": "2026-12-02"
+    "addedDate": "2026-12-02",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.gearnews.com%2Fwp-content%2Fuploads%2F2025%2F09%2Falgoriddim-djay-pro-6-T.jpg&w=640&default=1",
+    "imageSource": "original"
   },
   {
     "id": "news-451",
@@ -954,7 +956,8 @@
     "isDomestic": false,
     "category": "프로오디오",
     "addedDate": "2026-11-26",
-    "imageTried": "2026-11-25:g"
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.avnation.tv%2Fwp-content%2Fuploads%2F2026%2F11%2FLumis-HOW-2.png&w=640&default=1",
+    "imageSource": "search"
   },
   {
     "id": "news-408",
