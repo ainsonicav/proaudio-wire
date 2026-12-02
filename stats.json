@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T18:20:37Z",
+  "generated_at": "2026-12-02T23:32:08Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 29,
-    "month": 170,
-    "total": 447
+    "week": 34,
+    "month": 175,
+    "total": 452
   },
   "top_brands_week": [
     {
@@ -27,37 +27,37 @@
       "count": 2
     },
     {
-      "brand": "Algoriddim",
+      "brand": "Allen & Heath",
       "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 12,
-      "pct": 41
+      "count": 17,
+      "pct": 50
     },
     {
       "category": "컨슈머오디오",
       "count": 5,
-      "pct": 17
+      "pct": 15
     },
     {
       "category": "레코딩소프트웨어",
       "count": 8,
-      "pct": 28
+      "pct": 24
     },
     {
       "category": "기타",
       "count": 4,
-      "pct": 14
+      "pct": 12
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 112,
-      "pct": 66
+      "count": 117,
+      "pct": 67
     },
     {
       "category": "컨슈머오디오",
@@ -78,13 +78,13 @@
   "latency_hours_month": {
     "median": 24.0,
     "p90": 144.0,
-    "sample": 170
+    "sample": 175
   },
   "source_health": [
     {
       "host": "prosoundweb.com",
-      "items": 147,
-      "last": "2026-12-01"
+      "items": 152,
+      "last": "2026-12-02"
     },
     {
       "host": "soundonsound.com",
