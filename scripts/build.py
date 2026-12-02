@@ -286,10 +286,21 @@ BLOCKED_PATTERNS = [
     (r"(견학|교육\s*후기|다녀왔습니다)", "자사 PR·후기"),
     (r"(구매처|판매처)\s*안내", "구매처 안내"),
     (r"(텔레캐스터|telecaster|스트라토캐스터|stratocaster|레스폴|les\s*paul|일렉\s*기타|베이스\s*기타|기타\s*앰프)", "악기(기타·베이스·앰프)"),
+    (r"(fuzz|overdrive|distortion\s*pedal|이펙터|기타\s*페달|pedal\s*board)", "악기(이펙터·페달)"),
+]
+
+
+# 제품명에 이 단어가 들어가면 제품 소식이 아니라 교육·행사 안내문이다.
+BLOCKED_NAME_PATTERNS = [
+    (r"(교육|강좌|세미나|트레이닝|training|workshop)", "자사 교육 안내"),
 ]
 
 
 def blocked_reason(item):
+    name = str(item.get("productName") or "")
+    for pattern, reason in BLOCKED_NAME_PATTERNS:
+        if re.search(pattern, name, re.I):
+            return reason
     text = " ".join(str(item.get(k) or "") for k in ("productName", "summary", "evidence"))
     for pattern, reason in BLOCKED_PATTERNS:
         if re.search(pattern, text, re.I):

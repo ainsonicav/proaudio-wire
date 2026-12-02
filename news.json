@@ -28,12 +28,13 @@
     "link": "https://www.samasound.co.kr/article/공지사항/1/6734/",
     "productName": "StudioLive Series III 믹서 교육 (64S·32S·32SX·32SC)",
     "sourceDate": "2026-12-01",
-    "status": "published",
+    "status": "hidden",
     "summary": "삼아사운드가 PreSonus 디지털 믹서 StudioLive Series III 월간 정기 교육을 12월 10일 목요일 오후 2시부터 5시까지 서울 종로구 삼일대로 457 수운회관 12층 중회의실 1201호에서 오프라인으로 엽니다. StudioLive 64S·32S·32SX·32SC를 직접 조작하며 시스템 연결과 스피커 라우팅, EQ·DYN·FX 활용법, Studio One 연동을 배웁니다. PreSonus 브랜드 전담 엔지니어가 진행하고 참가비는 무료이며, 카카오톡 채널 삼아사운드로 신청합니다.",
     "type": "행사",
     "addedDate": "2026-12-02",
     "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.sweetwater.com%2Fm%2Fproducts%2Fimage%2Fbdf2784ed9xptFkVfeGlUh9oZWTKhZhQyda47LBr.jpg%3Fha%3Dbdf2784ed9de769b647ae1ac778b83ee4948e77a%26quality%3D85%26height%3D1800&w=640&default=1",
-    "imageSource": "search"
+    "imageSource": "search",
+    "hiddenReason": "제품 소식이 아닌 믹서 교육 안내(자사 PR)"
   },
   {
     "id": "news-452",
@@ -171,12 +172,13 @@
     "link": "https://www.gearnews.com/death-by-audio-mini-fuzz-war-guitar/",
     "productName": "Mini Fuzz War",
     "sourceDate": "2026-11-30",
-    "status": "published",
+    "status": "hidden",
     "summary": "데스 바이 오디오가 대표 퍼즈 페달 Fuzz War를 축소한 Mini Fuzz War를 출시했습니다. 오리지널과 같은 2개 노브와 미니 다이얼, 풋스위치 구성을 유지했고, 작은 페달보드에 올리기 좋은 크기로 만들었습니다. 퍼즈 노브 위치에 따라 크런치 오버드라이브부터 둠·스토너·그라인드코어까지 다양한 질감을 냅니다. Thomann에서 사전 주문을 받고 있으며 배송까지 2~3주가 걸립니다.",
     "type": "신제품",
     "addedDate": "2026-12-02",
     "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.gearnews.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fdeath-by-audio-mini-fuzz-war-1.jpg&w=640&default=1",
-    "imageSource": "original"
+    "imageSource": "original",
+    "hiddenReason": "기타 이펙터 페달(악기류)"
   },
   {
     "id": "news-449",
