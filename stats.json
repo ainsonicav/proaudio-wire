@@ -1,25 +1,17 @@
 {
-  "generated_at": "2026-12-01T23:37:26Z",
+  "generated_at": "2026-12-02T01:29:28Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 42,
-    "month": 178,
-    "total": 448
+    "week": 31,
+    "month": 172,
+    "total": 449
   },
   "top_brands_week": [
     {
-      "brand": "Martin Audio",
-      "count": 2
-    },
-    {
       "brand": "Audient",
-      "count": 2
-    },
-    {
-      "brand": "Novation",
       "count": 2
     },
     {
@@ -29,35 +21,43 @@
     {
       "brand": "NICEHCK",
       "count": 2
+    },
+    {
+      "brand": "qdc",
+      "count": 2
+    },
+    {
+      "brand": "Algoriddim",
+      "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 18,
-      "pct": 43
+      "count": 13,
+      "pct": 42
     },
     {
       "category": "컨슈머오디오",
-      "count": 6,
-      "pct": 14
+      "count": 5,
+      "pct": 16
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 9,
-      "pct": 21
+      "count": 8,
+      "pct": 26
     },
     {
       "category": "기타",
-      "count": 9,
-      "pct": 21
+      "count": 5,
+      "pct": 16
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 119,
-      "pct": 67
+      "count": 113,
+      "pct": 66
     },
     {
       "category": "컨슈머오디오",
@@ -72,13 +72,13 @@
     {
       "category": "기타",
       "count": 15,
-      "pct": 8
+      "pct": 9
     }
   ],
   "latency_hours_month": {
     "median": 24.0,
-    "p90": 120.0,
-    "sample": 178
+    "p90": 144.0,
+    "sample": 172
   },
   "source_health": [
     {
@@ -98,8 +98,8 @@
     },
     {
       "host": "gearnews.com",
-      "items": 23,
-      "last": "2026-12-01"
+      "items": 24,
+      "last": "2026-12-02"
     },
     {
       "host": "gearspace.com",

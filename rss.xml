@@ -6,7 +6,17 @@
     <atom:link href="https://news.ainsonic.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>국내외 프로오디오 신제품, 펌웨어 업데이트, 공식 런칭 실시간 소식 피드</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 GMT</lastBuildDate>
+
+    <item>
+      <title>[업데이트] Algoriddim - djay Pro 6</title>
+      <link>https://news.ainsonic.com/n/news-460.html</link>
+      <description>Algoriddim이 DJ 소프트웨어 djay Pro의 새 버전 6을 공개했습니다. 핵심은 트랙을 코러스·빌드업·드롭 같은 구간으로 분석해 파형 위에 표시하는 Track Sense로, 같은 분석을 바탕으로 주요 지점에 큐 포인트를 자동 배치하는 Magic Cue Points, 곡의 구간을 맞춰 주는 Phrase Sync, 사전 트리거, Automix 2.0이 함께 동작합니다. 분석은 외부 서버가 아니라 기기 안에서 처리되고 4덱 모드가 추가됐으며 새 MacBook Pro에 최적화됐습니다. Mac App Store와 Microsoft Store에서 무료로 받을 수 있고 기존 구독자는 무료로 업데이트됩니다.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-460</guid>
+      <category>업데이트</category>
+      <category>레코딩소프트웨어</category>
+    </item>
 
     <item>
       <title>[행사] PreSonus - StudioLive Series III 믹서 교육 (64S·32S·32SX·32SC)</title>
@@ -396,16 +406,6 @@
       <guid isPermaLink="false">news-403</guid>
       <category>업데이트</category>
       <category>레코딩소프트웨어</category>
-    </item>
-
-    <item>
-      <title>[신제품] Way Huge - Smalls Green Rhino Overdrive</title>
-      <link>https://news.ainsonic.com/n/news-404.html</link>
-      <description>Way Huge가 1995년 Green Rhino Overdrive II를 스몰즈(Smalls) 인클로저로 다시 만든 Smalls Green Rhino Overdrive를 선보였다. Volume·Tone·Drive 3개 노브의 미드 중심 아날로그 오버드라이브 회로를 스루홀 방식으로 구성했고, LF353 연산증폭기로 피드백 클리핑과 앰프식 새추레이션을 만들며 MPSA18 트랜지스터로 저역과 온기를 더한다. 상단 마운트 잭과 트루 바이패스를 지원하며 미국에서는 139.99달러, 유럽에서는 149유로에 판매된다.</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-404</guid>
-      <category>신제품</category>
-      <category>기타</category>
     </item>
 
   </channel>
