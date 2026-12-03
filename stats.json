@@ -1,21 +1,17 @@
 {
-  "generated_at": "2026-12-02T23:32:46Z",
+  "generated_at": "2026-12-03T22:11:02Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 34,
-    "month": 175,
+    "week": 29,
+    "month": 168,
     "total": 452
   },
   "top_brands_week": [
     {
       "brand": "Audient",
-      "count": 2
-    },
-    {
-      "brand": "Universal Audio",
       "count": 2
     },
     {
@@ -29,44 +25,48 @@
     {
       "brand": "Allen & Heath",
       "count": 1
+    },
+    {
+      "brand": "Sennheiser",
+      "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 17,
-      "pct": 50
+      "count": 14,
+      "pct": 48
     },
     {
       "category": "컨슈머오디오",
       "count": 5,
-      "pct": 15
+      "pct": 17
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 8,
+      "count": 7,
       "pct": 24
     },
     {
       "category": "기타",
-      "count": 4,
-      "pct": 12
+      "count": 3,
+      "pct": 10
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 117,
-      "pct": 67
+      "count": 111,
+      "pct": 66
     },
     {
       "category": "컨슈머오디오",
       "count": 11,
-      "pct": 6
+      "pct": 7
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 33,
+      "count": 32,
       "pct": 19
     },
     {
@@ -77,8 +77,8 @@
   ],
   "latency_hours_month": {
     "median": 24.0,
-    "p90": 144.0,
-    "sample": 175
+    "p90": 120.0,
+    "sample": 168
   },
   "source_health": [
     {
