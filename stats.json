@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-03T22:11:02Z",
+  "generated_at": "2026-12-03T23:36:37Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 29,
-    "month": 168,
-    "total": 452
+    "week": 37,
+    "month": 176,
+    "total": 460
   },
   "top_brands_week": [
     {
@@ -23,51 +23,51 @@
       "count": 2
     },
     {
-      "brand": "Allen & Heath",
+      "brand": "Electro-Voice",
       "count": 1
     },
     {
-      "brand": "Sennheiser",
+      "brand": "Lectrosonics",
       "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 14,
-      "pct": 48
+      "count": 22,
+      "pct": 59
     },
     {
       "category": "컨슈머오디오",
       "count": 5,
-      "pct": 17
+      "pct": 14
     },
     {
       "category": "레코딩소프트웨어",
       "count": 7,
-      "pct": 24
+      "pct": 19
     },
     {
       "category": "기타",
       "count": 3,
-      "pct": 10
+      "pct": 8
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 111,
-      "pct": 66
+      "count": 119,
+      "pct": 68
     },
     {
       "category": "컨슈머오디오",
       "count": 11,
-      "pct": 7
+      "pct": 6
     },
     {
       "category": "레코딩소프트웨어",
       "count": 32,
-      "pct": 19
+      "pct": 18
     },
     {
       "category": "기타",
@@ -78,13 +78,13 @@
   "latency_hours_month": {
     "median": 24.0,
     "p90": 120.0,
-    "sample": 168
+    "sample": 176
   },
   "source_health": [
     {
       "host": "prosoundweb.com",
-      "items": 152,
-      "last": "2026-12-02"
+      "items": 159,
+      "last": "2026-12-03"
     },
     {
       "host": "soundonsound.com",
@@ -118,8 +118,8 @@
     },
     {
       "host": "avnetwork.com",
-      "items": 7,
-      "last": "2026-11-25"
+      "items": 8,
+      "last": "2026-12-02"
     },
     {
       "host": "ikmultimedia.com",

@@ -6,7 +6,87 @@
     <atom:link href="https://news.ainsonic.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>국내외 프로오디오 신제품, 펌웨어 업데이트, 공식 런칭 실시간 소식 피드</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
+
+    <item>
+      <title>[신제품] Electro-Voice - EVOLVE 30 G2</title>
+      <link>https://news.ainsonic.com/n/news-466.html</link>
+      <description>일렉트로보이스가 휴대용 파워드 컬럼 스피커 EVOLVE 30 G2를 출시했습니다. 1,500와트 앰프와 최대 음압 129dB, 37Hz~20kHz(-10dB) 응답을 갖췄고 XLR 콤보 입력 2개와 스테레오 RCA·보조 입력, 블루투스 스트리밍을 제공합니다. 보컬·악기용 이펙트 뱅크와 48V 팬텀 파워를 내장했고, 블랙·화이트 두 가지 색상으로 전 세계에서 구매할 수 있습니다.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-466</guid>
+      <category>신제품</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[신제품] Lectrosonics - L1</title>
+      <link>https://news.ainsonic.com/n/news-467.html</link>
+      <description>렉트로소닉스가 초소형 라발리에 마이크 L1의 출하를 시작했습니다. 인피니언 제조 소나우라 MEMS 캡슐을 써서 개체 간 감도·주파수 응답 편차가 0.5dB 이내이고 신호대잡음비 83dB, 등가 입력 잡음 11dBA를 냅니다. 직경 5.4mm 몸체에 케블라 보강 케이블을 썼고 방수 구조로 설계됐으며, LEMO 단자 이중 감도 블랙 모델 2종부터 출하합니다.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-467</guid>
+      <category>신제품</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[업데이트] Sound Devices - 8-Series v12 펌웨어 (믹스 오토메이션)</title>
+      <link>https://news.ainsonic.com/n/news-468.html</link>
+      <description>사운드디바이시스가 833·888·스코르피오 믹서 레코더용 v12.00 펌웨어를 내놨습니다. 새로 추가된 믹스 오토메이션은 페이더와 팬 움직임을 WAV 파일에 함께 기록하고, 웨이브 에이전트 X 1.01에서 수정한 뒤 믹스를 다시 내보낼 수 있습니다. 비비아나 클라우드 VC2 연동과 USB 드라이브 자동 백업 복사, 단테·USB 출력 이름 지정 기능도 더했습니다. 무료로 내려받을 수 있습니다.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-468</guid>
+      <category>업데이트</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[신제품] Lawo - Edge One (ISE 2027)</title>
+      <link>https://news.ainsonic.com/n/news-469.html</link>
+      <description>라보가 ISE 2027에서 IP 기반 오디오·비디오 스테이지박스 엣지 원을 처음 선보입니다. SDI·HDMI·MADI·USB-C 오디오·GPIO·동기화와 교체식 오디오 입출력 모듈을 한 유닛에 담았고 SMPTE ST 2110과 최대 25Gbps 네트워크를 지원합니다. HOME 플랫폼과 VSM 제어 시스템도 함께 시연하며, 스페인 바르셀로나 피라 5C700 부스에서 만날 수 있습니다.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-469</guid>
+      <category>신제품</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[행사] Meyer Sound - 상하이 제조 공장 (TIGRA·PANTHER)</title>
+      <link>https://news.ainsonic.com/n/news-470.html</link>
+      <description>마이어사운드가 중국 상하이에 새 제조 공장을 열었습니다. 11월 개소식에는 존·헬렌 마이어 공동 창업자가 참석했고, 티그라·팬서 라인어레이와 1800-LFC·2100-LFC 저음 제어 유닛을 생산합니다. 중국 라이브 시장 성장과 공연장 인프라 투자 확대에 대응하는 차원입니다. 중국 내수 수요에 대응하고 역내 제조 거점을 마련하기 위한 것으로, 전액 출자 자회사 형태로 운영합니다.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-470</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[행사] Fourier Audio - transform.engine (뮤즈 투어)</title>
+      <link>https://news.ainsonic.com/n/news-471.html</link>
+      <description>뮤즈의 FOH 엔지니어 마크 캐롤란이 밴드 투어에 푸리에 오디오 트랜스폼닷엔진 플랫폼을 쓰고 있습니다. 플러그인을 관리하고 복잡한 프로덕션을 단순화하며, 스타디움 공연과 소규모 클럽 공연에서 같은 쇼 파일을 유지합니다. 플러그인 격리 기술로 한 플러그인 문제가 전체 시스템에 번지지 않게 했고, '더 와우! 시그널' 투어에서 활용했습니다.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-471</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[행사] Peavey - Systems Intelligenz 서아프리카 유통 지정</title>
+      <link>https://news.ainsonic.com/n/news-472.html</link>
+      <description>피비가 나이지리아 라고스에 있는 시스템즈 인텔리겐츠를 서아프리카 공식 유통사로 지정했습니다. 악기와 상용 오디오 제품의 유통·판매·기술 지원을 맡고, 시스템 통합업체와 AV 판매점, 교회, 교육기관, 행사 제작사, 방송 시설을 고객으로 둡니다. 현지에 정품 공급 채널과 기술 지원, 애프터서비스를 마련하는 것이 목적입니다.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-472</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[행사] AtlasIED - Atmosphere AZM8 (키자 레스토랑 설치)</title>
+      <link>https://news.ainsonic.com/n/news-473.html</link>
+      <description>도미니카공화국 산토도밍고의 신규 파인 다이닝 레스토랑 키자에 아틀라스아이이디 오디오 시스템이 설치됐습니다. 애트모스피어 AZM8 8존 DSP를 중심으로 벽면 컨트롤러와 블루투스·XLR 입력, 주변 소음 센서, AS-5T 스피커, FAPSUB-1 서브우퍼를 갖췄습니다. 서브우퍼는 저음을 45Hz까지 확장하고, 현지 통합 업체 무지템포가 설치를 맡았습니다.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-473</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
 
     <item>
       <title>[행사] Allen &amp; Heath - dLive (S5000·DM48·DM0, BIG ASS 아레나 공연)</title>
@@ -325,86 +405,6 @@
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">news-413</guid>
       <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] Universal Audio - UA Universe (LUNA 애드온 개발 플랫폼)</title>
-      <link>https://news.ainsonic.com/n/news-415.html</link>
-      <description>Universal Audio가 LUNA용 개발자 플랫폼 겸 커뮤니티 'UA Universe'를 퍼블릭 베타로 공개했습니다. JavaScript 기반 LUNA Builder Tools로 LUNA 작업 환경을 바꾸는 애드온을 직접 만들고 공유할 수 있으며, 악기나 플러그인 자체는 만들 수 없습니다. 애드온은 현재 LUNA 세션의 파라미터 제어와 MIDI 편집 같은 동작을 수행하고 실행 내역이 LUNA 실행 취소 기록에 남으며, 실제 적용 전에 목 환경에서 시험·디버깅할 수 있습니다. AI 코딩 에이전트에 자연어로 요청해 만드는 방식도 지원하며, 공개된 애드온으로는 스와이프 컴핑, MIDI Learn, Ableton Live 세션을 LUNA로 불러오는 InterDAW 등이 있습니다.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-415</guid>
-      <category>신제품</category>
-      <category>레코딩소프트웨어</category>
-    </item>
-
-    <item>
-      <title>[업데이트] Elektron - Tonverk 1.5 펌웨어</title>
-      <link>https://news.ainsonic.com/n/news-412.html</link>
-      <description>Elektron이 Tonverk 펌웨어 1.5를 공개했습니다. 회사가 'Tonverk and a half'라고 부르는 대형 업데이트로, 프로젝트 템포에 샘플과 루프를 맞추는 타임스트레치 Machine Stretcher와 디튠 웨이브테이블 오실레이터를 쓰는 슈퍼소우 Machine Waveswarmer가 추가됐습니다. 이펙트는 트랜스 게이트 성격의 Pulse Gate, 어택과 서스테인을 조절하는 Transient Control, Channel EQ와 Parametric EQ 네 가지가 늘어 모든 오디오 트랙과 버스, 믹스 트랙에서 쓸 수 있습니다. 서브트랙별 FX 라우팅과 서브트랙 에디터, 멀티샘플 에디터, USB MIDI 호스팅, 유니슨 디튠·팬 스프레드도 포함됐습니다.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-412</guid>
-      <category>업데이트</category>
-      <category>기타</category>
-    </item>
-
-    <item>
-      <title>[행사] HK Audio - Isabelle Wear EMEA 영업 총괄 임명</title>
-      <link>https://news.ainsonic.com/n/news-439.html</link>
-      <description>HK오디오가 이자벨 웨어를 EMEA 영업 총괄로 임명했습니다. 12월 1일부터 유럽을 맡아 기존 중동·아프리카와 아시아태평양 지역까지 책임집니다. 웨어는 2025년 11월 신흥시장 영업 총괄로 입사해 중동·아프리카 사업을 이끌었고, 이후 아시아태평양까지 맡았습니다. HK오디오는 웨어의 업계 지식과 인맥이 이번 승진의 배경이라고 밝혔습니다.</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-439</guid>
-      <category>행사</category>
-      <category>기타</category>
-    </item>
-
-    <item>
-      <title>[행사] Genelec - Gilles Pétrotey·Nicolas Cherencq 서유럽팀 합류</title>
-      <link>https://news.ainsonic.com/n/news-440.html</link>
-      <description>지니렉이 서유럽팀에 질 페트로테와 니콜라 셰렝크를 영입해 프랑스어권 시장의 영업과 고객 지원을 맡깁니다. 페트로테는 프랑스·벨기에 사업을 총괄하는 서유럽 영업 매니저로, 오디오테크니카 프랑스에서 지니렉 브랜드 매니저를 지냈습니다. 셰렝크는 덴마크에 거주하며 다이나디오와 TC그룹에서 25년 넘게 일했고, 영어·프랑스어·스페인어·덴마크어를 구사합니다.</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-440</guid>
-      <category>행사</category>
-      <category>기타</category>
-    </item>
-
-    <item>
-      <title>[신제품] Sound Radix - Radical Bundle 5</title>
-      <link>https://news.ainsonic.com/n/news-441.html</link>
-      <description>사운드 래딕스가 래디컬 번들 5를 내놨습니다. 새로 들어간 파우에어 2는 트루피크 리미터와 델타 덕 기능을 갖춘 라우드니스 프로세서이고, 뮤트오매틱 스튜디오는 DAW 기반 토크백·큐 시스템입니다. 래디컬1은 수만 개 오실레이터를 실시간으로 돌리는 애디티브 신시사이저입니다. 번들은 기존 오토얼라인 2와 드럼 레벨러, 서퍼EQ 2, 파이를 포함해 모두 7개 플러그인으로 구성됩니다.</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-441</guid>
-      <category>신제품</category>
-      <category>레코딩소프트웨어</category>
-    </item>
-
-    <item>
-      <title>[행사] Riedel - DIVA+, Easy5G (린처 클랑볼케)</title>
-      <link>https://news.ainsonic.com/n/news-414.html</link>
-      <description>오스트리아 린츠의 야외 멀티미디어 축제 '린처 클랑볼케'에 Riedel의 DIVA+ 인프라와 프라이빗 5G 네트워크 Easy5G가 투입됐습니다. 도나우강을 무대로 오케스트라 선박 1척, 합계 약 58㎡ LED를 실은 소형 보트 8척, 32㎡ LED 스크린을 단 드론 2대가 운용됐습니다. Easy5G는 비디오와 조명 제어(sACN), 타임코드, 오디오를 하나의 무선 계층으로 전송했고 FOH 코어와 강변 기지국, 선박·육상 수신기 14대로 구성됐습니다. DIVA+는 MediorNet·Bolero·Artist·SmartPanel·StageLink를 약 2.5km 광케이블과 스위치 13대에 결합했고, Bolero 벨트팩 63대와 안테나 25대, SmartPanel 7대가 인터컴으로 쓰였습니다.</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-414</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] Earthworks Audio - ETHOS</title>
-      <link>https://news.ainsonic.com/n/news-405.html</link>
-      <description>Earthworks Audio의 방송용 콘덴서 마이크 ETHOS를 다산에스알이 소개했습니다. 상승 시간 11.67마이크로초의 빠른 트랜지언트 응답으로 자연스럽고 힘 있는 사운드를 낸다고 설명합니다. 매트 블랙 로우 프로파일 디자인에 스테인리스 스틸 바디를 썼고, 전용 윈드스크린과 오프액시스 리젝션으로 파열음과 바람 소리를 줄입니다. 별도 부스터 없이도 방송 톤을 얻을 수 있어 팟캐스트와 스트리밍에 적합합니다.</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-405</guid>
-      <category>신제품</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[업데이트] Novation - Launchkey MK4·FLkey 2 V2.0 펌웨어</title>
-      <link>https://news.ainsonic.com/n/news-406.html</link>
-      <description>Novation이 Launchkey MK4와 FLkey 2용 무료 V2.0 펌웨어 업데이트를 공개했습니다. 아르페지에이터 타입이 6종 늘어나 총 14종이 되었고, 코드 모드 출력을 아르페지에이터로 보낼 수 있습니다. 아르페지에이터 스냅샷 8개를 하드웨어에 직접 저장할 수 있고, Pot Style 인코더 곡선도 추가됐습니다. 업데이트는 Novation Components에서 무료로 받을 수 있습니다.</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-406</guid>
-      <category>업데이트</category>
       <category>프로오디오</category>
     </item>
 
