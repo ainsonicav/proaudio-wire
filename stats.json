@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-04T11:36:07Z",
+  "generated_at": "2026-12-04T23:37:22Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 29,
-    "month": 168,
-    "total": 460
+    "week": 35,
+    "month": 174,
+    "total": 466
   },
   "top_brands_week": [
     {
-      "brand": "Electro-Voice",
+      "brand": "Shure",
       "count": 1
     },
     {
-      "brand": "Lectrosonics",
+      "brand": "Neat",
       "count": 1
     },
     {
-      "brand": "Sound Devices",
+      "brand": "Martin Professional",
       "count": 1
     },
     {
-      "brand": "Lawo",
+      "brand": "Yamaha",
       "count": 1
     },
     {
-      "brand": "Meyer Sound",
+      "brand": "Behringer",
       "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 20,
-      "pct": 69
+      "count": 26,
+      "pct": 74
     },
     {
       "category": "컨슈머오디오",
@@ -45,29 +45,29 @@
     {
       "category": "레코딩소프트웨어",
       "count": 6,
-      "pct": 21
+      "pct": 17
     },
     {
       "category": "기타",
       "count": 3,
-      "pct": 10
+      "pct": 9
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 113,
-      "pct": 67
+      "count": 119,
+      "pct": 68
     },
     {
       "category": "컨슈머오디오",
       "count": 11,
-      "pct": 7
+      "pct": 6
     },
     {
       "category": "레코딩소프트웨어",
       "count": 30,
-      "pct": 18
+      "pct": 17
     },
     {
       "category": "기타",
@@ -78,7 +78,7 @@
   "latency_hours_month": {
     "median": 24.0,
     "p90": 96.0,
-    "sample": 168
+    "sample": 174
   },
   "source_health": [
     {
@@ -92,19 +92,24 @@
       "last": "2026-11-29"
     },
     {
+      "host": "gearnews.com",
+      "items": 26,
+      "last": "2026-12-03"
+    },
+    {
       "host": "blog.naver.com",
       "items": 25,
       "last": "2026-11-26"
     },
     {
-      "host": "gearnews.com",
-      "items": 23,
-      "last": "2026-12-02"
-    },
-    {
       "host": "gearspace.com",
       "items": 21,
       "last": "2026-11-27"
+    },
+    {
+      "host": "avnetwork.com",
+      "items": 11,
+      "last": "2026-12-04"
     },
     {
       "host": "martin-audio.com",
@@ -115,11 +120,6 @@
       "host": "soundcat.co.kr",
       "items": 11,
       "last": "2026-11-30"
-    },
-    {
-      "host": "avnetwork.com",
-      "items": 8,
-      "last": "2026-12-02"
     },
     {
       "host": "ikmultimedia.com",

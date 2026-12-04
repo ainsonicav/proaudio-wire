@@ -6,7 +6,67 @@
     <atom:link href="https://news.ainsonic.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>국내외 프로오디오 신제품, 펌웨어 업데이트, 공식 런칭 실시간 소식 피드</description>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
+
+    <item>
+      <title>[행사] Shure - MXA 마이크, IntelliMix 룸 키트, ShureCloud</title>
+      <link>https://news.ainsonic.com/n/news-474.html</link>
+      <description>IDC MarketScape가 AI 기반 스마트 회의실 하드웨어 평가에서 Shure를 리더로 선정했다. 평가 대상 12개 제조사 중 리더는 Cisco, HP, Shure 3곳뿐이며, 보고서는 2026년 10월 발표된 하이브리드 회의용 하드웨어 벤더 평가다. Shure는 MXA 마이크와 IntelliMix 룸 키트, ShureCloud 등으로 회의실 오디오를 공급하고 있으며, IntelliMix Bar Pro는 Microsoft Teams 인증을 받았다.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-474</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[신제품] Neat - Neat Port</title>
+      <link>https://news.ainsonic.com/n/news-475.html</link>
+      <description>Neat이 대형 회의실용 소형 연결 장치 Neat Port를 내놨다. 네트워크 연결·PoE 전원 방식으로 테이블 아래나 디스플레이 뒤에 설치할 수 있고, USB-C로 노트북을 연결해 화면 공유와 화상회의 참여, 추가 디스플레이 확장이 가능하다. Avocor와 Sony Pro BRAVIA와 검증됐고 Neat Pulse로 중앙 관리하며, Neat Open Apps와 AI 노코드 앱 제작 기능 Neat Studio도 함께 제공한다.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-475</guid>
+      <category>신제품</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[행사] Martin Professional - Tristan LED 팔로우스팟, ERA 300 프로파일, MAC Viper XIP</title>
+      <link>https://news.ainsonic.com/n/news-476.html</link>
+      <description>맨섬 공연장 VillaGaiety가 Martin과 Robert Juliat 장비로 무대 조명을 새로 갖췄다. Gaiety Theatre에 Robert Juliat Tristan LED 팔로우스팟 2대, Royal Hall 키 라이트에 Martin ERA 300 프로파일 7대를 먼저 들였고, 1년 뒤 MAC Viper XIP 14대와 Macula 팔로우스팟 2대를 추가했다. 1,600석 Royal Hall과 858석 Gaiety Theatre의 현대화다.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-476</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[신제품] Yamaha - MGP32X A, MGP24X A</title>
+      <link>https://news.ainsonic.com/n/news-477.html</link>
+      <description>야마하가 아날로그 믹서 MGP32X A와 MGP24X A를 내놨다. MGP32X A 기준 32라인 입력과 24개 D-PRE 마이크 프리앰프, 3밴드 X-pressive EQ와 노브 컴프레서를 갖췄고, REV-X 리버브 8종과 SPX 이펙트 16종의 듀얼 DSP를 담았다. USB 포트는 WAV/MP3 녹음·재생 전용으로 바뀌었으며 현재 예약 주문을 받고 있다.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-477</guid>
+      <category>신제품</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[신제품] Behringer - 76</title>
+      <link>https://news.ainsonic.com/n/news-478.html</link>
+      <description>베링거가 클래식 1176 FET 컴프레서를 재현한 Behringer 76을 공개했다. Rev D/E 회로를 본떠 MIDAS 트랜스포머와 디지털 안정화 서피스마운트·디스크리트 혼합 회로를 담았고, 현대 인터페이스의 높은 출력에 맞춘 패드 스위치를 더했다. 트래킹과 DAW 인서트 모두에 쓸 수 있으며 현재 예약 주문 중이고 수개월 내 출하된다.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-478</guid>
+      <category>신제품</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[신제품] Headliner - R4 Mark2, R2 Mark2</title>
+      <link>https://news.ainsonic.com/n/news-479.html</link>
+      <description>헤드라이너가 로터리 DJ 믹서 R4 Mark2와 R2 Mark2를 내놨다. ALPS 포텐셔미터와 3밴드 아이솔레이터 EQ는 그대로 두고 필터 회로와 포노·라인 입력 전환을 개선했으며, 어두운 목재 사이드 패널로 외관을 바꿨다. R4 Mark2는 4번 채널에 포노를 더해 턴테이블 4대까지 연결할 수 있고, R2 Mark2는 현재 구매할 수 있다.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-479</guid>
+      <category>신제품</category>
+      <category>프로오디오</category>
+    </item>
 
     <item>
       <title>[신제품] Electro-Voice - EVOLVE 30 G2</title>
@@ -346,66 +406,6 @@
       <guid isPermaLink="false">news-425</guid>
       <category>신제품</category>
       <category>컨슈머오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] qdc - BASALT (13mm 순수 다이아몬드 진동판 IEM)</title>
-      <link>https://news.ainsonic.com/n/news-426.html</link>
-      <description>사운드캣이 qdc의 싱글 다이내믹 플래그십 IEM BASALT 출시를 전했습니다. 13mm 순수 다이아몬드 진동판을 CVD(화학 기상 증착) 방식의 고순도 다결정 다이아몬드막으로 제작해, 다이아몬드 유사 탄소(DLC)를 코팅한 방식과 다르다고 설명했습니다. 재생 대역 5Hz~50kHz, 감도 102dB SPL/mW, 임피던스 19Ω, 차음 26dB이며 블랙 티타늄 하우징과 0.78mm 2핀 커넥터, 3.5mm·4.4mm 2in1 멀티 플러그 케이블(약 120cm)을 갖췄습니다.</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-426</guid>
-      <category>신제품</category>
-      <category>컨슈머오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] qdc - EVOLVER (10.6mm DD·MST 복합 동축 IEM)</title>
-      <link>https://news.ainsonic.com/n/news-421.html</link>
-      <description>qdc가 일본 아유토(Aiuto)와 공동 기획한 유니버설 인이어 EVOLVER를 공개했습니다. 기존 엔트리 모델 SUPERIOR의 상위에 놓이는 모델로, 10.6mm 다이내믹 드라이버(20μm 알루미늄 진동판)와 10.6mm MST 드라이버(비정질 FeSiBCuNb 합금 진동판)를 하나의 복합 동축 구조로 묶었습니다. 재생 대역 10Hz~50kHz, 감도 105dB SPL/mW, 임피던스 13Ω, 차음 26dB이며 0.78mm 2핀 4심 은도금동 케이블(약 120cm)에 3.5mm·4.4mm 교체형 플러그를 씁니다. 빛의 각도에 따라 색이 바뀌는 Magic Powder 페이스플레이트를 적용했습니다.</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-421</guid>
-      <category>신제품</category>
-      <category>컨슈머오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] NICEHCK - NX7 MK4</title>
-      <link>https://news.ainsonic.com/n/news-422.html</link>
-      <description>사운드캣이 NICEHCK의 하이브리드 인이어 NX7 MK4를 국내에 곧 선보입니다. NX7 시리즈 4세대로, 한쪽에 다이내믹 2기(10mm 베릴륨 도금)와 밸런스드 아마추어 4기, 7층 압전 세라믹 1기를 합친 2DD+4BA+1PZT 구성입니다. 노즐 필터를 골드·레드·블랙 3종으로 교체해 밸런스·중고음·저음 성향을 바꿀 수 있고 감도는 필터에 따라 110~113dB/mW입니다. 재생 대역 20Hz~28kHz, 임피던스 39Ω이며 스태빌라이즈드 우드 페이스플레이트에 OCC·은도금 혼합 0.78mm 2핀 케이블(약 1.2m)을 씁니다.</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-422</guid>
-      <category>신제품</category>
-      <category>컨슈머오디오</category>
-    </item>
-
-    <item>
-      <title>[업데이트] Melbourne Instruments - ROTO-CONTROL Cubase·FL Studio 네이티브 지원</title>
-      <link>https://news.ainsonic.com/n/news-416.html</link>
-      <description>멜버른 인스트루먼츠의 모터라이즈 미디 컨트롤러 로토-컨트롤이 큐베이스와 FL 스튜디오 네이티브 지원을 추가했다. 큐베이스에서는 마우스를 올린 페이더나 플러그인 노브를 AI 노브가 그대로 이어받아 조작하고, FL 스튜디오에서는 채널 랙에서 스텝을 누른 채 노브를 돌려 래칫을 넣을 수 있다. 기존 로직 프로, 비트윅, 에이블톤 라이브에 이어 지원 DAW가 다섯 개로 늘었다. 업데이트는 제조사 홈페이지에서 무료로 받을 수 있다.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-416</guid>
-      <category>업데이트</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] wozLOL - FoxWizard Hella, FoxWizard OG MKII</title>
-      <link>https://news.ainsonic.com/n/news-417.html</link>
-      <description>wozLOL이 미디 라우팅과 라이브 연주 도구를 담은 초소형 멀티툴 폭스위자드 헬라와 OG MK2를 내놨다. 헬라는 컴퓨터 없이 USB 미디 장비를 직접 연결하고 USB 허브와 블루투스 미디를 지원한다. 두 모델 모두 브라우저에서 설정하고 본체에 16개 프리셋을 저장하며, DIN과 TRS 미디 장비를 연결한다. 헬라 65달러, OG MK2 35달러에 블랙프라이데이 특가로 판매 중이다.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-417</guid>
-      <category>신제품</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] K-array - Tornado-KT2, Vyper-KV25 I, GA201</title>
-      <link>https://news.ainsonic.com/n/news-413.html</link>
-      <description>네덜란드 힐베르쉼의 '사운드 앤 비전 미디어 뮤지엄'에 K-array 오디오 시스템이 구축됐습니다. 스크린 없는 미디어 박물관을 목표로 5년 기획과 2년 반 리노베이션을 거쳐 재개관했고, 5개 구역을 잇는 300m 길이의 LED 조형물 '미디어 리액터'와 50여 개 인터랙티브 전시물, 70시간 분량의 시청각 자료가 들어갔습니다. 기존에는 전시 구역 간 소음이 섞였는데, 천장과 벽면 흡음 처리 후 지향성 스피커로 구역별 사운드를 분리해 1m 옆 관람객에게 소리가 새지 않도록 했습니다. 벽면용 2인치 포인트 소스 Tornado-KT2, 길이 26cm 초슬림 라인어레이 Vyper-KV25 I, 2x125W 미니 앰프 GA201이 쓰였고, 광역 구간은 Dante 기반 Q-SYS DSP로 통합 관리됩니다.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-413</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
     </item>
 
   </channel>
