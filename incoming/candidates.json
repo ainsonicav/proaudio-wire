@@ -1,5 +1,19 @@
 [
   {
+    "source": "dasansr",
+    "sourceName": "다산SR 블로그",
+    "title": "다산에스알_K-Array. K-framework3 를 활용한 음향 시뮬레이션",
+    "link": "https://blog.naver.com/dasansr/224488344726?fromRss=true&trackingCode=rss",
+    "sourceDate": "2026-11-23",
+    "date": "2026-11-23",
+    "brand": "",
+    "company": "다산SR",
+    "category": "프로오디오",
+    "isDomestic": true,
+    "evidence": "#Karray #Kframework #시뮬레이션 #AutoSplay 안녕하세요. 다산에스알입니다. 최근 K-array 본사의 알레산드로 사우델리 Alessandro Saudelli와 마테오 바르바로 Matteo Barbaro가 다산에스알을 방문해 기술 교육을 진행했습니다. 이번 교육에서는 K-framework3를 활용한 음향 시스템 설계부터 커버리지 최적화, 스피커와 앰프 매칭까지 실무에 필요한 기능을 살펴보았습니다. K-framework는 K-array의 음향 시스템 설계 소프트웨어로, 공간에 따른 스피커 배치와 소리의 분포를 시뮬레이션하고 시스템 구성을 검토할 수 있습니다. 공간에 맞는 소리를 설계하는 K-framework 3 K-framework3는 K-array의 음향 시스템 설계 및 시뮬레이션 소프",
+    "fetchedAt": "2026-12-05T07:33+09:00"
+  },
+  {
     "source": "gearnews",
     "sourceName": "Gearnews",
     "title": "Neon Egg Obsolescence: A Limited Edition Multi-Effects Pedal with Huge Creative Potential",
@@ -543,20 +557,6 @@
     "category": "프로오디오",
     "isDomestic": false,
     "evidence": "This compact, cost-effective 1G AVoIP transceiver delivers visually lossless 4K60 4:4:4 video with ultra-low latency.",
-    "fetchedAt": "2026-12-03T11:32+09:00"
-  },
-  {
-    "source": "avnetwork",
-    "sourceName": "AVNetwork",
-    "title": "Top Integrators 2026: AI Workflows",
-    "link": "https://www.avnetwork.com/news/top-integrators-2026-ai-workflows",
-    "sourceDate": "2026-12-02",
-    "date": "2026-12-02",
-    "brand": "",
-    "company": "AVNetwork",
-    "category": "프로오디오",
-    "isDomestic": false,
-    "evidence": "To the surprise of absolutely no one, AI is having a positive impact on Pro AV integrators.",
     "fetchedAt": "2026-12-03T11:32+09:00"
   }
 ]
