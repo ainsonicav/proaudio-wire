@@ -1,27 +1,15 @@
 {
-  "generated_at": "2026-12-03T23:37:31Z",
+  "generated_at": "2026-12-04T11:36:07Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 37,
-    "month": 176,
+    "week": 29,
+    "month": 168,
     "total": 460
   },
   "top_brands_week": [
-    {
-      "brand": "Audient",
-      "count": 2
-    },
-    {
-      "brand": "NICEHCK",
-      "count": 2
-    },
-    {
-      "brand": "qdc",
-      "count": 2
-    },
     {
       "brand": "Electro-Voice",
       "count": 1
@@ -29,44 +17,56 @@
     {
       "brand": "Lectrosonics",
       "count": 1
+    },
+    {
+      "brand": "Sound Devices",
+      "count": 1
+    },
+    {
+      "brand": "Lawo",
+      "count": 1
+    },
+    {
+      "brand": "Meyer Sound",
+      "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 22,
-      "pct": 59
+      "count": 20,
+      "pct": 69
     },
     {
       "category": "컨슈머오디오",
-      "count": 5,
-      "pct": 14
+      "count": 0,
+      "pct": 0
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 7,
-      "pct": 19
+      "count": 6,
+      "pct": 21
     },
     {
       "category": "기타",
       "count": 3,
-      "pct": 8
+      "pct": 10
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 119,
-      "pct": 68
+      "count": 113,
+      "pct": 67
     },
     {
       "category": "컨슈머오디오",
       "count": 11,
-      "pct": 6
+      "pct": 7
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 32,
+      "count": 30,
       "pct": 18
     },
     {
@@ -77,8 +77,8 @@
   ],
   "latency_hours_month": {
     "median": 24.0,
-    "p90": 120.0,
-    "sample": 176
+    "p90": 96.0,
+    "sample": 168
   },
   "source_health": [
     {
