@@ -6,7 +6,47 @@
     <atom:link href="https://news.ainsonic.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>국내외 프로오디오 신제품, 펌웨어 업데이트, 공식 런칭 실시간 소식 피드</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 GMT</lastBuildDate>
+
+    <item>
+      <title>[신제품] ebbandflow - Lanes</title>
+      <link>https://news.ainsonic.com/n/news-487.html</link>
+      <description>ebbandflow가 멀티팀브럴 샘플 플레이그라운드 가상 악기 Lanes를 출시했습니다. 8개의 독립 샘플러 레인을 갖추고 각 레인마다 스트림, 그래뉼러 등 6가지 재생 엔진을 선택할 수 있습니다. 사용자 샘플을 불러올 수 있고 출시 번들로 현악 5중주 텍스처 샘플팩 Rosin이 포함됩니다. VST3, AU, AAX를 지원하며 출시 특가 79달러에 판매 중입니다.</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-487</guid>
+      <category>신제품</category>
+      <category>레코딩소프트웨어</category>
+    </item>
+
+    <item>
+      <title>[신제품] Sacred Audio; Push and Groove; NUSofting - Mantra, Beadscape Core, Sinnah 2.0</title>
+      <link>https://news.ainsonic.com/n/news-488.html</link>
+      <description>이번 주 무료 플러그인 3종을 모았습니다. Sacred Audio Mantra는 템포 동기 LFO 셰이퍼와 트랜스 게이트, Push and Groove Beadscape Core는 Mutable Instruments Beads 스타일의 그래뉼러 이펙트, NUSofting Sinnah 2.0은 공명 딜레이 네트워크 방식의 독특한 소프트웨어 신스입니다. 세 플러그인 모두 무료로 제공되며 macOS와 Windows에서 VST3, AU 형식으로 쓸 수 있습니다.</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-488</guid>
+      <category>신제품</category>
+      <category>레코딩소프트웨어</category>
+    </item>
+
+    <item>
+      <title>[신제품] Neutrik - DR Series</title>
+      <link>https://news.ainsonic.com/n/news-486.html</link>
+      <description>Neutrik이 LDI 2026에서 리어 마운트 설치 방식의 DR 시리즈 섀시 커넥터를 공개합니다. 3극·5극 XLR 암수 4종과 CAT5e용 etherCON 암 1종 등 5종으로 구성되며 IP65 방수·방진 등급을 갖췄습니다. 수직 PCB 접점과 후면 장착 구조로 장비 내부 공간을 아끼고 패널 장착을 간단하게 했습니다. 라이브, 설치, 방송, 산업 현장용으로 설계됐습니다.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-486</guid>
+      <category>신제품</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[신제품] Scaler Music - Liquify</title>
+      <link>https://news.ainsonic.com/n/news-489.html</link>
+      <description>Scaler Music이 톤 셰이핑 플러그인 Liquify를 출시했습니다. 하모니, 컬러, 에어, 위스, 스페이스 5단계 프로세싱을 갖췄고 특허받은 하모닉 기술로 키와 스케일에 맞는 주파수를 다듬습니다. 5개 단계의 순서를 자유롭게 바꿀 수 있고 매크로 컨트롤 5개를 제공합니다. VST3, AU, AAX를 지원하며 2027년 1월 18일까지 출시 특가 69달러에 판매합니다.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-489</guid>
+      <category>신제품</category>
+      <category>레코딩소프트웨어</category>
+    </item>
 
     <item>
       <title>[신제품] Allen &amp; Heath - GX2412, DX168-R, DX84</title>
@@ -366,46 +406,6 @@
       <guid isPermaLink="false">news-447</guid>
       <category>업데이트</category>
       <category>기타</category>
-    </item>
-
-    <item>
-      <title>[업데이트] Polyend - MESS 펌웨어 1.3 (Endless Player)</title>
-      <link>https://news.ainsonic.com/n/news-448.html</link>
-      <description>Polyend가 멀티이펙트 스텝 시퀀서 페달 MESS의 펌웨어 1.3을 공개했다. 새로 추가된 Endless Player로 AI 프롬프트에 맞춰 만들어진 Endless 이펙트를 MESS의 네 트랙 어디에든 올려 시퀀싱과 퍼포먼스에 함께 쓸 수 있다. 업데이트는 Polyend 사이트에서 무료로 받을 수 있고, MESS 가격은 549달러·599유로다.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-448</guid>
-      <category>업데이트</category>
-      <category>기타</category>
-    </item>
-
-    <item>
-      <title>[업데이트] Novation - Launch Control XL Mk3, Audient iD2+·iD4+, Expressive E Osmose CE</title>
-      <link>https://news.ainsonic.com/n/news-442.html</link>
-      <description>MusicTech가 뽑은 2026년 스튜디오 장비에 노베이션 Launch Control XL Mk3, 오디언트 iD2+·iD4+, Expressive E Osmose CE가 선정됐다. Launch Control XL Mk3는 여러 DAW 지원과 USB-C·5핀 MIDI 3포트를, iD 시리즈는 클래스 A 프리앰프와 Analogue Tone Suite·RoomTune을, Osmose CE는 개별 피치 벤드와 다성 애프터터치를 강점으로 꼽혔다.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-442</guid>
-      <category>업데이트</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[업데이트] XLN Audio - Addictive Drums 2 Studio Rock Kit (ADAM Audio 사용자 무료)</title>
-      <link>https://news.ainsonic.com/n/news-443.html</link>
-      <description>ADAM Audio 사용자 플랫폼 TheCollective를 통해 XLN Audio의 Addictive Drums 2 Studio Rock Drum Kit를 ADAM Audio 제품 소유자에게 무료로 제공한다. Tama Starclassic·Pearl Masterworks 킥과 Ferrone 스네어, Paiste·Sabian 심벌로 구성됐고 수천 개 리듬 비트와 믹스 레디 프리셋, DAW 템포 동기화를 지원한다. VST·VST3·AU·AAX와 스탠드얼론을 지원한다.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-443</guid>
-      <category>업데이트</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[업데이트] Universal Audio - Paradise Guitar Studio 2</title>
-      <link>https://news.ainsonic.com/n/news-446.html</link>
-      <description>Universal Audio가 기타 톤 라이브러리 Paradise Guitar Studio 2를 내놨다. Beast '83, ANTI 1992, Knuckles '92 등 앰프 3종을 추가해 총 15개 앰프, 50개 이상 마이크·캐비닛 조합, 30개 이상 이펙트를 담았고 프리셋 약 200개가 늘었다. 아티스트·톤 설명으로 검색하는 기능과 베이스용 1x15·2x15 캐비닛도 더했다. 12월 31일까지 출시 특가로 판매한다.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-446</guid>
-      <category>업데이트</category>
-      <category>레코딩소프트웨어</category>
     </item>
 
   </channel>
