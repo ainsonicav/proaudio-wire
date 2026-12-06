@@ -2,6 +2,20 @@
   {
     "source": "gearnews",
     "sourceName": "Gearnews",
+    "title": "Mantra, Beadscape Core, Sinnah 2.0: Free Plugins of the Week",
+    "link": "https://www.gearnews.com/mantra-free-plugins/",
+    "sourceDate": "2026-12-06",
+    "date": "2026-12-06",
+    "brand": "",
+    "company": "Gearnews",
+    "category": "레코딩소프트웨어",
+    "isDomestic": false,
+    "evidence": "Mantra is an LFO shaper and trance gate, Beadscape Core delivers Beads-style granular FX, and Sinnah 2.0 is a unique software synth: Free plugins of the week! The post Mantra, Beadscape Core, Sinnah 2.0: Free Plugins of the Week appeared first on gearnews.com .",
+    "fetchedAt": "2026-12-06T16:44+09:00"
+  },
+  {
+    "source": "gearnews",
+    "sourceName": "Gearnews",
     "title": "FPGA Oscillators: The Speed of Sound",
     "link": "https://www.gearnews.com/fpga-oscillators-synth/",
     "sourceDate": "2026-12-06",
@@ -543,20 +557,6 @@
     "category": "프로오디오",
     "isDomestic": false,
     "evidence": "Three products from Liberty AV help ensure seamless, flexible, and scalable collaboration in classroom, conference room, training space and multi-room environments.",
-    "fetchedAt": "2026-12-04T13:28+09:00"
-  },
-  {
-    "source": "avnetwork",
-    "sourceName": "AVNetwork",
-    "title": "Top Integrators 2026: Workforce Challenges",
-    "link": "https://www.avnetwork.com/news/top-integrators-2026-workforce-challenges",
-    "sourceDate": "2026-12-03",
-    "date": "2026-12-03",
-    "brand": "",
-    "company": "AVNetwork",
-    "category": "프로오디오",
-    "isDomestic": false,
-    "evidence": "Pro AV has questions about its workforce. Integrators offer some answers.",
     "fetchedAt": "2026-12-04T13:28+09:00"
   }
 ]
