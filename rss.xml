@@ -6,7 +6,57 @@
     <atom:link href="https://news.ainsonic.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>국내외 프로오디오 신제품, 펌웨어 업데이트, 공식 런칭 실시간 소식 피드</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
+
+    <item>
+      <title>[행사] RME - Babyface Pro FS</title>
+      <link>https://news.ainsonic.com/n/news-490.html</link>
+      <description>RME의 오디오 인터페이스 Babyface Pro FS가 KVR Audio의 '2026 Readers' Choice Awards'에서 최고의 하드웨어 오디오 인터페이스 부문에 선정됐다. 회원 추천과 투표로 정해지는 상이며, 지난해 같은 부문은 Focusrite Scarlett 18i20 4세대가 받았다. 12입력 12출력 USB 인터페이스로, 디지털 제어 마이크 프리앰프 2개와 SteadyClock FS, TotalMix FX, ADAT 확장성을 갖췄다.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-490</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[행사] L-Acoustics - K1, K2, KS28</title>
+      <link>https://news.ainsonic.com/n/news-491.html</link>
+      <description>러시가 10여 년 만의 대규모 투어 'Fifty Something'에 L-Acoustics K 시리즈를 메인 시스템으로 쓰고 있다. Clair Global이 공급한 시스템은 K1·K2 라인 어레이와 KS28 서브우퍼, A 시리즈로 구성되며, 전 좌석에 모노로 합치지 않는 스테레오 커버리지를 제공한다. 투어는 6월 7일 미국 잉글우드 Kia Forum에서 시작했고, 시스템 엔지니어는 무대 위로 새는 소리를 줄인 지향성 제어를 강점으로 꼽았다.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-491</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[행사] Martin Audio - WPS (Meymandi Concert Hall)</title>
+      <link>https://news.ainsonic.com/n/news-492.html</link>
+      <description>미국 노스캐롤라이나주 롤리의 메이먼디 콘서트홀(1,587석)에 Martin Audio WPS 라인 어레이가 상설 설치됐다. 좌우 각 14개의 WPS 엘리먼트와 SXCF118 카디오이드 서브우퍼 4개, FlexPoint FP6 프런트 필 8개로 구성되며 iK42 앰프로 구동한다. RMB Audio가 시공했고, 무대 앞 100dB에서 무대 뒤 80dB 수준으로 뒤쪽 소리를 20dB 줄이는 하드 어보이드 기능을 활용했다고 밝혔다.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-492</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[신제품] SoundTube - DSM-16</title>
+      <link>https://news.ainsonic.com/n/news-493.html</link>
+      <description>SoundTube가 Dante 시스템 매니저 DSM-16의 출하를 시작했다. Dante와 AES67을 지원하는 네트워크 오디오 분배 플랫폼으로, 최대 16개 모노 또는 8개 스테레오 존을 관리하고 24비트/48kHz 비압축 오디오를 다룬다. 브라우저 기반 인터페이스로 설정·모니터링·관리를 할 수 있고, Crestron·Control4·Q-SYS와 연동된다. 식당·호텔·상업 시설과 홈 오디오 설치를 겨냥했다.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-493</guid>
+      <category>신제품</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[행사] DPA - 4099</title>
+      <link>https://news.ainsonic.com/n/news-494.html</link>
+      <description>작곡가 겸 사운드 디자이너 애덤 라스티우카가 게임 '기어스 오브 워: E-Day'의 음악과 사운드 디자인에 DPA 4099 인스트루먼트 마이크를 활용했다. 4년 가까이 작업해 25시간이 넘는 음악을 만들었으며, 악기의 특정 부위에 마이크를 부착해 개별 디테일을 포착하고 믹스에서 비중을 조절했다. 홍수로 스튜디오를 잃은 뒤 12×15피트 규모의 작은 방에서 대부분을 녹음했다.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-494</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
 
     <item>
       <title>[신제품] ebbandflow - Lanes</title>
@@ -356,56 +406,6 @@
       <guid isPermaLink="false">news-453</guid>
       <category>행사</category>
       <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] 1 SOUND - Cannon C6i·C5i, SUB28, WSUB45</title>
-      <link>https://news.ainsonic.com/n/news-454.html</link>
-      <description>미국 뉴저지 플레밍턴의 유서 깊은 유니언 호텔이 식당·엔터테인먼트 공간으로 재개발되면서 1 SOUND 스피커 시스템이 들어갔습니다. ISW 디자인이 시공을 맡아 1층 바와 라운지에는 커스텀 색상 캐넌 C6i와 SUB28 서브우퍼를, 스테이크하우스와 프라이빗 다이닝룸에는 캐넌 C5i와 WSUB45를 설치했습니다. 서브우퍼는 연회석과 목공 안에 숨겼고, 맞은편 개발 현장에도 같은 제조사를 쓸 계획입니다.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-454</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] Martin Audio - WPL 라인어레이 (배터시 파크 불꽃축제)</title>
-      <link>https://news.ainsonic.com/n/news-455.html</link>
-      <description>런던 배터시 파크 불꽃축제에 dBS 솔루션이 마틴 오디오 웨이브프런트 프리시전 전 라인업을 투입했습니다. 11월 7~8일 이틀간 10만 명이 찾은 행사에서 메인 좌우에 WPL 10개씩, 센터에 WPS 8개를 걸었고, 95m 떨어진 딜레이 타워 2곳에 WPC 10개씩을 세웠습니다. DISPLAY 3 소프트웨어로 설계해 현장 90dB대 중후반, 인근 주거지 60dB대 중후반을 기록했고, 빅탑 애프터파티에는 WPC와 WPM을 썼습니다.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-455</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[업데이트] Audient - ASP800</title>
-      <link>https://news.ainsonic.com/n/news-456.html</link>
-      <description>오디언트가 2015년 출시한 8채널 마이크 프리앰프 ASP800의 생산을 종료했습니다. 콘솔 마이크 프리앰프 설계와 ADAT 출력을 담은 랙 유닛으로, 레거시 서포트 단계에 들어갔습니다. 해당 제품은 3년 보증을 유지하고 최종 생산일로부터 3년간 기술 지원을 받으며, 수리와 예비 부품은 재고 범위 안에서 최대 5년간 제공됩니다. 설명서와 펌웨어 다운로드는 계속 이용할 수 있습니다.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-456</guid>
-      <category>업데이트</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] Waves - Rogue Modules, Rogue Rack</title>
-      <link>https://news.ainsonic.com/n/news-458.html</link>
-      <description>웨이브스가 덜 알려진 아날로그 장비를 모델링한 프로세서 6종 모음 Rogue Modules를 출시했습니다. 신경망 모델링으로 새추레이션과 디스토션, 모듈레이션, 딜레이, 로파이 색감을 재현했고, 1970년대 콘솔 모듈에서 따온 Brutewall과 4가지 드라이브 캐릭터의 Overdrive, 빈티지 샘플러 컨버터를 모델링한 SampTone 등을 담았습니다. 모듈을 쌓고 재배열하는 Rogue Rack 환경이 함께 제공됩니다.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-458</guid>
-      <category>신제품</category>
-      <category>레코딩소프트웨어</category>
-    </item>
-
-    <item>
-      <title>[업데이트] Kodamo - EssenceFM MKII 펌웨어 8.0</title>
-      <link>https://news.ainsonic.com/n/news-447.html</link>
-      <description>Kodamo가 6-op FM 신시사이저 EssenceFM의 펌웨어 8.0을 공개했다. 6dB/oct 필터를 MASK 1에서 가져온 12dB/oct로 교체했고, DX7처럼 피드백을 더 세게 밀어붙일 수 있게 했으며 내부 파형은 512샘플 보간 방식에서 1024샘플 무보간으로 늘렸다. 저장된 패치 가운데 필터나 피드백을 쓰는 사운드는 이전과 다르게 들릴 수 있어 필요하면 7.1로 되돌릴 수 있고, 새 팩토리 보이스도 예정돼 있다.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-447</guid>
-      <category>업데이트</category>
-      <category>기타</category>
     </item>
 
   </channel>
