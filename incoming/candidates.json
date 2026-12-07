@@ -1,5 +1,47 @@
 [
   {
+    "source": "gearnews",
+    "sourceName": "Gearnews",
+    "title": "UDO Audio DMNO Firmware 1.7 Puts a Little Super 6 in Your Black and White",
+    "link": "https://www.gearnews.com/udo-audio-dmno-synth/",
+    "sourceDate": "2026-12-07",
+    "date": "2026-12-07",
+    "brand": "",
+    "company": "Gearnews",
+    "category": "레코딩소프트웨어",
+    "isDomestic": false,
+    "evidence": "Firmware 1.7 for the UDO Audio DMNO adds a new arpeggiator and most of all brings a Super 6-style oscillator to the black and white ball. The post UDO Audio DMNO Firmware 1.7 Puts a Little Super 6 in Your Black and White appeared first on gearnews.com .",
+    "fetchedAt": "2026-12-07T09:20+09:00"
+  },
+  {
+    "source": "gearnews",
+    "sourceName": "Gearnews",
+    "title": "The Art of Controlled Chaos in Electronic Music Production",
+    "link": "https://www.gearnews.com/the-art-of-controlled-chaos-studio/",
+    "sourceDate": "2026-12-07",
+    "date": "2026-12-07",
+    "brand": "",
+    "company": "Gearnews",
+    "category": "레코딩소프트웨어",
+    "isDomestic": false,
+    "evidence": "We explore the art of controlled chaos within the context of electronic music production, including creative tools to inspire the different stages. The post The Art of Controlled Chaos in Electronic Music Production appeared first on gearnews.com .",
+    "fetchedAt": "2026-12-07T09:20+09:00"
+  },
+  {
+    "source": "avnetwork",
+    "sourceName": "AVNetwork",
+    "title": "Liberty AV Makes Collaboration Easy",
+    "link": "https://www.avnetwork.com/features/liberty-av-makes-collaboration-easy",
+    "sourceDate": "2026-12-03",
+    "date": "2026-12-03",
+    "brand": "",
+    "company": "AVNetwork",
+    "category": "프로오디오",
+    "isDomestic": false,
+    "evidence": "Three products from Liberty AV help ensure seamless, flexible, and scalable collaboration in classroom, conference room, training space and multi-room environments.",
+    "fetchedAt": "2026-12-07T09:20+09:00"
+  },
+  {
     "source": "avnetwork",
     "sourceName": "AVNetwork",
     "title": "Top Integrators 2026: Workforce Challenges",
@@ -515,48 +557,6 @@
     "category": "레코딩소프트웨어",
     "isDomestic": false,
     "evidence": "The Yamaha MGP mixer series continues to offer an analog option for engineers with the same trusted architecture and flexible digital effects. The post Yamaha MGP32X A and MGP24X A: Keeping Analog Alive appeared first on gearnews.com .",
-    "fetchedAt": "2026-12-04T13:28+09:00"
-  },
-  {
-    "source": "gearnews",
-    "sourceName": "Gearnews",
-    "title": "Behringer 76: An 1176 For 200 Bucks!",
-    "link": "https://www.gearnews.com/behringer-76-studio/",
-    "sourceDate": "2026-12-03",
-    "date": "2026-12-03",
-    "brand": "",
-    "company": "Gearnews",
-    "category": "레코딩소프트웨어",
-    "isDomestic": false,
-    "evidence": "The Behringer 76 is an ultra-affordable recreation of the classic 1176 FET compressor, used on countless recordings since its introduction. The post Behringer 76: An 1176 For 200 Bucks! appeared first on gearnews.com .",
-    "fetchedAt": "2026-12-04T13:28+09:00"
-  },
-  {
-    "source": "avnetwork",
-    "sourceName": "AVNetwork",
-    "title": "Evel Knievel Rides Again... with Epson Projection",
-    "link": "https://www.avnetwork.com/news/evel-knievel-rides-again-with-epson-projection",
-    "sourceDate": "2026-12-03",
-    "date": "2026-12-03",
-    "brand": "",
-    "company": "AVNetwork",
-    "category": "프로오디오",
-    "isDomestic": false,
-    "evidence": "Now you can immerse yourself in flame-covered motorcycles, his iconic rocket, and much more in Las Vegas.",
-    "fetchedAt": "2026-12-04T13:28+09:00"
-  },
-  {
-    "source": "avnetwork",
-    "sourceName": "AVNetwork",
-    "title": "SCN Stocking Stuffers: Aurora Multimedia DTU-8",
-    "link": "https://www.avnetwork.com/products/scn-stocking-stuffers-aurora-multimedia-dtu-8",
-    "sourceDate": "2026-12-03",
-    "date": "2026-12-03",
-    "brand": "",
-    "company": "AVNetwork",
-    "category": "프로오디오",
-    "isDomestic": false,
-    "evidence": "One little box opens up eight channels of possibilities.",
     "fetchedAt": "2026-12-04T13:28+09:00"
   }
 ]
