@@ -671,7 +671,8 @@
     "summary": "재즈 앳 링컨 센터 오케스트라가 투어 음향 시스템에 DiGiCo Quantum326 Pulse 콘솔과 SD-Rack을 추가했습니다. 연간 100회 이상 공연하는 15인조 오케스트라의 투어를 지원하며, 빈티지 킹 오디오를 통해 구매했고 스티브·재니스 밀러 부부가 후원했습니다. 32비트 Stadius 마이크 프리앰프의 투명한 음질이 선택 이유였고, Mustard 프로세싱과 Spice Rack 이펙트, 가상 사운드체크도 투어 워크플로에 활용합니다.",
     "type": "행사",
     "addedDate": "2026-12-02",
-    "imageTried": "2026-12-01:g"
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fdigico.biz%2Fwp-content%2Fuploads%2F2024%2F07%2FUntitled-3-scaled.jpg&w=640&default=1",
+    "imageSource": "search"
   },
   {
     "id": "news-454",
@@ -797,7 +798,7 @@
     "evidence": "The new version of the plugin host and setlist manager adds much-requested features like audio input, audio track playback, a PDF viewer, better MIDI routing, MIDI clock, a StageBox plugin suite including two instruments and a sampler, and more.",
     "status": "published",
     "addedDate": "2026-12-01",
-    "imageTried": "2026-12-01:g"
+    "imageTried": "2026-12-08:g"
   },
   {
     "id": "news-450",
@@ -1759,7 +1760,7 @@
     "summary": "Cherry Audio가 1985년 Korg DW-8000 하이브리드 신시사이저를 재현한 가상악기 DW-8K를 출시했습니다. 듀얼 레이어 구조로 레이어당 16보이스 폴리포니를 제공하고 MPE와 폴리포닉 애프터터치, 아르페지에이터, 스텝 시퀀서를 갖췄습니다. 원본 팩토리 프리셋 128개와 신규 프리셋 400개 이상이 들어 있습니다. 가격은 69달러이며 30일 무료 체험이 가능합니다.",
     "type": "신제품",
     "addedDate": "2026-11-25",
-    "imageTried": "2026-12-01:g"
+    "imageTried": "2026-12-08:g"
   },
   {
     "id": "news-399",
