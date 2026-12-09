@@ -1,84 +1,84 @@
 {
-  "generated_at": "2026-12-09T07:46:05Z",
+  "generated_at": "2026-12-09T23:41:03Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 28,
-    "month": 168,
-    "total": 481
+    "week": 34,
+    "month": 174,
+    "total": 487
   },
   "top_brands_week": [
+    {
+      "brand": "Martin Audio",
+      "count": 2
+    },
     {
       "brand": "Electro-Voice",
       "count": 2
     },
     {
-      "brand": "RME",
+      "brand": "Riedel",
       "count": 1
     },
     {
-      "brand": "L-Acoustics",
+      "brand": "RØDE",
       "count": 1
     },
     {
-      "brand": "Martin Audio",
-      "count": 1
-    },
-    {
-      "brand": "SoundTube",
+      "brand": "KRK Systems",
       "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 23,
-      "pct": 82
+      "count": 26,
+      "pct": 76
     },
     {
       "category": "컨슈머오디오",
-      "count": 0,
-      "pct": 0
+      "count": 1,
+      "pct": 3
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 4,
-      "pct": 14
+      "count": 5,
+      "pct": 15
     },
     {
       "category": "기타",
-      "count": 1,
-      "pct": 4
+      "count": 2,
+      "pct": 6
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 112,
-      "pct": 67
+      "count": 115,
+      "pct": 66
     },
     {
       "category": "컨슈머오디오",
-      "count": 9,
-      "pct": 5
+      "count": 10,
+      "pct": 6
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 32,
+      "count": 33,
       "pct": 19
     },
     {
       "category": "기타",
-      "count": 15,
+      "count": 16,
       "pct": 9
     }
   ],
   "latency_hours_month": {
     "median": 24.0,
     "p90": 96.0,
-    "sample": 168
+    "sample": 174
   },
   "source_health": [
     {
@@ -93,33 +93,33 @@
     },
     {
       "host": "gearnews.com",
-      "items": 29,
-      "last": "2026-12-06"
+      "items": 30,
+      "last": "2026-12-09"
     },
     {
       "host": "blog.naver.com",
-      "items": 25,
-      "last": "2026-11-26"
+      "items": 26,
+      "last": "2026-12-09"
     },
     {
       "host": "gearspace.com",
-      "items": 21,
-      "last": "2026-11-27"
+      "items": 22,
+      "last": "2026-12-09"
     },
     {
       "host": "soundcat.co.kr",
-      "items": 12,
-      "last": "2026-12-07"
+      "items": 13,
+      "last": "2026-12-09"
     },
     {
       "host": "martin-audio.com",
-      "items": 12,
-      "last": "2026-12-07"
+      "items": 13,
+      "last": "2026-12-09"
     },
     {
       "host": "avnetwork.com",
-      "items": 11,
-      "last": "2026-12-04"
+      "items": 12,
+      "last": "2026-12-09"
     },
     {
       "host": "ikmultimedia.com",
