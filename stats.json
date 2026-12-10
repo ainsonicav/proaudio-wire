@@ -1,21 +1,17 @@
 {
-  "generated_at": "2026-12-09T23:41:37Z",
+  "generated_at": "2026-12-10T11:22:37Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 34,
-    "month": 174,
+    "week": 23,
+    "month": 167,
     "total": 487
   },
   "top_brands_week": [
     {
       "brand": "Martin Audio",
-      "count": 2
-    },
-    {
-      "brand": "Electro-Voice",
       "count": 2
     },
     {
@@ -29,35 +25,39 @@
     {
       "brand": "KRK Systems",
       "count": 1
+    },
+    {
+      "brand": "Roland",
+      "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 26,
-      "pct": 76
+      "count": 16,
+      "pct": 70
     },
     {
       "category": "컨슈머오디오",
       "count": 1,
-      "pct": 3
+      "pct": 4
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 5,
-      "pct": 15
+      "count": 4,
+      "pct": 17
     },
     {
       "category": "기타",
       "count": 2,
-      "pct": 6
+      "pct": 9
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 115,
-      "pct": 66
+      "count": 112,
+      "pct": 67
     },
     {
       "category": "컨슈머오디오",
@@ -66,19 +66,19 @@
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 33,
+      "count": 31,
       "pct": 19
     },
     {
       "category": "기타",
-      "count": 16,
-      "pct": 9
+      "count": 14,
+      "pct": 8
     }
   ],
   "latency_hours_month": {
     "median": 24.0,
     "p90": 96.0,
-    "sample": 174
+    "sample": 167
   },
   "source_health": [
     {
