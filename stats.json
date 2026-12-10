@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-10T11:22:37Z",
+  "generated_at": "2026-12-10T23:50:05Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 23,
-    "month": 167,
-    "total": 487
+    "week": 28,
+    "month": 172,
+    "total": 492
   },
   "top_brands_week": [
+    {
+      "brand": "Shure",
+      "count": 2
+    },
     {
       "brand": "Martin Audio",
       "count": 2
     },
     {
-      "brand": "Riedel",
+      "brand": "Earthworks Audio",
       "count": 1
     },
     {
-      "brand": "RØDE",
+      "brand": "EAW",
       "count": 1
     },
     {
-      "brand": "KRK Systems",
-      "count": 1
-    },
-    {
-      "brand": "Roland",
+      "brand": "Waldorf",
       "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 16,
-      "pct": 70
+      "count": 19,
+      "pct": 68
     },
     {
       "category": "컨슈머오디오",
@@ -44,19 +44,19 @@
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 4,
-      "pct": 17
+      "count": 5,
+      "pct": 18
     },
     {
       "category": "기타",
-      "count": 2,
-      "pct": 9
+      "count": 3,
+      "pct": 11
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 112,
+      "count": 115,
       "pct": 67
     },
     {
@@ -66,19 +66,19 @@
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 31,
+      "count": 32,
       "pct": 19
     },
     {
       "category": "기타",
-      "count": 14,
-      "pct": 8
+      "count": 15,
+      "pct": 9
     }
   ],
   "latency_hours_month": {
     "median": 24.0,
     "p90": 96.0,
-    "sample": 167
+    "sample": 172
   },
   "source_health": [
     {
@@ -93,13 +93,13 @@
     },
     {
       "host": "gearnews.com",
-      "items": 30,
+      "items": 31,
       "last": "2026-12-09"
     },
     {
       "host": "blog.naver.com",
-      "items": 26,
-      "last": "2026-12-09"
+      "items": 28,
+      "last": "2026-12-10"
     },
     {
       "host": "gearspace.com",

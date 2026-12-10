@@ -6,7 +6,47 @@
     <atom:link href="https://news.ainsonic.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>국내외 프로오디오 신제품, 펌웨어 업데이트, 공식 런칭 실시간 소식 피드</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
+
+    <item>
+      <title>[신제품] Earthworks Audio - DM17, SR20 Gen 2, DK6</title>
+      <link>https://news.ainsonic.com/n/news-501.html</link>
+      <description>다산SR이 Earthworks Audio 드럼 마이크 라인업을 소개했습니다. DM17은 탐과 스네어용 콘덴서 마이크로 타이트한 카디오이드 지향성과 낮은 높이의 투어용 RM3 림 마운트를 갖췄습니다. SR20 Gen 2는 길이 약 4인치의 소형 악기 마이크로 기타 캐비닛과 심벌, 퍼커션 등에 쓰입니다. DK6 6피스 키트는 DM17 3개와 SR20 Gen 2 2개, 킥 드럼용 DM6 1개로 구성되며 SKB 커스텀 케이스가 포함됩니다.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-501</guid>
+      <category>신제품</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[행사] EAW - KF810P, SB818P, DM7</title>
+      <link>https://news.ainsonic.com/n/news-502.html</link>
+      <description>다산SR이 울산 울주군 온양문화복지센터 음향 시스템 개선사업을 마쳤습니다. 메인은 EAW 3웨이 라인어레이 KF810P로, 한 조당 80도 모델 3대와 110도 모델 1대를 배치했습니다. 저역은 EAW 18인치 서브우퍼 SB818P가 맡고 Powersoft X8과 X4 앰프가 구동합니다. 조정실에는 Yamaha DM7 콘솔을 설치해 Dante 신호망을 구성했고, 피아노 마이크는 Earthworks PM40, 무선 마이크는 Shure ULX-D를 적용했습니다.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-502</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[신제품] Waldorf - Blofeld Final Orange Edition</title>
+      <link>https://news.ainsonic.com/n/news-504.html</link>
+      <description>Waldorf Music이 Blofeld 신시사이저 생산 종료를 알리며 마지막 한정판 Blofeld Final Orange Edition을 발표했습니다. 전 세계 600대 한정으로 데스크톱 300대와 키보드 300대로 나뉩니다. 오렌지 마감과 반전 디스플레이를 적용했고, 데스크톱 모델에는 샘플 라이선스가 포함됩니다. 25보이스 폴리포니와 16파트 멀티팀브럴, 보이스당 3개 오실레이터는 그대로입니다. 데스크톱 549유로, 키보드 943.95유로입니다.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-504</guid>
+      <category>신제품</category>
+      <category>기타</category>
+    </item>
+
+    <item>
+      <title>[업데이트] Bitwig - Bitwig Studio 6.2</title>
+      <link>https://news.ainsonic.com/n/news-505.html</link>
+      <description>Bitwig Studio 6.2 공개 베타가 시작됐습니다. 이벤트 모듈레이터로 노트와 오디오 이벤트가 다른 요소를 변조할 수 있고, Zplane 알고리즘 스템 분리로 오디오를 최대 6개 스템으로 나눌 수 있습니다. 클립 단위 ARA 2를 지원해 Melodyne Essential과 함께 쓸 수 있으며, 타임라인 내용과 디바이스 체인을 프리셋으로 저장할 수 있습니다. 정식 출시는 내년 초가 목표이며, 베타는 활성화된 업그레이드 플랜 사용자에게 제공됩니다.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-505</guid>
+      <category>업데이트</category>
+      <category>레코딩소프트웨어</category>
+    </item>
 
     <item>
       <title>[행사] Riedel - Artist-1024, DSP-1216HL</title>
@@ -66,6 +106,16 @@
       <guid isPermaLink="false">news-500</guid>
       <category>신제품</category>
       <category>기타</category>
+    </item>
+
+    <item>
+      <title>[행사] Shure - MXA902, MXA920</title>
+      <link>https://news.ainsonic.com/n/news-503.html</link>
+      <description>삼아사운드가 12월 17일 오후 1시부터 4시까지 11층 교육장에서 Shure 회의용 통합 시스템 정기 교육을 엽니다. 1부에서는 Microflex Ecosystem(MXA902와 MXA920, IntelliMix P300)을, 2부에서는 Designer 소프트웨어를 활용한 튜닝과 설치 실습을 다룹니다. 교육비는 무료이고 선착순 10명 모집이며, 신청 마감은 12월 16일 오후 1시입니다. 신청은 카카오톡 채널 삼아사운드로 교육명과 이름, 연락처, 소속을 보내면 됩니다.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-503</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
     </item>
 
     <item>
@@ -355,56 +405,6 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">news-473</guid>
       <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] Allen &amp; Heath - dLive (S5000·DM48·DM0, BIG ASS 아레나 공연)</title>
-      <link>https://news.ainsonic.com/n/news-461.html</link>
-      <description>태국 록 밴드 BIG ASS가 임팩트 아레나에서 5회 연속 공연한 'BIG ASS Big Concert Before We Die'에 앨런앤히스 dLive 시스템이 투입됐습니다. 모니터는 DM48 믹스랙과 S5000 표면, FOH는 DM0 믹스랙과 S5000으로 구성했고 gigaACE로 오디오를 주고받았습니다. 단테 64×64·128×128 인터페이스와 MADI로 가상 사운드체크와 멀티트랙 녹음을 지원했습니다.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-461</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] Sennheiser - MKH 8020 (넷플릭스 The Mosquito Bowl)</title>
-      <link>https://news.ainsonic.com/n/news-462.html</link>
-      <description>프로덕션 사운드 믹서 데인 코디가 넷플릭스 영화 '더 모스키토 볼'의 현장 녹음에 젠하이저 MKH 8020 무지향 마이크 3개로 만든 커스텀 데카 트리 어레이를 썼습니다. 대사·전장 효과음·주변음을 3채널로 담았고, 화염방사기 녹음은 촬영 전 채석장에서 미리 진행했습니다. 초저잡음과 넓은 다이내믹 레인지가 조용한 대사부터 폭발음까지 담는 데 쓰였습니다.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-462</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] Wharfedale Pro - DP-X 시리즈 외 27종 (ISE 2027)</title>
-      <link>https://news.ainsonic.com/n/news-463.html</link>
-      <description>워페데일 프로와 쿼드 인더스트리얼이 2027년 2월 2~5일 스페인 바르셀로나 ISE 2027에서 27종이 넘는 신제품을 선보입니다. DP-X 파워앰프 5종, 리포커스 상수 곡률 스피커, DLTR 패시브 스피커, XLA-1 하이브리드 곡률 어레이와 쿼드 디바-X 설치 스피커 3종이 포함됩니다. 부스 7J200의 청음실에서 WPI 공간 오디오 플랫폼도 시연합니다.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-463</guid>
-      <category>신제품</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] Cohesion - CO10·CP218II (라일리 그린 투어)</title>
-      <link>https://news.ainsonic.com/n/news-464.html</link>
-      <description>컨트리 가수 라일리 그린이 북미 최대 헤드라이닝 투어 '카우보이 애즈 잇 게츠 투어'를 코히전 스피커 시스템으로 마쳤습니다. 메인에 CO10 64대, 카디오이드 배열의 CP218II 서브우퍼 18대, 프런트 필에 CO8 8대를 썼고 클레어 글로벌이 공급했습니다. CO10은 40Hz까지 재생돼 서브우퍼를 끄고 비교 시연하기도 했고, PA는 리깅 포인트가 잡히면 1시간 안에 띄웠습니다.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-464</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[업데이트] Milab - DC-96</title>
-      <link>https://news.ainsonic.com/n/news-465.html</link>
-      <description>밀랩이 콘덴서 마이크 DC-96의 업데이트 버전을 내놨습니다. DC-96C의 기술은 그대로 두고 보강된 그릴에 검은 무반사 마감, 업그레이드된 쇼크마운트를 더했고 검은 나무 보관함이 딸립니다. 보컬·어쿠스틱 기타·피아노·하이햇 등에 쓰이며, 오프액시스 응답이 자연스러운 수음을 유지합니다. 1967년 첫 모델의 이름을 잇는 제품입니다.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-465</guid>
-      <category>업데이트</category>
       <category>프로오디오</category>
     </item>
 
