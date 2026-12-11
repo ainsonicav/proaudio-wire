@@ -1,19 +1,15 @@
 {
-  "generated_at": "2026-12-10T23:50:38Z",
+  "generated_at": "2026-12-11T12:10:33Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 28,
-    "month": 172,
+    "week": 18,
+    "month": 162,
     "total": 492
   },
   "top_brands_week": [
-    {
-      "brand": "Shure",
-      "count": 2
-    },
     {
       "brand": "Martin Audio",
       "count": 2
@@ -27,6 +23,10 @@
       "count": 1
     },
     {
+      "brand": "Shure",
+      "count": 1
+    },
+    {
       "brand": "Waldorf",
       "count": 1
     }
@@ -34,30 +34,30 @@
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 19,
-      "pct": 68
+      "count": 11,
+      "pct": 61
     },
     {
       "category": "컨슈머오디오",
       "count": 1,
-      "pct": 4
+      "pct": 6
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 5,
-      "pct": 18
+      "count": 4,
+      "pct": 22
     },
     {
       "category": "기타",
-      "count": 3,
+      "count": 2,
       "pct": 11
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 115,
-      "pct": 67
+      "count": 107,
+      "pct": 66
     },
     {
       "category": "컨슈머오디오",
@@ -66,7 +66,7 @@
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 32,
+      "count": 30,
       "pct": 19
     },
     {
@@ -78,7 +78,7 @@
   "latency_hours_month": {
     "median": 24.0,
     "p90": 96.0,
-    "sample": 172
+    "sample": 162
   },
   "source_health": [
     {
