@@ -13,7 +13,9 @@
     "status": "published",
     "summary": "다산SR이 경북 김천 직지사에 K-array 스피커 시스템을 설치했습니다. 메인 스피커 Python-KP52 12대와 서브우퍼 Rumble-KU212 6대를 법당 6곳에 배치했고, 최대 출력 130dB SPL 이상이 요구됐습니다. 브러시드 스테인리스 마감으로 맞춤 제작했으며, 글은 국내 첫 K-array 도입 사례라고 설명합니다.",
     "type": "행사",
-    "addedDate": "2026-12-12"
+    "addedDate": "2026-12-12",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fmblogthumb-phinf.pstatic.net%2FMjAyNjEyMTFfMTIw%2FMDAxNzk2OTYzNDczNDA1.pKLCPhyDNij151hl0JgrYeiZ1SSacESjG_BWLDzWVsEg.cDZQJ_9ZX9zZiuF3ONW4ua3Ewq-i3xinB3vS1czPk1kg.JPEG%2FPython-KP52_I.jpg%3Ftype%3Dw400&w=640&default=1",
+    "imageSource": "body"
   },
   {
     "id": "news-507",
@@ -29,7 +31,9 @@
     "status": "published",
     "summary": "Jelly Roll의 Little Ass Shed Tour 2026 FOH에 SSL Live L550 Plus가 쓰였습니다. FOH 엔지니어 Ron Gardner는 사운드체크 1시간 미만의 상황에서 콘솔을 교체했고, 6만 명 규모 페스티벌 관객 앞에서 사용했습니다. ML 32.32 MADI 스테이지 랙과 Blacklight II MADI 컨센트레이터를 함께 썼고, L550 Plus를 1년간 운용하며 밴드 13명과 백그라운드 싱어를 다뤘습니다.",
     "type": "행사",
-    "addedDate": "2026-12-12"
+    "addedDate": "2026-12-12",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fsolidstatelogic.com%2Fassets%2Fcomponents%2Fphpthumbof%2Fcache%2Fl550.b0e7174d1794c821fd318ec23fca2bcd.png&w=640&default=1",
+    "imageSource": "search"
   },
   {
     "id": "news-508",
@@ -45,7 +49,9 @@
     "status": "published",
     "summary": "Yamaha가 Messiah University Brubaker Auditorium에 하나의 시스템으로 여러 구성을 운용하는 음향 시스템을 구축했습니다. DME5 프로세서와 ProVisionaire 소프트웨어 프리셋이 시스템의 핵심이며, 상주팀용 DM7 콘솔과 NEXO GEO M10, MSUB15을 사용합니다. 통합업체는 Pierson이며, 체육관 특유의 울림과 반향이 음향 설계의 과제였습니다.",
     "type": "행사",
-    "addedDate": "2026-12-12"
+    "addedDate": "2026-12-12",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fencrypted-tbn0.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcRVKTjn7y4ocb25O6VURaXLoBhq8z0nGyq6mEJWS4gV8A%26s%3D10&w=640&default=1",
+    "imageSource": "search"
   },
   {
     "id": "news-501",
