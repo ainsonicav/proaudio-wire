@@ -6,7 +6,37 @@
     <atom:link href="https://news.ainsonic.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>국내외 프로오디오 신제품, 펌웨어 업데이트, 공식 런칭 실시간 소식 피드</description>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
+
+    <item>
+      <title>[행사] K-array - Python-KP52, Rumble-KU212</title>
+      <link>https://news.ainsonic.com/n/news-506.html</link>
+      <description>다산SR이 경북 김천 직지사에 K-array 스피커 시스템을 설치했습니다. 메인 스피커 Python-KP52 12대와 서브우퍼 Rumble-KU212 6대를 법당 6곳에 배치했고, 최대 출력 130dB SPL 이상이 요구됐습니다. 브러시드 스테인리스 마감으로 맞춤 제작했으며, 글은 국내 첫 K-array 도입 사례라고 설명합니다.</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-506</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[행사] Solid State Logic - L550 Plus, ML 32.32, Blacklight II</title>
+      <link>https://news.ainsonic.com/n/news-507.html</link>
+      <description>Jelly Roll의 Little Ass Shed Tour 2026 FOH에 SSL Live L550 Plus가 쓰였습니다. FOH 엔지니어 Ron Gardner는 사운드체크 1시간 미만의 상황에서 콘솔을 교체했고, 6만 명 규모 페스티벌 관객 앞에서 사용했습니다. ML 32.32 MADI 스테이지 랙과 Blacklight II MADI 컨센트레이터를 함께 썼고, L550 Plus를 1년간 운용하며 밴드 13명과 백그라운드 싱어를 다뤘습니다.</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-507</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[행사] Yamaha - DME5, DM7, GEO M10, MSUB15</title>
+      <link>https://news.ainsonic.com/n/news-508.html</link>
+      <description>Yamaha가 Messiah University Brubaker Auditorium에 하나의 시스템으로 여러 구성을 운용하는 음향 시스템을 구축했습니다. DME5 프로세서와 ProVisionaire 소프트웨어 프리셋이 시스템의 핵심이며, 상주팀용 DM7 콘솔과 NEXO GEO M10, MSUB15을 사용합니다. 통합업체는 Pierson이며, 체육관 특유의 울림과 반향이 음향 설계의 과제였습니다.</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-508</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
 
     <item>
       <title>[신제품] Earthworks Audio - DM17, SR20 Gen 2, DK6</title>
@@ -374,36 +404,6 @@
       <description>마이어사운드가 중국 상하이에 새 제조 공장을 열었습니다. 11월 개소식에는 존·헬렌 마이어 공동 창업자가 참석했고, 티그라·팬서 라인어레이와 1800-LFC·2100-LFC 저음 제어 유닛을 생산합니다. 중국 라이브 시장 성장과 공연장 인프라 투자 확대에 대응하는 차원입니다. 중국 내수 수요에 대응하고 역내 제조 거점을 마련하기 위한 것으로, 전액 출자 자회사 형태로 운영합니다.</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">news-470</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] Fourier Audio - transform.engine (뮤즈 투어)</title>
-      <link>https://news.ainsonic.com/n/news-471.html</link>
-      <description>뮤즈의 FOH 엔지니어 마크 캐롤란이 밴드 투어에 푸리에 오디오 트랜스폼닷엔진 플랫폼을 쓰고 있습니다. 플러그인을 관리하고 복잡한 프로덕션을 단순화하며, 스타디움 공연과 소규모 클럽 공연에서 같은 쇼 파일을 유지합니다. 플러그인 격리 기술로 한 플러그인 문제가 전체 시스템에 번지지 않게 했고, '더 와우! 시그널' 투어에서 활용했습니다.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-471</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] Peavey - Systems Intelligenz 서아프리카 유통 지정</title>
-      <link>https://news.ainsonic.com/n/news-472.html</link>
-      <description>피비가 나이지리아 라고스에 있는 시스템즈 인텔리겐츠를 서아프리카 공식 유통사로 지정했습니다. 악기와 상용 오디오 제품의 유통·판매·기술 지원을 맡고, 시스템 통합업체와 AV 판매점, 교회, 교육기관, 행사 제작사, 방송 시설을 고객으로 둡니다. 현지에 정품 공급 채널과 기술 지원, 애프터서비스를 마련하는 것이 목적입니다.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-472</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] AtlasIED - Atmosphere AZM8 (키자 레스토랑 설치)</title>
-      <link>https://news.ainsonic.com/n/news-473.html</link>
-      <description>도미니카공화국 산토도밍고의 신규 파인 다이닝 레스토랑 키자에 아틀라스아이이디 오디오 시스템이 설치됐습니다. 애트모스피어 AZM8 8존 DSP를 중심으로 벽면 컨트롤러와 블루투스·XLR 입력, 주변 소음 센서, AS-5T 스피커, FAPSUB-1 서브우퍼를 갖췄습니다. 서브우퍼는 저음을 45Hz까지 확장하고, 현지 통합 업체 무지템포가 설치를 맡았습니다.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-473</guid>
       <category>행사</category>
       <category>프로오디오</category>
     </item>

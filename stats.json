@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T12:10:33Z",
+  "generated_at": "2026-12-11T23:42:59Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 18,
-    "month": 162,
-    "total": 492
+    "week": 21,
+    "month": 165,
+    "total": 495
   },
   "top_brands_week": [
     {
@@ -15,49 +15,49 @@
       "count": 2
     },
     {
+      "brand": "K-array",
+      "count": 1
+    },
+    {
+      "brand": "Solid State Logic",
+      "count": 1
+    },
+    {
+      "brand": "Yamaha",
+      "count": 1
+    },
+    {
       "brand": "Earthworks Audio",
-      "count": 1
-    },
-    {
-      "brand": "EAW",
-      "count": 1
-    },
-    {
-      "brand": "Shure",
-      "count": 1
-    },
-    {
-      "brand": "Waldorf",
       "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 11,
-      "pct": 61
+      "count": 14,
+      "pct": 67
     },
     {
       "category": "컨슈머오디오",
       "count": 1,
-      "pct": 6
+      "pct": 5
     },
     {
       "category": "레코딩소프트웨어",
       "count": 4,
-      "pct": 22
+      "pct": 19
     },
     {
       "category": "기타",
       "count": 2,
-      "pct": 11
+      "pct": 10
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 107,
-      "pct": 66
+      "count": 110,
+      "pct": 67
     },
     {
       "category": "컨슈머오디오",
@@ -67,7 +67,7 @@
     {
       "category": "레코딩소프트웨어",
       "count": 30,
-      "pct": 19
+      "pct": 18
     },
     {
       "category": "기타",
@@ -78,7 +78,7 @@
   "latency_hours_month": {
     "median": 24.0,
     "p90": 96.0,
-    "sample": 162
+    "sample": 165
   },
   "source_health": [
     {
@@ -98,13 +98,18 @@
     },
     {
       "host": "blog.naver.com",
-      "items": 28,
-      "last": "2026-12-10"
+      "items": 30,
+      "last": "2026-12-11"
     },
     {
       "host": "gearspace.com",
       "items": 22,
       "last": "2026-12-09"
+    },
+    {
+      "host": "avnetwork.com",
+      "items": 13,
+      "last": "2026-12-11"
     },
     {
       "host": "soundcat.co.kr",
@@ -114,11 +119,6 @@
     {
       "host": "martin-audio.com",
       "items": 13,
-      "last": "2026-12-09"
-    },
-    {
-      "host": "avnetwork.com",
-      "items": 12,
       "last": "2026-12-09"
     },
     {
