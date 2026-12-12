@@ -1,0 +1,72 @@
+[
+  {
+    "date": "2026-12-11",
+    "sourceDate": "2026-12-11",
+    "company": "Electro-Voice",
+    "brand": "Electro-Voice",
+    "productName": "SXi Series (SXi-6, SXi-8, SXi-12/96, SXi-12/66, SXi-15S)",
+    "type": "신제품",
+    "summary": "Electro-Voice가 고정 설치용 방수 동축 스피커 SXi 시리즈를 발표했습니다. 6.5인치 SXi-6부터 12인치 SXi-12/96·SXi-12/66까지 풀레인지 4종과 15인치 서브우퍼 SXi-15S로 구성되며, 최대 음압은 122dB에서 132dB까지입니다. 전 모델 IP55 등급과 70V·100V 트랜스포머, 스틸 U자 브라켓을 갖추고 2027년 봄 전 세계 출시 예정입니다.",
+    "link": "https://www.electrovoice.com/articles/news/2026/electro-voice-introduces-sxi-next-generation-weatherized-coaxial-loudspeakers-built-to-be-heard-anywhere",
+    "evidence": "Peak SPL ranges from 122 dB for the SXi-6 to 132 dB for the SXi-12 models.",
+    "status": "published",
+    "isDomestic": false,
+    "category": "프로오디오"
+  },
+  {
+    "date": "2026-12-11",
+    "sourceDate": "2026-12-11",
+    "company": "사운드캣",
+    "brand": "Focusrite",
+    "productName": "RedNet TNX",
+    "type": "신제품",
+    "summary": "사운드캣이 미국 시카고 라이브 엔지니어의 Focusrite RedNet TNX 도입 사례를 소개했습니다. RedNet TNX 두 대로 Primary·Secondary Dante 네트워크를 이중화하고 96kHz로 운용해 컴퓨터와 네트워크 장애에 대비했습니다. 기본 128×128채널, 최대 256×256채널까지 확장되며 Thunderbolt 3 연결과 듀얼 기가비트 이더넷을 지원합니다.",
+    "link": "https://soundcat.co.kr/product_news/?idx=176948763&bmode=view",
+    "evidence": "RedNet TNX는 Thunderbolt 기반 Dante 오디오 인터페이스입니다.",
+    "status": "published",
+    "isDomestic": true,
+    "category": "프로오디오"
+  },
+  {
+    "date": "2026-12-11",
+    "sourceDate": "2026-12-11",
+    "company": "AtlasIED",
+    "brand": "AtlasIED",
+    "productName": "Atmosphere AZM4-D, Atlas+Fyne FC-8ST",
+    "type": "행사",
+    "summary": "도미니카공화국 메드트로닉 시설 구내식당에 AtlasIED Atmosphere 플랫폼이 설치됐습니다. Dante 지원 4구역 DSP AZM4-D가 신호 처리와 라우팅, 제어를 맡고 주변 소음 감지와 자동 게인 조절, 룸 결합 기능을 제공합니다. 블루투스 벽면 입력과 XLR 입력, 천장형 서브우퍼 FC-8ST를 함께 구성했습니다.",
+    "link": "https://www.prosoundweb.com/atlasied-delivers-at-new-medtronic-facility-in-the-dominican-republic/",
+    "evidence": "AZM4-D, a Dante-enabled, four-zone DSP",
+    "status": "published",
+    "isDomestic": false,
+    "category": "프로오디오"
+  },
+  {
+    "date": "2026-12-11",
+    "sourceDate": "2026-12-11",
+    "company": "Pueblo Audio",
+    "brand": "Pueblo Audio",
+    "productName": "ISLETA",
+    "type": "신제품",
+    "summary": "Pueblo Audio가 휴대·야외 녹음용 2채널 배터리 마이크 프리앰프 ISLETA를 출시했습니다. 트랜스포머 결합 메인 출력과 6.35mm 스테레오 보조 출력을 동시에 사용할 수 있고, 게인은 +7.5dB부터 +65dB까지 2.5dB 단계로 조절됩니다. 1300mAh 배터리로 Schoeps 마이크 한 쌍과 함께 약 20시간 운용할 수 있다고 밝혔습니다.",
+    "link": "https://gearspace.com/threads/isleta-battery-mic-preamp-by-pueblo-audio.1472613/",
+    "evidence": "ISLETA is a two channel, battery power preamp for portable, off-the-grid recording.",
+    "status": "published",
+    "isDomestic": false,
+    "category": "프로오디오"
+  },
+  {
+    "date": "2026-12-12",
+    "sourceDate": "2026-12-12",
+    "company": "Kazrog",
+    "brand": "Kazrog",
+    "productName": "KComp",
+    "type": "신제품",
+    "summary": "Kazrog가 영국식 VCA 버스 컴프레서 방식의 스테레오 플러그인 KComp를 출시했습니다. 비율 1:1부터 20:1, 어택 0부터 30ms, 릴리스 0.1초부터 2.4초까지 조절되며 AUTO 릴리스와 AUTO 메이크업 게인, 미드·사이드 처리를 지원합니다. 출시 가격은 49.99달러이며 VST2·VST3·AAX·AU·LV2 형식을 제공합니다.",
+    "link": "https://gearspace.com/threads/kazrog-releases-kcomp-classic-british-vca-bus-compressor.1472628/",
+    "evidence": "KComp is available for an introductory price of $49.99 USD",
+    "status": "published",
+    "isDomestic": false,
+    "category": "레코딩소프트웨어"
+  }
+]
