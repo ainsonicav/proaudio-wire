@@ -6,7 +6,57 @@
     <atom:link href="https://news.ainsonic.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>국내외 프로오디오 신제품, 펌웨어 업데이트, 공식 런칭 실시간 소식 피드</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 GMT</lastBuildDate>
+
+    <item>
+      <title>[신제품] Kazrog - KComp</title>
+      <link>https://news.ainsonic.com/n/news-513.html</link>
+      <description>Kazrog가 영국식 VCA 버스 컴프레서 방식의 스테레오 플러그인 KComp를 출시했습니다. 비율 1:1부터 20:1, 어택 0부터 30ms, 릴리스 0.1초부터 2.4초까지 조절되며 AUTO 릴리스와 AUTO 메이크업 게인, 미드·사이드 처리를 지원합니다. 출시 가격은 49.99달러이며 VST2·VST3·AAX·AU·LV2 형식을 제공합니다.</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-513</guid>
+      <category>신제품</category>
+      <category>레코딩소프트웨어</category>
+    </item>
+
+    <item>
+      <title>[신제품] Focusrite - RedNet TNX</title>
+      <link>https://news.ainsonic.com/n/news-509.html</link>
+      <description>사운드캣이 미국 시카고 라이브 엔지니어의 Focusrite RedNet TNX 도입 사례를 소개했습니다. RedNet TNX 두 대로 Primary·Secondary Dante 네트워크를 이중화하고 96kHz로 운용해 컴퓨터와 네트워크 장애에 대비했습니다. 기본 128×128채널, 최대 256×256채널까지 확장되며 Thunderbolt 3 연결과 듀얼 기가비트 이더넷을 지원합니다.</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-509</guid>
+      <category>신제품</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[신제품] Electro-Voice - SXi Series (SXi-6, SXi-8, SXi-12/96, SXi-12/66, SXi-15S)</title>
+      <link>https://news.ainsonic.com/n/news-510.html</link>
+      <description>Electro-Voice가 고정 설치용 방수 동축 스피커 SXi 시리즈를 발표했습니다. 6.5인치 SXi-6부터 12인치 SXi-12/96·SXi-12/66까지 풀레인지 4종과 15인치 서브우퍼 SXi-15S로 구성되며, 최대 음압은 122dB에서 132dB까지입니다. 전 모델 IP55 등급과 70V·100V 트랜스포머, 스틸 U자 브라켓을 갖추고 2027년 봄 전 세계 출시 예정입니다.</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-510</guid>
+      <category>신제품</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[행사] AtlasIED - Atmosphere AZM4-D, Atlas+Fyne FC-8ST</title>
+      <link>https://news.ainsonic.com/n/news-511.html</link>
+      <description>도미니카공화국 메드트로닉 시설 구내식당에 AtlasIED Atmosphere 플랫폼이 설치됐습니다. Dante 지원 4구역 DSP AZM4-D가 신호 처리와 라우팅, 제어를 맡고 주변 소음 감지와 자동 게인 조절, 룸 결합 기능을 제공합니다. 블루투스 벽면 입력과 XLR 입력, 천장형 서브우퍼 FC-8ST를 함께 구성했습니다.</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-511</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[신제품] Pueblo Audio - ISLETA</title>
+      <link>https://news.ainsonic.com/n/news-512.html</link>
+      <description>Pueblo Audio가 휴대·야외 녹음용 2채널 배터리 마이크 프리앰프 ISLETA를 출시했습니다. 트랜스포머 결합 메인 출력과 6.35mm 스테레오 보조 출력을 동시에 사용할 수 있고, 게인은 +7.5dB부터 +65dB까지 2.5dB 단계로 조절됩니다. 1300mAh 배터리로 Schoeps 마이크 한 쌍과 함께 약 20시간 운용할 수 있다고 밝혔습니다.</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-512</guid>
+      <category>신제품</category>
+      <category>프로오디오</category>
+    </item>
 
     <item>
       <title>[행사] K-array - Python-KP52, Rumble-KU212</title>
@@ -355,56 +405,6 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">news-479</guid>
       <category>신제품</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] Electro-Voice - EVOLVE 30 G2</title>
-      <link>https://news.ainsonic.com/n/news-466.html</link>
-      <description>일렉트로보이스가 휴대용 파워드 컬럼 스피커 EVOLVE 30 G2를 출시했습니다. 1,500와트 앰프와 최대 음압 129dB, 37Hz~20kHz(-10dB) 응답을 갖췄고 XLR 콤보 입력 2개와 스테레오 RCA·보조 입력, 블루투스 스트리밍을 제공합니다. 보컬·악기용 이펙트 뱅크와 48V 팬텀 파워를 내장했고, 블랙·화이트 두 가지 색상으로 전 세계에서 구매할 수 있습니다.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-466</guid>
-      <category>신제품</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] Lectrosonics - L1</title>
-      <link>https://news.ainsonic.com/n/news-467.html</link>
-      <description>렉트로소닉스가 초소형 라발리에 마이크 L1의 출하를 시작했습니다. 인피니언 제조 소나우라 MEMS 캡슐을 써서 개체 간 감도·주파수 응답 편차가 0.5dB 이내이고 신호대잡음비 83dB, 등가 입력 잡음 11dBA를 냅니다. 직경 5.4mm 몸체에 케블라 보강 케이블을 썼고 방수 구조로 설계됐으며, LEMO 단자 이중 감도 블랙 모델 2종부터 출하합니다.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-467</guid>
-      <category>신제품</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[업데이트] Sound Devices - 8-Series v12 펌웨어 (믹스 오토메이션)</title>
-      <link>https://news.ainsonic.com/n/news-468.html</link>
-      <description>사운드디바이시스가 833·888·스코르피오 믹서 레코더용 v12.00 펌웨어를 내놨습니다. 새로 추가된 믹스 오토메이션은 페이더와 팬 움직임을 WAV 파일에 함께 기록하고, 웨이브 에이전트 X 1.01에서 수정한 뒤 믹스를 다시 내보낼 수 있습니다. 비비아나 클라우드 VC2 연동과 USB 드라이브 자동 백업 복사, 단테·USB 출력 이름 지정 기능도 더했습니다. 무료로 내려받을 수 있습니다.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-468</guid>
-      <category>업데이트</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] Lawo - Edge One (ISE 2027)</title>
-      <link>https://news.ainsonic.com/n/news-469.html</link>
-      <description>라보가 ISE 2027에서 IP 기반 오디오·비디오 스테이지박스 엣지 원을 처음 선보입니다. SDI·HDMI·MADI·USB-C 오디오·GPIO·동기화와 교체식 오디오 입출력 모듈을 한 유닛에 담았고 SMPTE ST 2110과 최대 25Gbps 네트워크를 지원합니다. HOME 플랫폼과 VSM 제어 시스템도 함께 시연하며, 스페인 바르셀로나 피라 5C700 부스에서 만날 수 있습니다.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-469</guid>
-      <category>신제품</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] Meyer Sound - 상하이 제조 공장 (TIGRA·PANTHER)</title>
-      <link>https://news.ainsonic.com/n/news-470.html</link>
-      <description>마이어사운드가 중국 상하이에 새 제조 공장을 열었습니다. 11월 개소식에는 존·헬렌 마이어 공동 창업자가 참석했고, 티그라·팬서 라인어레이와 1800-LFC·2100-LFC 저음 제어 유닛을 생산합니다. 중국 라이브 시장 성장과 공연장 인프라 투자 확대에 대응하는 차원입니다. 중국 내수 수요에 대응하고 역내 제조 거점을 마련하기 위한 것으로, 전액 출자 자회사 형태로 운영합니다.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-470</guid>
-      <category>행사</category>
       <category>프로오디오</category>
     </item>
 
