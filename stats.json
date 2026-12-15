@@ -1,15 +1,19 @@
 {
-  "generated_at": "2026-12-15T22:40:31Z",
+  "generated_at": "2026-12-15T23:34:43Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 30,
-    "month": 159,
-    "total": 512
+    "week": 36,
+    "month": 165,
+    "total": 518
   },
   "top_brands_week": [
+    {
+      "brand": "L-Acoustics",
+      "count": 2
+    },
     {
       "brand": "Focusrite",
       "count": 2
@@ -19,44 +23,40 @@
       "count": 2
     },
     {
-      "brand": "iFi Audio",
+      "brand": "Audinate",
       "count": 1
     },
     {
-      "brand": "Dubspot",
-      "count": 1
-    },
-    {
-      "brand": "Supercritical",
+      "brand": "Deity",
       "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 20,
+      "count": 24,
       "pct": 67
     },
     {
       "category": "컨슈머오디오",
       "count": 2,
-      "pct": 7
+      "pct": 6
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 5,
-      "pct": 17
+      "count": 7,
+      "pct": 19
     },
     {
       "category": "기타",
       "count": 3,
-      "pct": 10
+      "pct": 8
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 103,
+      "count": 107,
       "pct": 65
     },
     {
@@ -66,7 +66,7 @@
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 30,
+      "count": 32,
       "pct": 19
     },
     {
@@ -78,13 +78,13 @@
   "latency_hours_month": {
     "median": 24.0,
     "p90": 72.0,
-    "sample": 159
+    "sample": 165
   },
   "source_health": [
     {
       "host": "prosoundweb.com",
-      "items": 175,
-      "last": "2026-12-11"
+      "items": 176,
+      "last": "2026-12-14"
     },
     {
       "host": "soundonsound.com",
@@ -103,8 +103,8 @@
     },
     {
       "host": "gearspace.com",
-      "items": 24,
-      "last": "2026-12-12"
+      "items": 25,
+      "last": "2026-12-15"
     },
     {
       "host": "soundcat.co.kr",
@@ -112,14 +112,14 @@
       "last": "2026-12-15"
     },
     {
+      "host": "avnetwork.com",
+      "items": 14,
+      "last": "2026-12-15"
+    },
+    {
       "host": "martin-audio.com",
       "items": 14,
       "last": "2026-12-14"
-    },
-    {
-      "host": "avnetwork.com",
-      "items": 13,
-      "last": "2026-12-11"
     },
     {
       "host": "ikmultimedia.com",
