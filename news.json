@@ -13,7 +13,9 @@
     "status": "published",
     "summary": "사운드캣이 Juice WRLD 등과 작업한 프로듀서 LEALE의 개인 스튜디오에 Focusrite ISA C8X를 들인 사례를 소개했습니다. 마이크 프리앰프 8개 중 1·2채널은 Lundahl LL1538 트랜스포머를 쓴 ISA 프리앰프로 최대 79dB 게인을 지원하고, 26입력·28출력과 ADAT 확장, 최대 7.1.4 모니터링까지 한 대로 구성합니다. 여러 아웃보드를 하나의 인터페이스로 줄인 점이 핵심입니다.",
     "type": "행사",
-    "addedDate": "2026-12-16"
+    "addedDate": "2026-12-16",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fencrypted-tbn0.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcQE7dggrg7TZtb2cYV1U9kIA22p_Vanky_5KvEe40vJtA%26s%3D10&w=640&default=1",
+    "imageSource": "search"
   },
   {
     "id": "news-522",
@@ -29,7 +31,9 @@
     "status": "published",
     "summary": "사운드캣이 프로듀서 스티브 레빈이 튜닝에 참여한 포터블 DAC·헤드폰 앰프 iFi Audio iDSD GR2 MT를 국내 정식 출시했습니다. PCM용과 DSD용 전용 디지털 필터를 따로 조율했고, Burr-Brown PCM1795 DAC와 밸런스드 앰프로 4.4mm 출력 1,513mW(32Ω)를 냅니다. 최대 PCM 768kHz·DSD512 재생, USB-C와 블루투스 5.4 입력을 지원하며 자운드에서 예약 구매할 수 있습니다.",
     "type": "신제품",
-    "addedDate": "2026-12-16"
+    "addedDate": "2026-12-16",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fifi-audio.com%2Fcdn%2Fshop%2Ffiles%2Fsteve-levine-photos_2.jpg%3Fwidth%3D1400&w=640&default=1",
+    "imageSource": "body"
   },
   {
     "id": "news-523",
@@ -45,7 +49,9 @@
     "status": "published",
     "summary": "Dubspot의 StudioPort가 Mac용 VST3·AU 플러그인을 iPhone·iPad에서 직접 실행하는 앱으로 출시됐습니다. 에뮬레이션으로 Serum 1, Spire, Phase Plant, Diva 등의 실행이 테스트됐고, Pro 버전은 AUv3로 Logic Pro·GarageBand 등에서 불러 쓸 수 있습니다. Apple Silicon용 플러그인만 지원하고 iLok 등 별도 인증 제품은 안 되며, Pro는 9.99달러입니다.",
     "type": "신제품",
-    "addedDate": "2026-12-16"
+    "addedDate": "2026-12-16",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.dubspot.com%2F_next%2Fimage%3Furl%3D%252Fstudioport%252Fserum-ipad.png%26w%3D3840%26q%3D75%26dpl%3Ddpl_8PbZzikeC5ArJ8JRv4gvhT4ULMp5&w=640&default=1",
+    "imageSource": "search"
   },
   {
     "id": "news-524",
@@ -61,7 +67,9 @@
     "status": "published",
     "summary": "영국 Webbs의 크리스마스 라이트 트레일에서 SWG Events가 Martin Audio ADORN A55 스피커 160대를 중심으로 몰입형 오디오를 구현했습니다. 정글 구간은 A55를 경로 양옆과 머리 위에 배치하고 TiMax PanLab으로 16개 사운드 큐를 3D 공간에서 움직이며, SX218 서브우퍼와 ADORN A80도 구간별로 쓰였습니다. 야외 행사에서 소형 설치 스피커를 대량 배치한 사례입니다.",
     "type": "행사",
-    "addedDate": "2026-12-16"
+    "addedDate": "2026-12-16",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fstatic.martin-audio.com%2Fpressrelease%2Fmedium%2Fswg-events-delivers-kipling-s-jungle-book-in-immersive-audio-at-webbs-with-marti-d0339f.jpg&w=640&default=1",
+    "imageSource": "body"
   },
   {
     "id": "news-525",
@@ -77,7 +85,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "기타",
-    "addedDate": "2026-12-16"
+    "addedDate": "2026-12-16",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fcdn-uploads.gearnews.com%2Fuploads%2F2024%2F01%2FRedshift-6-Cover.jpg&w=640&default=1",
+    "imageSource": "original"
   },
   {
     "id": "news-514",
