@@ -6,7 +6,57 @@
     <atom:link href="https://news.ainsonic.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>국내외 프로오디오 신제품, 펌웨어 업데이트, 공식 런칭 실시간 소식 피드</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
+
+    <item>
+      <title>[신제품] iFi Audio - iDSD GR2 MT</title>
+      <link>https://news.ainsonic.com/n/news-522.html</link>
+      <description>사운드캣이 프로듀서 스티브 레빈이 튜닝에 참여한 포터블 DAC·헤드폰 앰프 iFi Audio iDSD GR2 MT를 국내 정식 출시했습니다. PCM용과 DSD용 전용 디지털 필터를 따로 조율했고, Burr-Brown PCM1795 DAC와 밸런스드 앰프로 4.4mm 출력 1,513mW(32Ω)를 냅니다. 최대 PCM 768kHz·DSD512 재생, USB-C와 블루투스 5.4 입력을 지원하며 자운드에서 예약 구매할 수 있습니다.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-522</guid>
+      <category>신제품</category>
+      <category>컨슈머오디오</category>
+    </item>
+
+    <item>
+      <title>[행사] Focusrite - ISA C8X (프로듀서 LEALE 스튜디오 사례)</title>
+      <link>https://news.ainsonic.com/n/news-521.html</link>
+      <description>사운드캣이 Juice WRLD 등과 작업한 프로듀서 LEALE의 개인 스튜디오에 Focusrite ISA C8X를 들인 사례를 소개했습니다. 마이크 프리앰프 8개 중 1·2채널은 Lundahl LL1538 트랜스포머를 쓴 ISA 프리앰프로 최대 79dB 게인을 지원하고, 26입력·28출력과 ADAT 확장, 최대 7.1.4 모니터링까지 한 대로 구성합니다. 여러 아웃보드를 하나의 인터페이스로 줄인 점이 핵심입니다.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-521</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[신제품] Dubspot - StudioPort</title>
+      <link>https://news.ainsonic.com/n/news-523.html</link>
+      <description>Dubspot의 StudioPort가 Mac용 VST3·AU 플러그인을 iPhone·iPad에서 직접 실행하는 앱으로 출시됐습니다. 에뮬레이션으로 Serum 1, Spire, Phase Plant, Diva 등의 실행이 테스트됐고, Pro 버전은 AUv3로 Logic Pro·GarageBand 등에서 불러 쓸 수 있습니다. Apple Silicon용 플러그인만 지원하고 iLok 등 별도 인증 제품은 안 되며, Pro는 9.99달러입니다.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-523</guid>
+      <category>신제품</category>
+      <category>레코딩소프트웨어</category>
+    </item>
+
+    <item>
+      <title>[행사] Martin Audio - ADORN A55·A80 (Webbs 크리스마스 트레일)</title>
+      <link>https://news.ainsonic.com/n/news-524.html</link>
+      <description>영국 Webbs의 크리스마스 라이트 트레일에서 SWG Events가 Martin Audio ADORN A55 스피커 160대를 중심으로 몰입형 오디오를 구현했습니다. 정글 구간은 A55를 경로 양옆과 머리 위에 배치하고 TiMax PanLab으로 16개 사운드 큐를 3D 공간에서 움직이며, SX218 서브우퍼와 ADORN A80도 구간별로 쓰였습니다. 야외 행사에서 소형 설치 스피커를 대량 배치한 사례입니다.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-524</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[업데이트] Supercritical - Redshift 6 펌웨어 2.0 (Delta Wave DCO)</title>
+      <link>https://news.ainsonic.com/n/news-525.html</link>
+      <description>Supercritical이 아날로그 신스 Redshift 6의 펌웨어 2.0을 공개했습니다. 핵심은 새 Delta Wave DCO 엔진으로, 오실레이터 16개의 튜닝이 아닌 위상 차이를 제어해 웨이브테이블처럼 복잡한 파형과 배음 구조를 만들 수 있습니다. 모든 요소를 모듈레이션할 수 있어 FM 같은 디지털 신스 질감을 아날로그 영역에서 얻을 수 있으며, 업데이트는 제조사 사이트에서 내려받을 수 있습니다.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-525</guid>
+      <category>업데이트</category>
+      <category>기타</category>
+    </item>
 
     <item>
       <title>[신제품] Kazrog - KComp</title>
@@ -356,56 +406,6 @@
       <guid isPermaLink="false">news-489</guid>
       <category>신제품</category>
       <category>레코딩소프트웨어</category>
-    </item>
-
-    <item>
-      <title>[신제품] Allen &amp; Heath - GX2412, DX168-R, DX84</title>
-      <link>https://news.ainsonic.com/n/news-480.html</link>
-      <description>Allen &amp; Heath가 Everything I/O 생태계용 96kHz 랙 익스팬더 3종 GX2412, DX168-R, DX84를 발표했습니다. GX2412는 3U에 마이크 프리앰프 24개와 라인 출력 12개, DX168-R은 입력 16개와 출력 8개, DX84는 1U에 입력 8개와 출력 4개를 갖췄습니다. dLive, Avantis, SQ, Qu 믹서와 AHM 프로세서와 호환되며 투어와 설치 현장에 쓸 수 있습니다.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-480</guid>
-      <category>신제품</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] Electro-Voice - CENTURY 55A, CENTURY 65A</title>
-      <link>https://news.ainsonic.com/n/news-481.html</link>
-      <description>Electro-Voice가 파워드 니어필드 스튜디오 모니터 CENTURY 시리즈를 발표했습니다. 55A는 5.5인치 우퍼, 65A는 6.5인치 우퍼를 쓰며 카본 파이버 콘 우퍼와 1인치 실크 돔 트위터를 2웨이 바이앰프 구조로 갖췄습니다. 하이브리드 DSP와 FIR 크로스오버를 적용했고 55A는 46Hz~20kHz, 65A는 44Hz~22kHz 재생 대역을 냅니다. 미국에서는 12월 3일부터 판매를 시작했습니다.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-481</guid>
-      <category>신제품</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] dBTechnologies - OPERA SUB 1015, OPERA SUB 1018</title>
-      <link>https://news.ainsonic.com/n/news-482.html</link>
-      <description>dBTechnologies가 액티브 서브우퍼 OPERA SUB 1015와 1018을 발표했습니다. 각각 15인치와 18인치 우퍼에 900W RMS 클래스 D Digipro G3 앰프를 갖췄고 OPERA, OPERA NONA, OPERA REEVO 스피커와 짝을 이룹니다. 1015는 최대 134dB, 1018은 135dB 음압을 내며 80Hz와 100Hz 크로스오버 설정을 지원합니다. 미국에서는 2027년 1월 초부터 배송을 시작합니다.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-482</guid>
-      <category>신제품</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] Yorkville Sound - NAMM 2027 신제품 (EL24S, EXM Pro6·Pro8)</title>
-      <link>https://news.ainsonic.com/n/news-483.html</link>
-      <description>Yorkville Sound가 2027년 1월 미국 애너하임에서 열리는 NAMM 쇼에서 선보일 신제품을 예고했습니다. 24인치 서브우퍼 EL24S와 배터리 구동 스피커 EXM Pro6·Pro8, Paraline Compact Array 화이트 마감, 상업용 Coliseum 시리즈 CA4 믹서와 C441W 컬럼 스피커를 공개합니다. ART Pro Audio의 RPC 시리즈 전원 컨디셔너와 Vinyl Mix 포노 프리앰프도 함께 전시합니다.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-483</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] ASM - Hydrasynth Deluxe Oxygène 50th Anniversary Edition</title>
-      <link>https://news.ainsonic.com/n/news-484.html</link>
-      <description>ASM이 장미셸 자르의 앨범 Oxygène 발매 50주년을 기념한 Hydrasynth Deluxe Oxygène 50th Anniversary Edition을 발표했습니다. 플래그십 16보이스 모델에 금색 마감과 자르의 서명이 들어간 패널 그래픽을 적용했고 앨범 사운드를 재현한 새 패치를 담았습니다. 원본 마스터 테이프의 스템을 받아 ARP 2600과 Mellotron 등의 소리를 다시 만들었습니다. 전 세계 300대 한정으로 예약 판매 중입니다.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-484</guid>
-      <category>신제품</category>
-      <category>기타</category>
     </item>
 
   </channel>

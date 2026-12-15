@@ -1,84 +1,84 @@
 {
-  "generated_at": "2026-12-15T16:53:25Z",
+  "generated_at": "2026-12-15T22:40:02Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 25,
-    "month": 154,
-    "total": 507
+    "week": 30,
+    "month": 159,
+    "total": 512
   },
   "top_brands_week": [
     {
-      "brand": "Genelec",
+      "brand": "Focusrite",
+      "count": 2
+    },
+    {
+      "brand": "Martin Audio",
+      "count": 2
+    },
+    {
+      "brand": "iFi Audio",
       "count": 1
     },
     {
-      "brand": "HK Audio",
+      "brand": "Dubspot",
       "count": 1
     },
     {
-      "brand": "Sennheiser",
-      "count": 1
-    },
-    {
-      "brand": "Wisycom",
-      "count": 1
-    },
-    {
-      "brand": "dBTechnologies",
+      "brand": "Supercritical",
       "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 18,
-      "pct": 72
+      "count": 20,
+      "pct": 67
     },
     {
       "category": "컨슈머오디오",
-      "count": 1,
-      "pct": 4
+      "count": 2,
+      "pct": 7
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 4,
-      "pct": 16
+      "count": 5,
+      "pct": 17
     },
     {
       "category": "기타",
-      "count": 2,
-      "pct": 8
+      "count": 3,
+      "pct": 10
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 101,
-      "pct": 66
+      "count": 103,
+      "pct": 65
     },
     {
       "category": "컨슈머오디오",
-      "count": 10,
-      "pct": 6
+      "count": 11,
+      "pct": 7
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 29,
+      "count": 30,
       "pct": 19
     },
     {
       "category": "기타",
-      "count": 14,
+      "count": 15,
       "pct": 9
     }
   ],
   "latency_hours_month": {
     "median": 24.0,
     "p90": 72.0,
-    "sample": 154
+    "sample": 159
   },
   "source_health": [
     {
@@ -93,8 +93,8 @@
     },
     {
       "host": "gearnews.com",
-      "items": 31,
-      "last": "2026-12-09"
+      "items": 32,
+      "last": "2026-12-14"
     },
     {
       "host": "blog.naver.com",
@@ -108,18 +108,18 @@
     },
     {
       "host": "soundcat.co.kr",
+      "items": 17,
+      "last": "2026-12-15"
+    },
+    {
+      "host": "martin-audio.com",
       "items": 14,
-      "last": "2026-12-11"
+      "last": "2026-12-14"
     },
     {
       "host": "avnetwork.com",
       "items": 13,
       "last": "2026-12-11"
-    },
-    {
-      "host": "martin-audio.com",
-      "items": 13,
-      "last": "2026-12-09"
     },
     {
       "host": "ikmultimedia.com",
