@@ -8,7 +8,7 @@
     "isDomestic": false,
     "defaultBrand": "",
     "defaultCompany": "ProSoundWeb",
-    "maxItems": 8,
+    "maxItems": 10,
     "skipPattern": "(giveaway|appoints|joins the|new hire)",
     "verified": "2026-12-16 RSS 확인, 매일 새 글"
   },
@@ -21,7 +21,7 @@
     "isDomestic": false,
     "defaultBrand": "",
     "defaultCompany": "Church Production Magazine",
-    "maxItems": 6,
+    "maxItems": 8,
     "verified": "2026-12-16 RSS 확인, 최신 2026-12-14"
   },
   {
@@ -33,21 +33,9 @@
     "isDomestic": false,
     "defaultBrand": "",
     "defaultCompany": "Sound on Sound",
-    "maxItems": 6,
+    "maxItems": 8,
     "skipPattern": "(sale|black friday|giveaway|challenge|awards)",
     "verified": "2026-12-16 RSS 확인, 최신 2026-12-15"
-  },
-  {
-    "id": "martin-audio",
-    "name": "Martin Audio 뉴스",
-    "type": "rss",
-    "url": "https://martin-audio.com/news/rss.xml",
-    "category": "프로오디오",
-    "isDomestic": false,
-    "defaultBrand": "Martin Audio",
-    "defaultCompany": "Martin Audio",
-    "maxItems": 6,
-    "verified": "2026-11-22 200, 1572 items, 최신 2026-11-18"
   },
   {
     "id": "gearnews",
