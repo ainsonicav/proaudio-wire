@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T23:35:26Z",
+  "generated_at": "2026-12-16T10:14:19Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 36,
-    "month": 165,
+    "week": 29,
+    "month": 162,
     "total": 518
   },
   "top_brands_week": [
@@ -19,44 +19,44 @@
       "count": 2
     },
     {
-      "brand": "Martin Audio",
-      "count": 2
-    },
-    {
       "brand": "Audinate",
       "count": 1
     },
     {
       "brand": "Deity",
       "count": 1
+    },
+    {
+      "brand": "Goldgenie",
+      "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 24,
-      "pct": 67
+      "count": 21,
+      "pct": 72
     },
     {
       "category": "컨슈머오디오",
-      "count": 2,
-      "pct": 6
+      "count": 1,
+      "pct": 3
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 7,
-      "pct": 19
+      "count": 5,
+      "pct": 17
     },
     {
       "category": "기타",
-      "count": 3,
-      "pct": 8
+      "count": 2,
+      "pct": 7
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 107,
+      "count": 105,
       "pct": 65
     },
     {
@@ -66,7 +66,7 @@
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 32,
+      "count": 31,
       "pct": 19
     },
     {
@@ -78,7 +78,7 @@
   "latency_hours_month": {
     "median": 24.0,
     "p90": 72.0,
-    "sample": 165
+    "sample": 162
   },
   "source_health": [
     {
