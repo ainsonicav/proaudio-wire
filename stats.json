@@ -1,15 +1,19 @@
 {
-  "generated_at": "2026-12-16T10:14:19Z",
+  "generated_at": "2026-12-16T22:54:15Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 29,
-    "month": 162,
-    "total": 518
+    "week": 34,
+    "month": 168,
+    "total": 524
   },
   "top_brands_week": [
+    {
+      "brand": "Audinate",
+      "count": 2
+    },
     {
       "brand": "L-Acoustics",
       "count": 2
@@ -19,23 +23,19 @@
       "count": 2
     },
     {
-      "brand": "Audinate",
+      "brand": "Martin Professional",
       "count": 1
     },
     {
-      "brand": "Deity",
-      "count": 1
-    },
-    {
-      "brand": "Goldgenie",
+      "brand": "WSDG",
       "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 21,
-      "pct": 72
+      "count": 24,
+      "pct": 71
     },
     {
       "category": "컨슈머오디오",
@@ -44,19 +44,19 @@
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 5,
-      "pct": 17
+      "count": 6,
+      "pct": 18
     },
     {
       "category": "기타",
-      "count": 2,
-      "pct": 7
+      "count": 3,
+      "pct": 9
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 105,
+      "count": 109,
       "pct": 65
     },
     {
@@ -66,19 +66,19 @@
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 31,
+      "count": 32,
       "pct": 19
     },
     {
       "category": "기타",
-      "count": 15,
-      "pct": 9
+      "count": 16,
+      "pct": 10
     }
   ],
   "latency_hours_month": {
     "median": 24.0,
     "p90": 72.0,
-    "sample": 162
+    "sample": 168
   },
   "source_health": [
     {
@@ -93,7 +93,7 @@
     },
     {
       "host": "gearnews.com",
-      "items": 32,
+      "items": 33,
       "last": "2026-12-14"
     },
     {
@@ -107,13 +107,13 @@
       "last": "2026-12-15"
     },
     {
-      "host": "soundcat.co.kr",
-      "items": 17,
+      "host": "avnetwork.com",
+      "items": 19,
       "last": "2026-12-15"
     },
     {
-      "host": "avnetwork.com",
-      "items": 14,
+      "host": "soundcat.co.kr",
+      "items": 17,
       "last": "2026-12-15"
     },
     {

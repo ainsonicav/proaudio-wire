@@ -9,6 +9,16 @@
     <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
 
     <item>
+      <title>[행사] Audinate - Dante 플랫폼 20주년</title>
+      <link>https://news.ainsonic.com/n/news-532.html</link>
+      <description>Audinate가 네트워크 오디오 혁신 20년을 돌아보며 Dante를 완전하고 상호운용 가능한 플랫폼으로 발전시키겠다는 방향을 밝혔습니다. Dante는 공연장과 회의실, 방송 시설에서 오디오 신호를 네트워크로 주고받는 데 쓰이는 기술로, 장비 간 연결과 시스템 확장이 핵심입니다. 이번 소식은 단일 신제품보다 플랫폼 완성도에 초점을 맞춘 것으로, 가격이나 출시 일정 같은 세부 정보는 원문에 제시되지 않았습니다.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-532</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
       <title>[신제품] Audinate - Dante AVIO Install Adapters</title>
       <link>https://news.ainsonic.com/n/news-526.html</link>
       <description>Audinate의 Dante AVIO Install 어댑터가 아날로그 오디오를 Dante 네트워크로 변환하는 제품으로 소개됐습니다. 2채널과 4채널 모델이 있고 Euroblock 단자와 ClickGrid 브래킷으로 랙 레일이나 선반 아래에 설치할 수 있습니다. 최대 4대까지 데이지 체인으로 연결해 스위치 포트와 케이블을 줄이며, Dante Controller로 라우팅하고 Director와 Domain Manager로 원격 모니터링과 접근 제어를 할 수 있습니다.</description>
@@ -56,6 +66,26 @@
       <guid isPermaLink="false">news-522</guid>
       <category>신제품</category>
       <category>컨슈머오디오</category>
+    </item>
+
+    <item>
+      <title>[신제품] Martin Professional - Quantum XIP</title>
+      <link>https://news.ainsonic.com/n/news-533.html</link>
+      <description>Martin Professional이 중형 무빙헤드 조명 MAC Quantum XIP를 발표했습니다. 출력은 19,000루멘이며 XIP 날씨 보호 사양을 갖춰 실내외 무대 환경에서 사용할 수 있도록 설계됐습니다. 원문은 창의적인 연출 활용도를 함께 강조했으며, 공연장과 행사 공간의 조명 연출에 쓰이는 제품입니다. 가격과 정확한 출시 일정, 세부 광학 사양은 원문에 제시되지 않았습니다.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-533</guid>
+      <category>신제품</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[업데이트] WSDG - East New Strongbox Theater 음향 설계</title>
+      <link>https://news.ainsonic.com/n/news-534.html</link>
+      <description>WSDG가 East New Strongbox Theater의 음향 설계를 맡아 완성한 사례를 공개했습니다. 이 극장은 100년 된 옛 은행 건물을 개조한 공간으로, 유연하게 운용할 수 있는 음향 중심 극장으로 탈바꿈했습니다. 오래된 건축 구조를 공연 공간으로 바꾸면서 음향 환경을 함께 설계한 점이 핵심이며, 공연과 행사 용도에 맞춰 공간 활용도를 높인 사례입니다. 세부 장비 구성과 비용은 원문에 제시되지 않았습니다.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-534</guid>
+      <category>업데이트</category>
+      <category>프로오디오</category>
     </item>
 
     <item>
@@ -119,6 +149,16 @@
     </item>
 
     <item>
+      <title>[신제품] Kohina Audio; ML Sound Lab; Analog Obsession - Keyspike, Amped Omni Free, DBridge</title>
+      <link>https://news.ainsonic.com/n/news-536.html</link>
+      <description>Kohina Audio의 Keyspike, ML Sound Lab의 Amped Omni Free, Analog Obsession의 DBridge가 무료 플러그인으로 소개됐습니다. Keyspike는 최대 6개 밴드로 나눠 드럼 트랙의 엔벨로프를 그릴 수 있는 멀티밴드 게이트이고, Amped Omni Free는 앰프 모델 3종을 담았습니다. DBridge는 다이오드 브리지 컴프레서를 모델링했으며, 세 제품 모두 macOS와 Windows에서 사용할 수 있습니다.</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-536</guid>
+      <category>신제품</category>
+      <category>레코딩소프트웨어</category>
+    </item>
+
+    <item>
       <title>[신제품] Kazrog - KComp</title>
       <link>https://news.ainsonic.com/n/news-513.html</link>
       <description>Kazrog가 영국식 VCA 버스 컴프레서 방식의 스테레오 플러그인 KComp를 출시했습니다. 비율 1:1부터 20:1, 어택 0부터 30ms, 릴리스 0.1초부터 2.4초까지 조절되며 AUTO 릴리스와 AUTO 메이크업 게인, 미드·사이드 처리를 지원합니다. 출시 가격은 49.99달러이며 VST2·VST3·AAX·AU·LV2 형식을 제공합니다.</description>
@@ -126,6 +166,16 @@
       <guid isPermaLink="false">news-513</guid>
       <category>신제품</category>
       <category>레코딩소프트웨어</category>
+    </item>
+
+    <item>
+      <title>[업데이트] AVNetwork - 비디오 디스플레이·마운트 통합 가이드</title>
+      <link>https://news.ainsonic.com/n/news-537.html</link>
+      <description>AVNetwork가 비디오 디스플레이와 마운트 통합 가이드를 공개했습니다. 여러 공간을 관리하는 조직에서는 이동형 디스플레이가 모든 방에 고정 장비를 갖추는 방식보다 비용 효율적인 대안이 될 수 있다고 원문은 설명합니다. 회의실과 교육 공간처럼 디스플레이를 옮겨 쓰거나 마운트 방식을 표준화해야 하는 현장에서 참고할 수 있는 자료입니다. 가격과 배포 방식의 세부 정보는 원문에 제시되지 않았습니다.</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-537</guid>
+      <category>업데이트</category>
+      <category>기타</category>
     </item>
 
     <item>
@@ -299,6 +349,16 @@
     </item>
 
     <item>
+      <title>[업데이트] MultiDyne - SlideKamera 인수</title>
+      <link>https://news.ainsonic.com/n/news-535.html</link>
+      <description>MultiDyne가 SlideKamera를 인수했다고 발표했습니다. 원문은 이번 인수가 성장 중인 회사의 사업 확장과 연결된다고 전했으며, 인수 금액과 완료 일정 같은 세부 조건은 제시되지 않았습니다. 방송과 영상 제작 현장에서 쓰이는 장비 사업의 포트폴리오를 넓히는 움직임으로 볼 수 있으며, 인수 이후 제품 구성과 지원 방식의 변화는 후속 발표를 확인해야 합니다.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-535</guid>
+      <category>업데이트</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
       <title>[업데이트] Bitwig - Bitwig Studio 6.2</title>
       <link>https://news.ainsonic.com/n/news-505.html</link>
       <description>Bitwig Studio 6.2 공개 베타가 시작됐습니다. 이벤트 모듈레이터로 노트와 오디오 이벤트가 다른 요소를 변조할 수 있고, Zplane 알고리즘 스템 분리로 오디오를 최대 6개 스템으로 나눌 수 있습니다. 클립 단위 ARA 2를 지원해 Melodyne Essential과 함께 쓸 수 있으며, 타임라인 내용과 디바이스 체인을 프리셋으로 저장할 수 있습니다. 정식 출시는 내년 초가 목표이며, 베타는 활성화된 업그레이드 플랜 사용자에게 제공됩니다.</description>
@@ -345,66 +405,6 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">news-498</guid>
       <category>신제품</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[업데이트] Roland - FANTOM-0 Update 1.50</title>
-      <link>https://news.ainsonic.com/n/news-499.html</link>
-      <description>롤랜드 워크스테이션 신시사이저 FANTOM-0 시리즈의 1.50 업데이트가 공개됐다. 포노그래프와 익사이터, JD 멀티 등 이펙트 3종이 추가됐고, DAW 컨트롤 기능이 큐베이스와 펜더 스튜디오 프로까지 지원 범위를 넓혔다. 마스터 컴프·이퀄라이저 템플릿 기능과 사용자 배경화면 기능도 더해졌다. 업데이트는 롤랜드 사이트에서 내려받을 수 있다.</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-499</guid>
-      <category>업데이트</category>
-      <category>레코딩소프트웨어</category>
-    </item>
-
-    <item>
-      <title>[신제품] QuickLink - StudioPro Ascent, StudioPro Apex</title>
-      <link>https://news.ainsonic.com/n/news-500.html</link>
-      <description>퀵링크가 라이브 프로덕션용 원격 게스트 플랫폼 스튜디오프로 어센트와 스튜디오프로 에이펙스를 출시했다. 무료인 어센트는 브라우저 기반으로 게스트 설치 없이 참여할 수 있으며 1초 미만 지연과 최대 8명의 게스트, 1080p 60fps를 지원한다. 유료 프리미엄 모델인 에이펙스는 0.25초 지연과 최대 4K HDR 60fps, ISO 입력 9개, NDI·SRT·RTMP 출력을 갖췄다.</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-500</guid>
-      <category>신제품</category>
-      <category>기타</category>
-    </item>
-
-    <item>
-      <title>[행사] Shure - MXA902, MXA920</title>
-      <link>https://news.ainsonic.com/n/news-503.html</link>
-      <description>삼아사운드가 12월 17일 오후 1시부터 4시까지 11층 교육장에서 Shure 회의용 통합 시스템 정기 교육을 엽니다. 1부에서는 Microflex Ecosystem(MXA902와 MXA920, IntelliMix P300)을, 2부에서는 Designer 소프트웨어를 활용한 튜닝과 설치 실습을 다룹니다. 교육비는 무료이고 선착순 10명 모집이며, 신청 마감은 12월 16일 오후 1시입니다. 신청은 카카오톡 채널 삼아사운드로 교육명과 이름, 연락처, 소속을 보내면 됩니다.</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-503</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] RME - Babyface Pro FS</title>
-      <link>https://news.ainsonic.com/n/news-490.html</link>
-      <description>RME의 오디오 인터페이스 Babyface Pro FS가 KVR Audio의 '2026 Readers' Choice Awards'에서 최고의 하드웨어 오디오 인터페이스 부문에 선정됐다. 회원 추천과 투표로 정해지는 상이며, 지난해 같은 부문은 Focusrite Scarlett 18i20 4세대가 받았다. 12입력 12출력 USB 인터페이스로, 디지털 제어 마이크 프리앰프 2개와 SteadyClock FS, TotalMix FX, ADAT 확장성을 갖췄다.</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-490</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] L-Acoustics - K1, K2, KS28</title>
-      <link>https://news.ainsonic.com/n/news-491.html</link>
-      <description>러시가 10여 년 만의 대규모 투어 'Fifty Something'에 L-Acoustics K 시리즈를 메인 시스템으로 쓰고 있다. Clair Global이 공급한 시스템은 K1·K2 라인 어레이와 KS28 서브우퍼, A 시리즈로 구성되며, 전 좌석에 모노로 합치지 않는 스테레오 커버리지를 제공한다. 투어는 6월 7일 미국 잉글우드 Kia Forum에서 시작했고, 시스템 엔지니어는 무대 위로 새는 소리를 줄인 지향성 제어를 강점으로 꼽았다.</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-491</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] Martin Audio - WPS (Meymandi Concert Hall)</title>
-      <link>https://news.ainsonic.com/n/news-492.html</link>
-      <description>미국 노스캐롤라이나주 롤리의 메이먼디 콘서트홀(1,587석)에 Martin Audio WPS 라인 어레이가 상설 설치됐다. 좌우 각 14개의 WPS 엘리먼트와 SXCF118 카디오이드 서브우퍼 4개, FlexPoint FP6 프런트 필 8개로 구성되며 iK42 앰프로 구동한다. RMB Audio가 시공했고, 무대 앞 100dB에서 무대 뒤 80dB 수준으로 뒤쪽 소리를 20dB 줄이는 하드 어보이드 기능을 활용했다고 밝혔다.</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-492</guid>
-      <category>행사</category>
       <category>프로오디오</category>
     </item>
 
