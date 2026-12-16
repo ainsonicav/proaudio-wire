@@ -6,7 +6,67 @@
     <atom:link href="https://news.ainsonic.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>국내외 프로오디오 신제품, 펌웨어 업데이트, 공식 런칭 실시간 소식 피드</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
+
+    <item>
+      <title>[업데이트] Allen &amp; Heath - dLive S7000·SQ-5+·Qu-5 (홍콩 Yan Fook Church 설치 사례)</title>
+      <link>https://news.ainsonic.com/n/news-538.html</link>
+      <description>홍콩 Yan Fook Church가 20층 예배 센터 전반에 Allen &amp; Heath 시스템을 도입한 사례가 공개됐습니다. 약 1,700석 본당은 dLive S7000과 CDM64, SQ-6, AHM-64를 Dante로 연결했고, 400석 규모 행사 공간에는 SQ-5+와 GX4816, ME-1 개인 모니터 6대를 갖췄습니다. 다목적 공간에는 Qu-5를 배치해 자원봉사 운영자도 같은 방식으로 조작할 수 있게 했습니다.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-538</guid>
+      <category>업데이트</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[업데이트] Genelec - Hotel Skáld Akureyri 설치 사례</title>
+      <link>https://news.ainsonic.com/n/news-539.html</link>
+      <description>아이슬란드 Hotel Skáld Akureyri가 로비와 식당, 바, 헬스장, 옥상 테라스에 Genelec Smart IP 스피커 30대와 서브우퍼 4대를 설치했습니다. 각 스피커는 네트워크 케이블 하나로 전원과 오디오, 제어를 함께 받으며, 구역별로 음량을 따로 조절할 수 있습니다. 바와 식당에는 Dante 입력 어댑터를 둬 DJ와 라이브 공연 장비도 네트워크에 연결할 수 있게 했습니다.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-539</guid>
+      <category>업데이트</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[신제품] 1 SOUND - Sona Focus (SF35i·SF35m)</title>
+      <link>https://news.ainsonic.com/n/news-540.html</link>
+      <description>1 SOUND가 벽면·천장 설치용 패시브 3웨이 포인트소스 스피커 Sona Focus를 발표했습니다. 5인치 동축 중고역 유닛과 5인치 우퍼 2개, 패시브 라디에이터 2개를 담았고, 주파수 응답은 58Hz~18kHz, 최대 음압은 123dB입니다. SF35i와 SF35m 두 모델 모두 IP55 등급으로 실내외에 쓸 수 있으며, 회의실과 교육 시설, 분산 음향 용도를 겨냥했습니다.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-540</guid>
+      <category>신제품</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[업데이트] Solid State Logic - SSL 360° V2.2</title>
+      <link>https://news.ainsonic.com/n/news-543.html</link>
+      <description>Solid State Logic이 소프트웨어 플랫폼 SSL 360° V2.2를 무료 업데이트로 공개했습니다. SSL 12·SSL 18 오디오 인터페이스와 UF1·UF8 컨트롤러를 연동해 모니터 믹스와 헤드폰 전송, 토크백, 라우팅을 컨트롤러에서 다룰 수 있습니다. Logic Pro와 Pro Tools에서는 트랙마다 플러그인을 넣지 않아도 페이더와 솔로, 뮤트 등을 제어하는 DAW Tracks 기능이 확대됐습니다.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-543</guid>
+      <category>업데이트</category>
+      <category>레코딩소프트웨어</category>
+    </item>
+
+    <item>
+      <title>[신제품] Electro-Voice - EVS-210-FW</title>
+      <link>https://news.ainsonic.com/n/news-541.html</link>
+      <description>Electro-Voice가 실내외 설치용 방수 서브우퍼 EVS-210-FW를 발표했습니다. 10인치 우퍼 2개를 담은 깊이 12인치 인클로저로, 최대 음압 129dB와 벽면 설치 기준 28Hz(-10dB)까지의 저역 확장을 제시했습니다. 연속 출력 허용치는 500W이며, IP55 등급과 벽·기둥·처마 설치용 U 브래킷을 갖췄습니다. 출하는 2027년 봄으로 예정됐습니다.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-541</guid>
+      <category>신제품</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[업데이트] Wisycom - MATF·MTK982·MPR60 (스페인 San Mamés 경기장 사례)</title>
+      <link>https://news.ainsonic.com/n/news-542.html</link>
+      <description>스페인 빌바오 San Mamés 경기장에서 열린 Zetak 공연 2회에 Wisycom 무선 시스템이 쓰인 사례가 공개됐습니다. 하루 4만 명 이상이 찾은 공연에서 MATF 광섬유 RF 매트릭스가 7개 구역의 안테나 최대 14개 신호를 모았고, 인이어 모니터에는 MTK982 송신기와 MPR60 광대역 수신기를 사용했습니다. 무대와 객석, 백스테이지를 오가도 무선 마이크와 모니터 수신을 유지하도록 설계됐습니다.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-542</guid>
+      <category>업데이트</category>
+      <category>프로오디오</category>
+    </item>
 
     <item>
       <title>[행사] Audinate - Dante 플랫폼 20주년</title>
@@ -346,66 +406,6 @@
       <guid isPermaLink="false">news-504</guid>
       <category>신제품</category>
       <category>기타</category>
-    </item>
-
-    <item>
-      <title>[업데이트] MultiDyne - SlideKamera 인수</title>
-      <link>https://news.ainsonic.com/n/news-535.html</link>
-      <description>MultiDyne가 SlideKamera를 인수했다고 발표했습니다. 원문은 이번 인수가 성장 중인 회사의 사업 확장과 연결된다고 전했으며, 인수 금액과 완료 일정 같은 세부 조건은 제시되지 않았습니다. 방송과 영상 제작 현장에서 쓰이는 장비 사업의 포트폴리오를 넓히는 움직임으로 볼 수 있으며, 인수 이후 제품 구성과 지원 방식의 변화는 후속 발표를 확인해야 합니다.</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-535</guid>
-      <category>업데이트</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[업데이트] Bitwig - Bitwig Studio 6.2</title>
-      <link>https://news.ainsonic.com/n/news-505.html</link>
-      <description>Bitwig Studio 6.2 공개 베타가 시작됐습니다. 이벤트 모듈레이터로 노트와 오디오 이벤트가 다른 요소를 변조할 수 있고, Zplane 알고리즘 스템 분리로 오디오를 최대 6개 스템으로 나눌 수 있습니다. 클립 단위 ARA 2를 지원해 Melodyne Essential과 함께 쓸 수 있으며, 타임라인 내용과 디바이스 체인을 프리셋으로 저장할 수 있습니다. 정식 출시는 내년 초가 목표이며, 베타는 활성화된 업그레이드 플랜 사용자에게 제공됩니다.</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-505</guid>
-      <category>업데이트</category>
-      <category>레코딩소프트웨어</category>
-    </item>
-
-    <item>
-      <title>[행사] Riedel - Artist-1024, DSP-1216HL</title>
-      <link>https://news.ainsonic.com/n/news-495.html</link>
-      <description>제20회 아시안게임 아이치·나고야 2026의 인터컴과 해설 시스템이 리델 IP 기반 인프라로 구축됐다. 나고야 국제방송센터와 36개 경기장을 연결했고, Artist-1024 1대와 Artist-128 2대로 약 500개 채널을 동시에 처리했다. 해설석에는 DSP-1216HL 스마트패널 6대와 CCP-1116 패널 58대가 투입됐고, 40일이 넘는 대회 기간 동안 장애 없이 운영됐다고 밝혔다.</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-495</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] RØDE - NTH-50 Wireless</title>
-      <link>https://news.ainsonic.com/n/news-496.html</link>
-      <description>로데의 첫 무선 헤드폰 NTH-50 Wireless가 12월 9일 글로벌 출시됐다. 커스텀 40mm 드라이버와 밀폐형 온이어 구조로 21dBA 패시브 차음을 제공하며, Bluetooth 5.4와 USB-C, 3.5mm 연결을 지원한다. 30시간 이상 무선 재생이 가능하고 무게는 262g이다. 국내 정식 소비자가는 399,000원이며, 자운드에서 사전 주문을 받고 있다.</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-496</guid>
-      <category>신제품</category>
-      <category>컨슈머오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] Martin Audio - Sounds of Time 콘서트 (산웨이 스포츠센터)</title>
-      <link>https://news.ainsonic.com/n/news-497.html</link>
-      <description>10월 31일 중국 산웨이 스포츠센터에서 열린 2026 '사운즈 오브 타임' 콘서트에 마틴오디오 웨이브프론트 프리시전 시스템이 투입됐다. 좌우 메인에 WPL 대형 라인 어레이 각 12개, 아웃필에 각 8개, SXH218 서브우퍼 16개와 LE200 모니터 12개로 구성됐다. 중국 가수들의 명곡을 중심으로 한 야외 스타디움 공연으로, 전 세대를 아우르는 무대를 음향으로 뒷받침했다.</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-497</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] KRK Systems - KRK Mesh Technology, KRK Control App</title>
-      <link>https://news.ainsonic.com/n/news-498.html</link>
-      <description>KRK 시스템즈가 스튜디오 모니터 무선 제어 기술 KRK 메시 테크놀로지와 KRK 컨트롤 앱을 발표했다. 블루투스 메시 표준 기반의 특허 출원 중 기술로 여러 모니터를 방·그룹 단위로 무선 연결하고 중계·제어할 수 있다. 앱에서는 설정과 레벨, 뮤트, 튜닝 프로파일을 원격으로 조정·비교·관리할 수 있다. KRK V 시리즈 파이브 스튜디오 모니터와 함께 도입되며 2027 NAMM 쇼에서 소개될 예정이다.</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-498</guid>
-      <category>신제품</category>
-      <category>프로오디오</category>
     </item>
 
   </channel>
