@@ -1,84 +1,84 @@
 {
-  "generated_at": "2026-12-17T03:22:39Z",
+  "generated_at": "2026-12-18T02:31:49Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 35,
-    "month": 169,
+    "week": 22,
+    "month": 155,
     "total": 530
   },
   "top_brands_week": [
     {
-      "brand": "Genelec",
+      "brand": "Audinate",
       "count": 2
+    },
+    {
+      "brand": "Allen & Heath",
+      "count": 1
+    },
+    {
+      "brand": "Genelec",
+      "count": 1
+    },
+    {
+      "brand": "1 SOUND",
+      "count": 1
     },
     {
       "brand": "Electro-Voice",
-      "count": 2
-    },
-    {
-      "brand": "Wisycom",
-      "count": 2
-    },
-    {
-      "brand": "Solid State Logic",
-      "count": 2
-    },
-    {
-      "brand": "Audinate",
-      "count": 2
+      "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 26,
-      "pct": 74
+      "count": 14,
+      "pct": 64
     },
     {
       "category": "컨슈머오디오",
       "count": 1,
-      "pct": 3
+      "pct": 5
     },
     {
       "category": "레코딩소프트웨어",
       "count": 6,
-      "pct": 17
+      "pct": 27
     },
     {
       "category": "기타",
-      "count": 2,
-      "pct": 6
+      "count": 1,
+      "pct": 5
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 110,
+      "count": 100,
       "pct": 65
     },
     {
       "category": "컨슈머오디오",
-      "count": 11,
-      "pct": 7
+      "count": 10,
+      "pct": 6
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 32,
+      "count": 29,
       "pct": 19
     },
     {
       "category": "기타",
       "count": 16,
-      "pct": 9
+      "pct": 10
     }
   ],
   "latency_hours_month": {
     "median": 24.0,
     "p90": 72.0,
-    "sample": 169
+    "sample": 155
   },
   "source_health": [
     {
