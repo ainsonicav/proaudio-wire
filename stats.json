@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T02:31:49Z",
+  "generated_at": "2026-12-18T12:33:16Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 22,
-    "month": 155,
-    "total": 530
+    "week": 27,
+    "month": 160,
+    "total": 535
   },
   "top_brands_week": [
     {
@@ -15,58 +15,58 @@
       "count": 2
     },
     {
-      "brand": "Allen & Heath",
+      "brand": "Extron",
       "count": 1
     },
     {
-      "brand": "Genelec",
+      "brand": "QuickLink",
       "count": 1
     },
     {
-      "brand": "1 SOUND",
+      "brand": "Sonuscore",
       "count": 1
     },
     {
-      "brand": "Electro-Voice",
+      "brand": "Acon Digital",
       "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 14,
-      "pct": 64
+      "count": 16,
+      "pct": 59
     },
     {
       "category": "컨슈머오디오",
-      "count": 1,
-      "pct": 5
+      "count": 2,
+      "pct": 7
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 6,
-      "pct": 27
+      "count": 8,
+      "pct": 30
     },
     {
       "category": "기타",
       "count": 1,
-      "pct": 5
+      "pct": 4
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 100,
-      "pct": 65
+      "count": 102,
+      "pct": 64
     },
     {
       "category": "컨슈머오디오",
-      "count": 10,
-      "pct": 6
+      "count": 11,
+      "pct": 7
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 29,
+      "count": 31,
       "pct": 19
     },
     {
@@ -78,13 +78,13 @@
   "latency_hours_month": {
     "median": 24.0,
     "p90": 72.0,
-    "sample": 155
+    "sample": 160
   },
   "source_health": [
     {
       "host": "prosoundweb.com",
-      "items": 182,
-      "last": "2026-12-16"
+      "items": 187,
+      "last": "2026-12-17"
     },
     {
       "host": "soundonsound.com",
