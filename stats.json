@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T12:34:07Z",
+  "generated_at": "2026-12-18T23:32:51Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 27,
-    "month": 160,
-    "total": 535
+    "week": 34,
+    "month": 167,
+    "total": 542
   },
   "top_brands_week": [
     {
@@ -15,49 +15,49 @@
       "count": 2
     },
     {
-      "brand": "Extron",
+      "brand": "Digital Audio Denmark",
       "count": 1
     },
     {
-      "brand": "QuickLink",
+      "brand": "DirectOut",
       "count": 1
     },
     {
-      "brand": "Sonuscore",
+      "brand": "KV2 Audio",
       "count": 1
     },
     {
-      "brand": "Acon Digital",
+      "brand": "KRK",
       "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 16,
-      "pct": 59
+      "count": 23,
+      "pct": 68
     },
     {
       "category": "컨슈머오디오",
       "count": 2,
-      "pct": 7
+      "pct": 6
     },
     {
       "category": "레코딩소프트웨어",
       "count": 8,
-      "pct": 30
+      "pct": 24
     },
     {
       "category": "기타",
       "count": 1,
-      "pct": 4
+      "pct": 3
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 102,
-      "pct": 64
+      "count": 109,
+      "pct": 65
     },
     {
       "category": "컨슈머오디오",
@@ -78,13 +78,13 @@
   "latency_hours_month": {
     "median": 24.0,
     "p90": 72.0,
-    "sample": 160
+    "sample": 167
   },
   "source_health": [
     {
       "host": "prosoundweb.com",
-      "items": 187,
-      "last": "2026-12-17"
+      "items": 193,
+      "last": "2026-12-18"
     },
     {
       "host": "soundonsound.com",

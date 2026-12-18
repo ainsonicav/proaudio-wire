@@ -6,7 +6,77 @@
     <atom:link href="https://news.ainsonic.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>국내외 프로오디오 신제품, 펌웨어 업데이트, 공식 런칭 실시간 소식 피드</description>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
+
+    <item>
+      <title>[신제품] Digital Audio Denmark - 64채널 AVB MILAN 카드 (Thunder | Core·Penta·AX32용)</title>
+      <link>https://news.ainsonic.com/n/news-549.html</link>
+      <description>Digital Audio Denmark(DAD)가 Thunder | Core, Penta, AX32 인터페이스에 AVB MILAN 이더넷 연결을 추가했습니다. 새 64채널 AVB MILAN 카드와 개정된 DADman 소프트웨어·펌웨어가 함께 나왔고, 기존 MADI 카드는 DADlink 모드로도 쓸 수 있게 됐습니다. 새 카드는 네트워크와 내부 클록 사이 샘플레이트 변환을 지원하며, 업데이트는 무료입니다.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-549</guid>
+      <category>신제품</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[행사] DirectOut - PRODIGY.MP (로열 앨버트 홀 공연 사례)</title>
+      <link>https://news.ainsonic.com/n/news-550.html</link>
+      <description>런던 로열 앨버트 홀의 Rick Astley Swinging Christmas 공연에서 DirectOut PRODIGY.MP가 드라이브 랙 중심 프로세서로 쓰였습니다. FOH의 Yamaha RIVAGE PM5와 공연장 d&amp;b audiotechnik PA를 연결해 정렬·포맷 변환·신호 분배를 맡았습니다. globcon 소프트웨어로 구성을 조정했고, 이중 전원과 동시 페일오버 출력도 갖췄습니다.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-550</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[행사] KV2 Audio - VHD2.0·SL412·ES1.0 (튀니지 Fabrika Festival 사례)</title>
+      <link>https://news.ainsonic.com/n/news-551.html</link>
+      <description>튀니지 모나스티르에서 열린 제14회 Fabrika Festival 야외 무대 3곳에 KV2 Audio 시스템이 투입됐습니다. 5일간 100팀 넘는 출연진과 38개국 2,000명 이상 관객을 대상으로 운영됐습니다. 메인 무대는 VHD2.0 4대와 VHD 서브우퍼, 2번 무대는 SL412 2대와 VHD4.18 서브우퍼 12대로 구성했습니다.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-551</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[신제품] KRK - V Series Five</title>
+      <link>https://news.ainsonic.com/n/news-552.html</link>
+      <description>KRK Systems가 플래그십 니어필드 모니터 5세대 V Series Five를 발표했습니다. 전용 트랜스듀서와 현대화된 전자회로, 확장된 룸 음향 최적화 도구를 갖췄습니다. 블루투스 기반 KRK Mesh로 KRK Control 앱에서 무선 제어할 수 있어 뒤쪽 패널을 만지지 않고 설정·EQ 프로파일·신호 레벨을 조정하고 그룹 제어도 가능합니다.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-552</guid>
+      <category>신제품</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[행사] Shure - Axient Digital PSM·PSM 1000 (라틴 그래미 사례)</title>
+      <link>https://news.ainsonic.com/n/news-553.html</link>
+      <description>라스베이거스 MGM Grand Garden 라틴 그래미 메인 쇼에서 Shure Axient Digital PSM이 주 인이어 시스템으로 쓰였고 PSM 1000과 Shure 무선 마이크가 함께 투입됐습니다. RF 코디네이터 James Stoffo 지휘로 Narrow Band Digital 모드로 운용됐습니다. 진행자는 KSM9 캡슐의 ADX2, 출연자는 SM58·KSM11 등 캡슐의 AD2·ADX2를 썼습니다.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-553</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[행사] JBL Professional - VTX F35/95·BRX308-LA (인도네시아 교회 설치 사례)</title>
+      <link>https://news.ainsonic.com/n/news-554.html</link>
+      <description>인도네시아 GBT Kristus Alfa Omega Semarang 교회의 본당과 청년 공간 음향이 JBL Professional·Crown Audio·dbx로 교체됐습니다. 본당은 VTX F35/95 4대를 I-Tech 4x3500HD 2대로 구동하고 발코니 아래에 AC28/26 13대를 더했습니다. 청년 공간은 BRX308-LA 8대와 SRX928S 서브우퍼 2대로 별도 구성했습니다.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-554</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[행사] EAW - AC6 ADAPTive (플로리다 교회 설치 사례)</title>
+      <link>https://news.ainsonic.com/n/news-555.html</link>
+      <description>플로리다 마이애미 가든스 Centro de Esperanza Familiar 교회에 EAW AC6 ADAPTive 컬럼 스피커가 설치됐습니다. Mix3 Sound가 본당 양쪽에 각 2대씩 배치해 기존 기둥을 활용했고, Resolution 소프트웨어 설계 후 설치·튜닝을 3일 만에 마쳤습니다. 완성 후 명료도가 좋아지고 하울링이 줄었습니다.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-555</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
 
     <item>
       <title>[업데이트] Extron - GUI Design Guide 업데이트</title>
@@ -334,76 +404,6 @@
       <description>dBTechnologies USA가 플로리다 올랜도 Etnia Trading Corporation 안에 상설 데모룸을 열었습니다. 좌우 VIO L208 라인어레이와 VIO S118R 서브우퍼를 메인으로, VIO X310·X205-100·X206 포인트소스와 W10 스테이지 모니터를 갖췄습니다. 설치업체와 딜러가 연중 시스템을 비교 청음하고 VIO 교육도 받을 수 있습니다.</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">news-518</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] Focusrite - RedNet TNX</title>
-      <link>https://news.ainsonic.com/n/news-509.html</link>
-      <description>사운드캣이 미국 시카고 라이브 엔지니어의 Focusrite RedNet TNX 도입 사례를 소개했습니다. RedNet TNX 두 대로 Primary·Secondary Dante 네트워크를 이중화하고 96kHz로 운용해 컴퓨터와 네트워크 장애에 대비했습니다. 기본 128×128채널, 최대 256×256채널까지 확장되며 Thunderbolt 3 연결과 듀얼 기가비트 이더넷을 지원합니다.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-509</guid>
-      <category>신제품</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] Electro-Voice - SXi Series (SXi-6, SXi-8, SXi-12/96, SXi-12/66, SXi-15S)</title>
-      <link>https://news.ainsonic.com/n/news-510.html</link>
-      <description>Electro-Voice가 고정 설치용 방수 동축 스피커 SXi 시리즈를 발표했습니다. 6.5인치 SXi-6부터 12인치 SXi-12/96·SXi-12/66까지 풀레인지 4종과 15인치 서브우퍼 SXi-15S로 구성되며, 최대 음압은 122dB에서 132dB까지입니다. 전 모델 IP55 등급과 70V·100V 트랜스포머, 스틸 U자 브라켓을 갖추고 2027년 봄 전 세계 출시 예정입니다.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-510</guid>
-      <category>신제품</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] AtlasIED - Atmosphere AZM4-D, Atlas+Fyne FC-8ST</title>
-      <link>https://news.ainsonic.com/n/news-511.html</link>
-      <description>도미니카공화국 메드트로닉 시설 구내식당에 AtlasIED Atmosphere 플랫폼이 설치됐습니다. Dante 지원 4구역 DSP AZM4-D가 신호 처리와 라우팅, 제어를 맡고 주변 소음 감지와 자동 게인 조절, 룸 결합 기능을 제공합니다. 블루투스 벽면 입력과 XLR 입력, 천장형 서브우퍼 FC-8ST를 함께 구성했습니다.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-511</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] Pueblo Audio - ISLETA</title>
-      <link>https://news.ainsonic.com/n/news-512.html</link>
-      <description>Pueblo Audio가 휴대·야외 녹음용 2채널 배터리 마이크 프리앰프 ISLETA를 출시했습니다. 트랜스포머 결합 메인 출력과 6.35mm 스테레오 보조 출력을 동시에 사용할 수 있고, 게인은 +7.5dB부터 +65dB까지 2.5dB 단계로 조절됩니다. 1300mAh 배터리로 Schoeps 마이크 한 쌍과 함께 약 20시간 운용할 수 있다고 밝혔습니다.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-512</guid>
-      <category>신제품</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] K-array - Python-KP52, Rumble-KU212</title>
-      <link>https://news.ainsonic.com/n/news-506.html</link>
-      <description>다산SR이 경북 김천 직지사에 K-array 스피커 시스템을 설치했습니다. 메인 스피커 Python-KP52 12대와 서브우퍼 Rumble-KU212 6대를 법당 6곳에 배치했고, 최대 출력 130dB SPL 이상이 요구됐습니다. 브러시드 스테인리스 마감으로 맞춤 제작했으며, 글은 국내 첫 K-array 도입 사례라고 설명합니다.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-506</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] Solid State Logic - L550 Plus, ML 32.32, Blacklight II</title>
-      <link>https://news.ainsonic.com/n/news-507.html</link>
-      <description>Jelly Roll의 Little Ass Shed Tour 2026 FOH에 SSL Live L550 Plus가 쓰였습니다. FOH 엔지니어 Ron Gardner는 사운드체크 1시간 미만의 상황에서 콘솔을 교체했고, 6만 명 규모 페스티벌 관객 앞에서 사용했습니다. ML 32.32 MADI 스테이지 랙과 Blacklight II MADI 컨센트레이터를 함께 썼고, L550 Plus를 1년간 운용하며 밴드 13명과 백그라운드 싱어를 다뤘습니다.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-507</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] Yamaha - DME5, DM7, GEO M10, MSUB15</title>
-      <link>https://news.ainsonic.com/n/news-508.html</link>
-      <description>Yamaha가 Messiah University Brubaker Auditorium에 하나의 시스템으로 여러 구성을 운용하는 음향 시스템을 구축했습니다. DME5 프로세서와 ProVisionaire 소프트웨어 프리셋이 시스템의 핵심이며, 상주팀용 DM7 콘솔과 NEXO GEO M10, MSUB15을 사용합니다. 통합업체는 Pierson이며, 체육관 특유의 울림과 반향이 음향 설계의 과제였습니다.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-508</guid>
       <category>행사</category>
       <category>프로오디오</category>
     </item>
