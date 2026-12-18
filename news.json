@@ -13,7 +13,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2026-12-18"
+    "addedDate": "2026-12-18",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.prosoundweb.com%2Fwp-content%2Fuploads%2F2026%2F12%2Funnamed-6.png&w=640&default=1",
+    "imageSource": "search"
   },
   {
     "id": "news-545",
@@ -29,7 +31,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2026-12-18"
+    "addedDate": "2026-12-18",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.quicklink.tv%2Fwp-content%2Fuploads%2F2026%2F12%2FStudioPro-AiCL-blue-scaled.png&w=640&default=1",
+    "imageSource": "search"
   },
   {
     "id": "news-546",
@@ -45,7 +49,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "레코딩소프트웨어",
-    "addedDate": "2026-12-18"
+    "addedDate": "2026-12-18",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.sonuscore.com%2Fwp-content%2Fuploads%2F2025%2F10%2FSONU_LuxOrchestralStrings_Artwork.jpg&w=640&default=1",
+    "imageSource": "search"
   },
   {
     "id": "news-547",
@@ -61,7 +67,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "레코딩소프트웨어",
-    "addedDate": "2026-12-18"
+    "addedDate": "2026-12-18",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.prosoundweb.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fmix-mastering-suite-2-bundle-v4.png&w=640&default=1",
+    "imageSource": "original"
   },
   {
     "id": "news-548",
@@ -77,7 +85,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "컨슈머오디오",
-    "addedDate": "2026-12-18"
+    "addedDate": "2026-12-18",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fencrypted-tbn0.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcQgflvuD6MIZiyim264cK1IVlk7m_sPA8NTM55jibuObg%26s&w=640&default=1",
+    "imageSource": "search"
   },
   {
     "id": "news-538",
