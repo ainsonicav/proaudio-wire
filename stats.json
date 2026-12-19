@@ -1,50 +1,50 @@
 {
-  "generated_at": "2026-12-19T02:24:37Z",
+  "generated_at": "2026-12-19T21:52:59Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 33,
-    "month": 159,
-    "total": 542
+    "week": 39,
+    "month": 165,
+    "total": 548
   },
   "top_brands_week": [
+    {
+      "brand": "Extron",
+      "count": 2
+    },
     {
       "brand": "Audinate",
       "count": 2
     },
     {
-      "brand": "Digital Audio Denmark",
+      "brand": "CODA Audio",
       "count": 1
     },
     {
-      "brand": "DirectOut",
+      "brand": "Blustream",
       "count": 1
     },
     {
-      "brand": "KV2 Audio",
-      "count": 1
-    },
-    {
-      "brand": "KRK",
+      "brand": "WyreStorm",
       "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 23,
-      "pct": 70
+      "count": 27,
+      "pct": 69
     },
     {
       "category": "컨슈머오디오",
-      "count": 2,
-      "pct": 6
+      "count": 3,
+      "pct": 8
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 7,
+      "count": 8,
       "pct": 21
     },
     {
@@ -56,17 +56,17 @@
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 103,
+      "count": 107,
       "pct": 65
     },
     {
       "category": "컨슈머오디오",
-      "count": 11,
+      "count": 12,
       "pct": 7
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 30,
+      "count": 31,
       "pct": 19
     },
     {
@@ -78,12 +78,12 @@
   "latency_hours_month": {
     "median": 24.0,
     "p90": 72.0,
-    "sample": 159
+    "sample": 165
   },
   "source_health": [
     {
       "host": "prosoundweb.com",
-      "items": 193,
+      "items": 194,
       "last": "2026-12-18"
     },
     {
@@ -122,6 +122,11 @@
       "last": "2026-12-14"
     },
     {
+      "host": "kvraudio.com",
+      "items": 7,
+      "last": "2026-12-17"
+    },
+    {
       "host": "ikmultimedia.com",
       "items": 6,
       "last": "2026-11-17"
@@ -130,11 +135,6 @@
       "host": "usa.yamaha.com",
       "items": 6,
       "last": "2026-10-01"
-    },
-    {
-      "host": "kvraudio.com",
-      "items": 6,
-      "last": "2026-09-26"
     },
     {
       "host": "ravepubs.com",
