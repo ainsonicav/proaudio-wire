@@ -748,7 +748,8 @@
     "isDomestic": false,
     "category": "프로오디오",
     "addedDate": "2026-12-14",
-    "imageTried": "2026-12-13:g"
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2F4zjnzn055a4v%2F6YR3Utvvc3WKcruDmqdQo8%2Fc0a4d8f78f8162b50dfdc457e582925b%2F8380B_Frontleft_Far.jpg&w=640&default=1",
+    "imageSource": "search"
   },
   {
     "id": "news-515",
@@ -837,7 +838,7 @@
     "isDomestic": false,
     "category": "프로오디오",
     "addedDate": "2026-12-14",
-    "imageTried": "2026-12-13:g"
+    "imageTried": "2026-12-20:g"
   },
   {
     "id": "news-520",
@@ -1302,7 +1303,7 @@
     "type": "신제품",
     "status": "published",
     "addedDate": "2026-12-07",
-    "imageTried": "2026-12-13:g"
+    "imageTried": "2026-12-20:g"
   },
   {
     "id": "news-487",
