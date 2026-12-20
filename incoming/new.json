@@ -1,0 +1,72 @@
+[
+  {
+    "date": "2026-12-18",
+    "sourceDate": "2026-12-18",
+    "company": "Stam Audio",
+    "brand": "Stam Audio",
+    "productName": "SA-414",
+    "type": "신제품",
+    "summary": "Stam Audio가 1976년 AKG 414EB를 재현한 멀티패턴 콘덴서 마이크 SA-414를 발표했습니다. 황동 CK12 캡슐과 미국산 AMI 출력 트랜스포머를 쓰고, 카디오이드·무지향·8자·하이퍼카디오이드 4개 패턴을 지원합니다. -10dB와 -20dB 패드, 75Hz와 150Hz 하이패스 필터를 갖추며 주파수 범위는 20Hz~20kHz입니다. 정가는 1,290달러, 사전 주문가는 1,090달러이고 첫 배치는 2027년 3월 예정입니다.",
+    "link": "https://gearspace.com/threads/stam-audio-releases-the-sa-414-a-legend-reborn.1472897/",
+    "evidence": "The Stam Audio SA-414 is 1:1 sounding replica of the legendary AKG 414EB multi-pattern condenser microphone from 1976.",
+    "status": "published",
+    "isDomestic": false,
+    "category": "프로오디오"
+  },
+  {
+    "date": "2026-12-16",
+    "sourceDate": "2026-12-16",
+    "company": "사운드캣",
+    "brand": "ADAM Audio",
+    "productName": "H200",
+    "type": "신제품",
+    "summary": "사운드캣이 ADAM Audio의 밀폐형 스튜디오 헤드폰 H200을 국내 정식 출시했습니다. 40mm PEEK 진동판과 네오디뮴 자석을 쓰고, 주파수 응답은 2Hz~23.5kHz, 임피던스는 32Ω, 무게는 케이블 제외 250g입니다. 4kHz 초과 대역에서 평균 40dB의 패시브 차음을 제공하며, Sonnox와 공동 개발한 Headphone Utility 플러그인을 등록 시 무료로 받을 수 있습니다. 국내 판매가는 249,000원입니다.",
+    "link": "https://soundcat.co.kr/product_news/?idx=177050007&bmode=view",
+    "evidence": "아담오디오의 밀폐형 스튜디오 헤드폰 H200을 국내 정식 출시합니다.",
+    "status": "published",
+    "isDomestic": true,
+    "category": "컨슈머오디오"
+  },
+  {
+    "date": "2026-12-16",
+    "sourceDate": "2026-12-16",
+    "company": "Void Acoustics",
+    "brand": "Void Acoustics",
+    "productName": "MMO Studios 맞춤 사운드 시스템",
+    "type": "신제품",
+    "summary": "덴마크 DJ·프로듀서 Martin Jensen이 Void Acoustics와 함께 라이브 스트리밍 전용 시설 MMO Studios를 열었습니다. DJ 공연과 온라인 방송을 위해 방송 장비와 조명, 맞춤 사운드 시스템을 구성했습니다. Sony 시네마 카메라 4대와 LED 26,000개, 동기화된 조명·영상, 맞춤 DJ 부스를 갖췄습니다. 개관 방송은 12월 4일 Twitch에서 진행됐습니다.",
+    "link": "https://www.prosoundweb.com/dj-producer-martin-jensen-opens-mmo-studios-in-denmark-with-void-acoustics/",
+    "evidence": "Danish DJ and producer Martin Jensen has opened MMO Studios, a purpose-built livestreaming facility in Denmark developed in partnership with Void Acoustics.",
+    "status": "published",
+    "isDomestic": false,
+    "category": "프로오디오"
+  },
+  {
+    "date": "2026-12-18",
+    "sourceDate": "2026-12-18",
+    "company": "NUGEN Audio",
+    "brand": "NUGEN Audio",
+    "productName": "Halo Upmix (Baltic Studios 활용 사례)",
+    "type": "업데이트",
+    "summary": "런던 Baltic Studios의 엔지니어 Digby Smith가 Dolby Atmos 믹스에 NUGEN Audio Halo Upmix를 활용한다고 소개됐습니다. 스튜디오 3은 API 콘솔과 7.1.4 ATC Atmos 시스템을 갖추고, 이 플러그인으로 스테레오 신호에서 이펙트를 분리해 입체 음향 공간에 배치합니다. Exact 모드는 강한 설정을 써도 스테레오로 접었을 때 선명도를 유지하는 데 도움이 된다고 설명했습니다.",
+    "link": "https://www.prosoundweb.com/baltic-studios-engineer-digby-smith-utilizing-nugen-audio-for-dolby-atmos-mixing/",
+    "evidence": "Digby Smith, in-house mix and mastering engineer at East London's Baltic Studios, is utilizing NUGEN Audio's Halo Upmix to create Dolby Atmos mixes",
+    "status": "published",
+    "isDomestic": false,
+    "category": "레코딩소프트웨어"
+  },
+  {
+    "date": "2026-12-18",
+    "sourceDate": "2026-12-18",
+    "company": "GS Music",
+    "brand": "GS Music",
+    "productName": "Bree6 Four Octaves Keyboard",
+    "type": "신제품",
+    "summary": "GS Music이 6보이스 아날로그 신시사이저 Bree6의 49건반 키보드 버전을 발표했습니다. 벨로시티와 애프터터치를 지원하는 4옥타브 세미웨이트 건반을 달고, 아르페지에이터와 내장 시퀀서를 더했습니다. 보이스마다 아날로그 VCO 1개와 서브 오실레이터, 4폴 래더 필터를 갖추며 스테레오 딜레이와 코러스 이펙트를 제공합니다. 프리셋은 512개이고 MIDI와 USB, 밸런스 스테레오 출력, 헤드폰 출력을 지원해 스튜디오와 라이브 모두에 쓸 수 있습니다.",
+    "link": "https://gearspace.com/threads/gs-music-announces-bree6-four-octaves-keyboard-synthesizer.1472900/",
+    "evidence": "Same six-voice analog sound now with a 49-key keyboard with velocity and aftertouch.",
+    "status": "published",
+    "isDomestic": false,
+    "category": "기타"
+  }
+]
