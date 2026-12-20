@@ -165,7 +165,8 @@ def parse_html(feed: dict) -> list[dict]:
 
 def main() -> int:
     dry = "--dry-run" in sys.argv
-    feeds = json.loads(FEEDS.read_text(encoding="utf-8"))["feeds"]
+    _feeds_data = json.loads(FEEDS.read_text(encoding="utf-8"))
+    feeds = _feeds_data["feeds"] if isinstance(_feeds_data, dict) else _feeds_data
     news = json.loads(NEWS.read_text(encoding="utf-8"))
     known_links = {str(i.get("link", "")).rstrip("/") for i in news}
     known_keys = {}
