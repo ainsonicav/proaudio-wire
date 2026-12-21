@@ -1,15 +1,19 @@
 {
-  "generated_at": "2026-12-21T21:37:52Z",
+  "generated_at": "2026-12-21T23:31:40Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 38,
-    "month": 165,
-    "total": 559
+    "week": 44,
+    "month": 171,
+    "total": 565
   },
   "top_brands_week": [
+    {
+      "brand": "Solid State Logic",
+      "count": 2
+    },
     {
       "brand": "Allen & Heath",
       "count": 2
@@ -23,41 +27,37 @@
       "count": 2
     },
     {
-      "brand": "Polyend",
-      "count": 1
-    },
-    {
-      "brand": "Studiomood",
+      "brand": "L-Acoustics",
       "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 24,
-      "pct": 63
+      "count": 30,
+      "pct": 68
     },
     {
       "category": "컨슈머오디오",
       "count": 3,
-      "pct": 8
+      "pct": 7
     },
     {
       "category": "레코딩소프트웨어",
       "count": 10,
-      "pct": 26
+      "pct": 23
     },
     {
       "category": "기타",
       "count": 1,
-      "pct": 3
+      "pct": 2
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 104,
-      "pct": 63
+      "count": 110,
+      "pct": 64
     },
     {
       "category": "컨슈머오디오",
@@ -67,24 +67,24 @@
     {
       "category": "레코딩소프트웨어",
       "count": 33,
-      "pct": 20
+      "pct": 19
     },
     {
       "category": "기타",
       "count": 16,
-      "pct": 10
+      "pct": 9
     }
   ],
   "latency_hours_month": {
     "median": 24.0,
     "p90": 96.0,
-    "sample": 165
+    "sample": 171
   },
   "source_health": [
     {
       "host": "prosoundweb.com",
-      "items": 196,
-      "last": "2026-12-18"
+      "items": 199,
+      "last": "2026-12-21"
     },
     {
       "host": "soundonsound.com",
@@ -93,8 +93,8 @@
     },
     {
       "host": "gearnews.com",
-      "items": 34,
-      "last": "2026-12-18"
+      "items": 35,
+      "last": "2026-12-21"
     },
     {
       "host": "blog.naver.com",
@@ -137,9 +137,9 @@
       "last": "2026-10-01"
     },
     {
-      "host": "ravepubs.com",
+      "host": "newsroom.sennheiser.com",
       "items": 5,
-      "last": "2026-10-28"
+      "last": "2026-12-21"
     }
   ]
 }
