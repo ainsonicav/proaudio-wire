@@ -13,7 +13,9 @@
     "status": "published",
     "isDomestic": true,
     "category": "프로오디오",
-    "addedDate": "2026-12-22"
+    "addedDate": "2026-12-22",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FMZ5rnxD2r0A%2Fmaxresdefault.jpg&w=640&default=1",
+    "imageSource": "search"
   },
   {
     "id": "news-571",
@@ -29,7 +31,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "레코딩소프트웨어",
-    "addedDate": "2026-12-22"
+    "addedDate": "2026-12-22",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fdt7v1i9vyp3mf.cloudfront.net%2Fstyles%2Fheader%2Fs3%2Fimagelibrary%2Fs%2Fstudiomood_volumekeys-yFUiz7T4BJSM1X3Pm2FiNgdgr76Hm1_a.jpg&w=640&default=1",
+    "imageSource": "body"
   },
   {
     "id": "news-572",
@@ -45,7 +49,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "레코딩소프트웨어",
-    "addedDate": "2026-12-22"
+    "addedDate": "2026-12-22",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fdt7v1i9vyp3mf.cloudfront.net%2Fstyles%2Fheader%2Fs3%2Fimagelibrary%2Fm%2Fmodbap_tape_theory-.9mhsFoMZu4tnTyv12JlKELp.teH7WJM.jpg&w=640&default=1",
+    "imageSource": "body"
   },
   {
     "id": "news-567",
