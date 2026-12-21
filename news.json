@@ -13,7 +13,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2026-12-22"
+    "addedDate": "2026-12-22",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.prosoundweb.com%2Fwp-content%2Fuploads%2F2026%2F12%2FLA_L-Acoustics_Creative_Studio_2.jpg&w=640&default=1",
+    "imageSource": "original"
   },
   {
     "id": "news-574",
@@ -29,7 +31,8 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2026-12-22"
+    "addedDate": "2026-12-22",
+    "imageTried": "2026-12-21:g"
   },
   {
     "id": "news-575",
@@ -45,7 +48,8 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2026-12-22"
+    "addedDate": "2026-12-22",
+    "imageTried": "2026-12-21:g"
   },
   {
     "id": "news-576",
@@ -61,7 +65,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2026-12-22"
+    "addedDate": "2026-12-22",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fdigico.biz%2Fwp-content%2Fuploads%2F2026%2F12%2FCeasar-Hero.png&w=640&default=1",
+    "imageSource": "body"
   },
   {
     "id": "news-577",
@@ -77,7 +83,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2026-12-22"
+    "addedDate": "2026-12-22",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.assets.prezly.com%2F28edb63f-cb24-4a75-844f-d3bcd510d13f%2F-%2Fpreview%2F-%2Fformat%2Fauto%2FCaviar%2520Studios%2520Newcastle.png&w=640&default=1",
+    "imageSource": "body"
   },
   {
     "id": "news-578",
@@ -93,7 +101,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2026-12-22"
+    "addedDate": "2026-12-22",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fcdn-uploads.gearnews.com%2Fuploads%2F2026%2F12%2Ftemplo-devices-4-track-ft.jpg&w=640&default=1",
+    "imageSource": "original"
   },
   {
     "id": "news-570",
