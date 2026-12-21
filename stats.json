@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T23:35:00Z",
+  "generated_at": "2026-12-21T02:24:23Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 43,
-    "month": 163,
+    "week": 32,
+    "month": 159,
     "total": 553
   },
   "top_brands_week": [
@@ -34,39 +34,39 @@
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 29,
-      "pct": 67
+      "count": 21,
+      "pct": 66
     },
     {
       "category": "컨슈머오디오",
-      "count": 4,
+      "count": 3,
       "pct": 9
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 8,
-      "pct": 19
+      "count": 7,
+      "pct": 22
     },
     {
       "category": "기타",
-      "count": 2,
-      "pct": 5
+      "count": 1,
+      "pct": 3
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 103,
-      "pct": 63
+      "count": 101,
+      "pct": 64
     },
     {
       "category": "컨슈머오디오",
-      "count": 13,
+      "count": 12,
       "pct": 8
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 31,
+      "count": 30,
       "pct": 19
     },
     {
@@ -78,7 +78,7 @@
   "latency_hours_month": {
     "median": 24.0,
     "p90": 72.0,
-    "sample": 163
+    "sample": 159
   },
   "source_health": [
     {
