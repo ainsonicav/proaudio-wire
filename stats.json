@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T21:35:41Z",
+  "generated_at": "2026-12-21T21:37:26Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 35,
-    "month": 162,
-    "total": 556
+    "week": 38,
+    "month": 165,
+    "total": 559
   },
   "top_brands_week": [
     {
@@ -23,29 +23,29 @@
       "count": 2
     },
     {
-      "brand": "ADJ",
+      "brand": "Polyend",
       "count": 1
     },
     {
-      "brand": "Steinberg",
+      "brand": "Studiomood",
       "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 23,
-      "pct": 66
+      "count": 24,
+      "pct": 63
     },
     {
       "category": "컨슈머오디오",
       "count": 3,
-      "pct": 9
+      "pct": 8
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 8,
-      "pct": 23
+      "count": 10,
+      "pct": 26
     },
     {
       "category": "기타",
@@ -56,8 +56,8 @@
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 103,
-      "pct": 64
+      "count": 104,
+      "pct": 63
     },
     {
       "category": "컨슈머오디오",
@@ -66,8 +66,8 @@
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 31,
-      "pct": 19
+      "count": 33,
+      "pct": 20
     },
     {
       "category": "기타",
@@ -78,7 +78,7 @@
   "latency_hours_month": {
     "median": 24.0,
     "p90": 96.0,
-    "sample": 162
+    "sample": 165
   },
   "source_health": [
     {
@@ -88,8 +88,8 @@
     },
     {
       "host": "soundonsound.com",
-      "items": 41,
-      "last": "2026-12-06"
+      "items": 43,
+      "last": "2026-12-19"
     },
     {
       "host": "gearnews.com",
@@ -107,14 +107,14 @@
       "last": "2026-12-18"
     },
     {
+      "host": "soundcat.co.kr",
+      "items": 19,
+      "last": "2026-12-17"
+    },
+    {
       "host": "avnetwork.com",
       "items": 19,
       "last": "2026-12-15"
-    },
-    {
-      "host": "soundcat.co.kr",
-      "items": 18,
-      "last": "2026-12-16"
     },
     {
       "host": "martin-audio.com",

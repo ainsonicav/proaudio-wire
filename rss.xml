@@ -29,6 +29,26 @@
     </item>
 
     <item>
+      <title>[신제품] Studiomood - VolumeKeys</title>
+      <link>https://news.ainsonic.com/n/news-571.html</link>
+      <description>Studiomood가 macOS 메뉴바 앱 VolumeKeys를 출시했습니다. 오디오 인터페이스 선택 시 비활성화되던 키보드 볼륨 키(F10~F12)로 출력 레벨을 조절할 수 있게 하고, 출력 쌍별 레벨·밸런스와 클릭 없는 스피커 전환을 지원합니다. 모노 확인과 150Hz 베이스 포커스 등 청취 체크 기능도 갖췄으며 가격은 15.99달러입니다.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-571</guid>
+      <category>신제품</category>
+      <category>레코딩소프트웨어</category>
+    </item>
+
+    <item>
+      <title>[신제품] Modbap - Tape Theory</title>
+      <link>https://news.ainsonic.com/n/news-572.html</link>
+      <description>Modbap이 테이프 에뮬레이션 플러그인 Tape Theory를 공개했습니다. 노브 하나로 전송 속도와 테이프 장력을 함께 조절하며, VHS·카세트·릴 세 가지 모드가 각각 다른 피치 불안정과 헤드 정렬 거동을 보입니다. 히스와 드롭아웃도 재현하고 VST3·AU를 지원하며 가격은 39.99달러입니다.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-572</guid>
+      <category>신제품</category>
+      <category>레코딩소프트웨어</category>
+    </item>
+
+    <item>
       <title>[업데이트] Steinberg - Cubasis 3.9</title>
       <link>https://news.ainsonic.com/n/news-569.html</link>
       <description>Steinberg가 모바일 DAW Cubasis 3.9 업데이트를 공개했습니다. zplane STEMS PRO V2로 믹스 파일을 보컬·기타·베이스·드럼·피아노 등 6개 스템으로 분리할 수 있고(최소 8GB RAM), AUv3 악기·이펙트용 MIDI Learn과 Magneto 테이프 새추레이션 프로세서가 추가됐습니다. 아르페지에이터와 MediaBay 작업 흐름도 개선됐습니다.</description>
@@ -115,6 +135,16 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">news-552</guid>
       <category>신제품</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[업데이트] Polyend - Tracker CE 1.1.0</title>
+      <link>https://news.ainsonic.com/n/news-570.html</link>
+      <description>사운드캣이 Polyend 트래커 시리즈 펌웨어 Tracker CE 1.1.0 공개를 알렸습니다. 인터페이스 렌더링 속도가 3~4배 빨라지고 오디오 CPU 사용량이 30~36% 줄었으며, 오리지널 트래커에도 스테레오 샘플·USB 스토리지·2채널 USB 오디오가 추가됐습니다. 트래커·트래커+·트래커 미니를 모두 지원합니다.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-570</guid>
+      <category>업데이트</category>
       <category>프로오디오</category>
     </item>
 
@@ -375,36 +405,6 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">news-545</guid>
       <category>신제품</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] Sonaris - Sonaris macOS 오디오 라우팅 앱</title>
-      <link>https://news.ainsonic.com/n/news-548.html</link>
-      <description>SmSyS Consulting이 macOS용 오디오 앱 Sonaris를 공개했습니다. 추가 드라이버 없이 앱마다 볼륨과 이퀄라이저, 출력 장치를 따로 지정할 수 있어 음악은 스피커로, 영화 소리는 헤드폰으로 나눠 들을 수 있습니다. 프리셋 28개의 시스템 이퀄라이저와 헤드폰 58종 보정 프로파일을 담았고 macOS 14.2 이상을 지원합니다.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-548</guid>
-      <category>신제품</category>
-      <category>컨슈머오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] Martin Professional - Quantum XIP</title>
-      <link>https://news.ainsonic.com/n/news-533.html</link>
-      <description>Martin Professional이 중형 무빙헤드 조명 MAC Quantum XIP를 발표했습니다. 출력은 19,000루멘이며 XIP 날씨 보호 사양을 갖춰 실내외 무대 환경에서 사용할 수 있도록 설계됐습니다. 원문은 창의적인 연출 활용도를 함께 강조했으며, 공연장과 행사 공간의 조명 연출에 쓰이는 제품입니다. 가격과 정확한 출시 일정, 세부 광학 사양은 원문에 제시되지 않았습니다.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-533</guid>
-      <category>신제품</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[업데이트] WSDG - East New Strongbox Theater 음향 설계</title>
-      <link>https://news.ainsonic.com/n/news-534.html</link>
-      <description>WSDG가 East New Strongbox Theater의 음향 설계를 맡아 완성한 사례를 공개했습니다. 이 극장은 100년 된 옛 은행 건물을 개조한 공간으로, 유연하게 운용할 수 있는 음향 중심 극장으로 탈바꿈했습니다. 오래된 건축 구조를 공연 공간으로 바꾸면서 음향 환경을 함께 설계한 점이 핵심이며, 공연과 행사 용도에 맞춰 공간 활용도를 높인 사례입니다. 세부 장비 구성과 비용은 원문에 제시되지 않았습니다.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-534</guid>
-      <category>업데이트</category>
       <category>프로오디오</category>
     </item>
 
