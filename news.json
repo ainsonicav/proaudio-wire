@@ -13,7 +13,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2026-12-22"
+    "addedDate": "2026-12-22",
+    "imageUrl": "https://wsrv.nl/?url=http%3A%2F%2Fwww.adj.com%2Fcdn%2Fshop%2Ffiles%2Fcc1d97dad78e968e9875847e434b26cb4194c72b_myDMX_2GO_tablet.jpg%3Fv%3D1796969225%26width%3D2048&w=640&default=1",
+    "imageSource": "search"
   },
   {
     "id": "news-568",
@@ -29,7 +31,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2026-12-22"
+    "addedDate": "2026-12-22",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.allen-heath.com%2Fcontent%2Fuploads%2F2023%2F01%2FAHM-16-Front-3Q-Left-2-1600x800.jpg&w=640&default=1",
+    "imageSource": "search"
   },
   {
     "id": "news-569",
@@ -45,7 +49,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "레코딩소프트웨어",
-    "addedDate": "2026-12-22"
+    "addedDate": "2026-12-22",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fcdn-uploads.gearnews.com%2Fuploads%2F2025%2F12%2Fsteinberg-cubasis-3-9-ft1.jpg&w=640&default=1",
+    "imageSource": "original"
   },
   {
     "id": "news-562",
