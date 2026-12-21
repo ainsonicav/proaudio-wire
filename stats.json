@@ -1,15 +1,19 @@
 {
-  "generated_at": "2026-12-21T02:24:23Z",
+  "generated_at": "2026-12-21T21:34:48Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 32,
-    "month": 159,
-    "total": 553
+    "week": 35,
+    "month": 162,
+    "total": 556
   },
   "top_brands_week": [
+    {
+      "brand": "Allen & Heath",
+      "count": 2
+    },
     {
       "brand": "Extron",
       "count": 2
@@ -19,22 +23,18 @@
       "count": 2
     },
     {
-      "brand": "ADAM Audio",
+      "brand": "ADJ",
       "count": 1
     },
     {
-      "brand": "Stam Audio",
-      "count": 1
-    },
-    {
-      "brand": "Void Acoustics",
+      "brand": "Steinberg",
       "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 21,
+      "count": 23,
       "pct": 66
     },
     {
@@ -44,8 +44,8 @@
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 7,
-      "pct": 22
+      "count": 8,
+      "pct": 23
     },
     {
       "category": "기타",
@@ -56,17 +56,17 @@
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 101,
+      "count": 103,
       "pct": 64
     },
     {
       "category": "컨슈머오디오",
       "count": 12,
-      "pct": 8
+      "pct": 7
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 30,
+      "count": 31,
       "pct": 19
     },
     {
@@ -77,8 +77,8 @@
   ],
   "latency_hours_month": {
     "median": 24.0,
-    "p90": 72.0,
-    "sample": 159
+    "p90": 96.0,
+    "sample": 162
   },
   "source_health": [
     {
@@ -93,8 +93,8 @@
     },
     {
       "host": "gearnews.com",
-      "items": 33,
-      "last": "2026-12-14"
+      "items": 34,
+      "last": "2026-12-18"
     },
     {
       "host": "blog.naver.com",

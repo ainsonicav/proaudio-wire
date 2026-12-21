@@ -6,7 +6,37 @@
     <atom:link href="https://news.ainsonic.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>국내외 프로오디오 신제품, 펌웨어 업데이트, 공식 런칭 실시간 소식 피드</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
+
+    <item>
+      <title>[신제품] ADJ - myDMX 2Go</title>
+      <link>https://news.ainsonic.com/n/news-567.html</link>
+      <description>ADJ가 태블릿 기반 DMX 조명 제어 시스템 myDMX 2Go를 공개했습니다. 블루투스와 2.4/5GHz 듀얼밴드 Wi-Fi를 지원하고 3핀 DMX 출력을 갖추며, 15,000개 이상 조명 프로필 라이브러리에서 픽스처를 구성해 움직임·컬러 FX와 BPM 동기 효과를 만들 수 있습니다. 하드웨어는 미국에서 출하 중이고 새 앱은 2027년 2~3월 예정입니다.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-567</guid>
+      <category>신제품</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[행사] Allen &amp; Heath - AHM (독일 아이스하키·컬링 훈련센터 사례)</title>
+      <link>https://news.ainsonic.com/n/news-568.html</link>
+      <description>독일 퓌센 국립 아이스하키·컬링 훈련센터가 두 아레나의 음향을 Allen &amp; Heath AHM 매트릭스 시스템으로 교체했습니다. 방송·경기·안내방송과 음성 경보를 한 시스템으로 통합하고, 페이더 기반 컨트롤로 전담 기술자 없이도 운영할 수 있게 했습니다. 실내 빙상장의 까다로운 음향 조건에서도 방송 수준 음질을 확보한 사례입니다.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-568</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[업데이트] Steinberg - Cubasis 3.9</title>
+      <link>https://news.ainsonic.com/n/news-569.html</link>
+      <description>Steinberg가 모바일 DAW Cubasis 3.9 업데이트를 공개했습니다. zplane STEMS PRO V2로 믹스 파일을 보컬·기타·베이스·드럼·피아노 등 6개 스템으로 분리할 수 있고(최소 8GB RAM), AUv3 악기·이펙트용 MIDI Learn과 Magneto 테이프 새추레이션 프로세서가 추가됐습니다. 아르페지에이터와 MediaBay 작업 흐름도 개선됐습니다.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-569</guid>
+      <category>업데이트</category>
+      <category>레코딩소프트웨어</category>
+    </item>
 
     <item>
       <title>[신제품] Stam Audio - SA-414</title>
@@ -375,36 +405,6 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">news-534</guid>
       <category>업데이트</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] Goldgenie - 24K 금 도금 Shure·Sennheiser 마이크 6종</title>
-      <link>https://news.ainsonic.com/n/news-528.html</link>
-      <description>Goldgenie가 Shure와 Sennheiser의 전문 무선·회의용 마이크 6종에 24K 금 도금을 적용한 맞춤 제품을 선보였습니다. Shure Axient Digital ADX2, ULX-D, SLX-D+ 2종과 Sennheiser EW-D 835-S, 구즈넥 회의 마이크 패키지가 포함됩니다. 각 마이크는 주문 제작으로 5마이크론 순금 도금 후 거울처럼 다듬어 봉인하며, 전자부는 건드리지 않고 맞춤 작업에 평생 보증을 제공합니다.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-528</guid>
-      <category>신제품</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] L-Acoustics - L1, L1D, CS1, Source Intelligence (The Weeknd 유럽 투어)</title>
-      <link>https://news.ainsonic.com/n/news-529.html</link>
-      <description>L-Acoustics가 The Weeknd의 유럽 투어에 파일럿 단계의 L1, L1D, CS1 시스템과 음성 분리 기술 Source Intelligence 투입 사례를 공개했습니다. 메인은 좌우 L1 4대와 L1D 1대, CS1 서브우퍼 4대로 구성했고 사이드·리어 행과 딜레이 타워까지 L 시리즈로 맞췄습니다. 약 103dB 공연에서 가수가 메인 스피커 앞에 서도 보컬 안정성과 음색을 유지하는 데 Source Intelligence를 활용했습니다.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-529</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] Focusrite - ISA C8X (프로듀서 LEALE 스튜디오 사례)</title>
-      <link>https://news.ainsonic.com/n/news-521.html</link>
-      <description>사운드캣이 Juice WRLD 등과 작업한 프로듀서 LEALE의 개인 스튜디오에 Focusrite ISA C8X를 들인 사례를 소개했습니다. 마이크 프리앰프 8개 중 1·2채널은 Lundahl LL1538 트랜스포머를 쓴 ISA 프리앰프로 최대 79dB 게인을 지원하고, 26입력·28출력과 ADAT 확장, 최대 7.1.4 모니터링까지 한 대로 구성합니다. 여러 아웃보드를 하나의 인터페이스로 줄인 점이 핵심입니다.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-521</guid>
-      <category>행사</category>
       <category>프로오디오</category>
     </item>
 
