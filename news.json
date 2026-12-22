@@ -13,7 +13,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2026-12-23"
+    "addedDate": "2026-12-23",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.pan-acoustics.de%2Ffileadmin%2FProdukte%2FPan_Beam%2FPicture%2FPB_08%2FWeb_PB_08_RAL9005_Front_2021-03-12_2803.png&w=640&default=1",
+    "imageSource": "search"
   },
   {
     "id": "news-580",
@@ -29,7 +31,8 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2026-12-23"
+    "addedDate": "2026-12-23",
+    "imageTried": "2026-12-22:g"
   },
   {
     "id": "news-581",
@@ -45,7 +48,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "레코딩소프트웨어",
-    "addedDate": "2026-12-23"
+    "addedDate": "2026-12-23",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fdt7v1i9vyp3mf.cloudfront.net%2Fstyles%2Fheader%2Fs3%2Fimagelibrary%2Fp%2Fpanorama_labs_panomatrix-p.Ens6yvpqqV6EwQQmgaAsf2N_lQdhXv.jpeg&w=640&default=1",
+    "imageSource": "body"
   },
   {
     "id": "news-582",
@@ -61,7 +66,8 @@
     "status": "published",
     "isDomestic": false,
     "category": "레코딩소프트웨어",
-    "addedDate": "2026-12-23"
+    "addedDate": "2026-12-23",
+    "imageTried": "2026-12-22:g"
   },
   {
     "id": "news-583",
@@ -77,7 +83,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "기타",
-    "addedDate": "2026-12-23"
+    "addedDate": "2026-12-23",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fcdn-uploads.gearnews.com%2Fuploads%2F2025%2F05%2F1010music-bento-hero-1.jpg&w=640&default=1",
+    "imageSource": "original"
   },
   {
     "id": "news-573",
