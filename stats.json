@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T04:00:14Z",
+  "generated_at": "2026-12-22T21:37:21Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 34,
-    "month": 170,
-    "total": 565
+    "week": 39,
+    "month": 175,
+    "total": 570
   },
   "top_brands_week": [
     {
@@ -23,41 +23,41 @@
       "count": 2
     },
     {
-      "brand": "L-Acoustics",
+      "brand": "Pan Acoustics",
       "count": 1
     },
     {
-      "brand": "Powersoft",
+      "brand": "EM Acoustics",
       "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 24,
-      "pct": 71
+      "count": 26,
+      "pct": 67
     },
     {
       "category": "컨슈머오디오",
       "count": 2,
-      "pct": 6
+      "pct": 5
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 7,
-      "pct": 21
+      "count": 9,
+      "pct": 23
     },
     {
       "category": "기타",
-      "count": 1,
-      "pct": 3
+      "count": 2,
+      "pct": 5
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 110,
-      "pct": 65
+      "count": 112,
+      "pct": 64
     },
     {
       "category": "컨슈머오디오",
@@ -66,35 +66,35 @@
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 32,
+      "count": 34,
       "pct": 19
     },
     {
       "category": "기타",
-      "count": 16,
-      "pct": 9
+      "count": 17,
+      "pct": 10
     }
   ],
   "latency_hours_month": {
     "median": 24.0,
     "p90": 96.0,
-    "sample": 170
+    "sample": 175
   },
   "source_health": [
     {
       "host": "prosoundweb.com",
-      "items": 199,
-      "last": "2026-12-21"
+      "items": 202,
+      "last": "2026-12-22"
     },
     {
       "host": "soundonsound.com",
-      "items": 43,
-      "last": "2026-12-19"
+      "items": 44,
+      "last": "2026-12-22"
     },
     {
       "host": "gearnews.com",
-      "items": 35,
-      "last": "2026-12-21"
+      "items": 36,
+      "last": "2026-12-22"
     },
     {
       "host": "blog.naver.com",
