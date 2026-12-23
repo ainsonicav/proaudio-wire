@@ -13,7 +13,9 @@
     "status": "published",
     "isDomestic": true,
     "category": "프로오디오",
-    "addedDate": "2026-12-24"
+    "addedDate": "2026-12-24",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.sweetwater.com%2Fapi%2Fi%2Fversion-cf8bbbaeafe7ba1cea870bfe705de579e329831b__w-750__hmac-19cdafc537d7b8dab168891d17ff108968f23a10%2Fimages%2Fcloseup%2F750-JH7Blk_detail01.jpg&w=640&default=1",
+    "imageSource": "search"
   },
   {
     "id": "news-585",
@@ -29,7 +31,8 @@
     "status": "published",
     "isDomestic": true,
     "category": "기타",
-    "addedDate": "2026-12-24"
+    "addedDate": "2026-12-24",
+    "imageTried": "2026-12-23:g"
   },
   {
     "id": "news-586",
@@ -45,7 +48,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2026-12-24"
+    "addedDate": "2026-12-24",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.prosoundweb.com%2Fwp-content%2Fuploads%2F2026%2F12%2FVioletAudio_V3_Automix.jpg&w=640&default=1",
+    "imageSource": "search"
   },
   {
     "id": "news-587",
@@ -61,7 +66,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2026-12-24"
+    "addedDate": "2026-12-24",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.flux.audio%2Fwp-content%2Fuploads%2F2018%2F06%2Fslack-imgs.jpg&w=640&default=1",
+    "imageSource": "search"
   },
   {
     "id": "news-588",
@@ -77,7 +84,8 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2026-12-24"
+    "addedDate": "2026-12-24",
+    "imageTried": "2026-12-23:g"
   },
   {
     "id": "news-589",
@@ -93,7 +101,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "레코딩소프트웨어",
-    "addedDate": "2026-12-24"
+    "addedDate": "2026-12-24",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fdt7v1i9vyp3mf.cloudfront.net%2Fstyles%2Fheader%2Fs3%2Fimagelibrary%2Fr%2Frapid_flow_omnifx-q4cc0kem5pF3Hs5OSYFosQqHbJKkgn0a.jpg&w=640&default=1",
+    "imageSource": "body"
   },
   {
     "id": "news-590",
@@ -109,7 +119,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "레코딩소프트웨어",
-    "addedDate": "2026-12-24"
+    "addedDate": "2026-12-24",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fcdn-uploads.gearnews.com%2Fuploads%2F2026%2F12%2Facustica-audio-boy-8-T.jpg&w=640&default=1",
+    "imageSource": "original"
   },
   {
     "id": "news-579",
