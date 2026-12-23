@@ -1,0 +1,72 @@
+[
+  {
+    "date": "2026-12-23",
+    "sourceDate": "2026-12-23",
+    "company": "IK Multimedia (삼아사운드 취급)",
+    "brand": "IK Multimedia",
+    "productName": "TONEX Parametric Tone Partner 컬렉션 9종",
+    "type": "신제품",
+    "summary": "IK Multimedia가 Tone Partner 5곳의 첫 TONEX Parametric 컬렉션 9종을 출시했습니다. Amalgam Audio, Boutique Tones, Custom Guitar Tones, Jason Sadites, Tone Junkie가 참여했으며, 캡처된 앰프·페달의 노브·스위치를 최대 6개까지 돌려 톤 변화를 들을 수 있습니다. ToneNET에서 구매할 수 있고 TONEX Board 펌웨어 1.3.0에서도 재생됩니다.",
+    "link": "https://sonicstate.com/news/2026/12/23/parametric-christmas-from-ik-multimedia",
+    "evidence": "IK Multimedia has released the first 9 TONEX Parametric collections from selected Tone Partners",
+    "status": "published",
+    "isDomestic": false,
+    "category": "기타"
+  },
+  {
+    "date": "2026-12-22",
+    "sourceDate": "2026-12-22",
+    "company": "Waves",
+    "brand": "Waves",
+    "productName": "SuperRack SoundGrid·LiveBox (로큰롤 명예의 전당·NBC100 방송 사례)",
+    "type": "업데이트",
+    "summary": "Music Mix Mobile이 로큰롤 명예의 전당 헌액식과 NBC100 라이브 방송에 Waves SuperRack SoundGrid와 SuperRack LiveBox를 투입했습니다. 아티스트별 리버브·딜레이 설정을 불러오고 타사 VST3 플러그인을 섞어 쓰며, NBC100에서는 약 224개 무대 입력을 3시간 방송으로 처리했습니다. 메인 5.1 방송 출력에는 Immersive Wrapper로 버스 컴프레서와 리미터를 걸었습니다.",
+    "link": "https://www.prosoundweb.com/music-mix-mobile-utilizes-waves-in-support-of-rock-roll-hall-of-fame-ceremony-nbc100-the-live-celebration/",
+    "evidence": "Music Mix Mobile (M3) deployed Waves SuperRack SoundGrid and SuperRack LiveBox",
+    "status": "published",
+    "isDomestic": false,
+    "category": "프로오디오"
+  },
+  {
+    "date": "2026-12-22",
+    "sourceDate": "2026-12-22",
+    "company": "DuTCH.audio",
+    "brand": "DuTCH.audio",
+    "productName": "Rack Plugin V2.0·Insert Computer/MCC1 펌웨어",
+    "type": "업데이트",
+    "summary": "DuTCH.audio가 Insert Computer와 MCC1 모니터 컨트롤러용 Rack Plugin V2.0과 펌웨어 업데이트를 공개했습니다. 플러그인은 랙 유닛 순서 변경, DAW 오토메이션·MIDI 지원 확대, MCC1 통합, Linux VST3 지원을 추가했습니다. IC1.1, IC2.1, ICX2.1과 MCC1 펌웨어는 네트워크 기반 업데이트와 플러그인에서의 원격 설정 관리를 지원합니다.",
+    "link": "https://gearspace.com/threads/dutch-audio-releases-firmware-updates-and-new-rack-plugin-for-insert-computers-and-mcc1.1473028/",
+    "evidence": "new VST3/AU Rack Plugin V2.0 and firmware updates for all Insert Computers and MCC1",
+    "status": "published",
+    "isDomestic": false,
+    "category": "프로오디오"
+  },
+  {
+    "date": "2026-12-21",
+    "sourceDate": "2026-12-21",
+    "company": "Out of the Box Audio",
+    "brand": "Out of the Box Audio",
+    "productName": "Stereo Program Tube Equalizer",
+    "type": "신제품",
+    "summary": "Out of the Box Audio가 Pultec EQP-1 회로를 바탕으로 한 스테레오 튜브 이퀄라이저 Stereo Program Tube Equalizer 사전 주문을 시작했습니다. 3U 올디스크리트 패시브 방식에 Carnhill 트랜스포머와 Cinemag 인덕터를 쓰고 노이즈 플로어는 -89dB입니다. 전면 패널 설정을 소프트웨어와 DAW 플러그인으로 불러올 수 있으며, 첫 30대는 4,000달러, 정가는 5,000달러로 2027년 4월 배송 예정입니다.",
+    "link": "https://www.soundonsound.com/news/out-box-audio-reveal-stereo-program-tube-equalizer",
+    "evidence": "now taking pre-orders for their latest hardware offering, the Stereo Program Tube Equalizer",
+    "status": "published",
+    "isDomestic": false,
+    "category": "프로오디오"
+  },
+  {
+    "date": "2026-12-22",
+    "sourceDate": "2026-12-22",
+    "company": "Solid State Logic",
+    "brand": "Solid State Logic",
+    "productName": "Music Mixing – Level 1 Certification (첫 취득자 Dani Pérez)",
+    "type": "행사",
+    "summary": "그래미 수상 엔지니어 Dani Pérez가 Solid State Logic의 Music Mixing – Level 1 Certification을 세계에서 처음 취득했습니다. 인증 과정은 EQ, 다이내믹스, 이펙트 처리, 크리티컬 리스닝과 믹스 평가를 다루며 SSL과 Slate Digital 소프트웨어 실습을 포함합니다. 과정은 SSL Certified Training Partner Program을 통해 대학과 전문 교육 기관에 제공됩니다.",
+    "link": "https://www.prosoundweb.com/grammy-award-winning-engineer-dani-perez-first-to-earn-ssl-music-mixing-level-1-certification/",
+    "evidence": "Dani Pérez has become the first professional to earn Solid State Logic's Music Mixing – Level 1 Certification",
+    "status": "published",
+    "isDomestic": false,
+    "category": "프로오디오"
+  }
+]
