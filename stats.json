@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-23T03:27:51Z",
+  "generated_at": "2026-12-23T21:35:34Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 31,
-    "month": 172,
-    "total": 570
+    "week": 38,
+    "month": 179,
+    "total": 577
   },
   "top_brands_week": [
+    {
+      "brand": "KV2 Audio",
+      "count": 2
+    },
     {
       "brand": "Extron",
       "count": 2
     },
     {
-      "brand": "Pan Acoustics",
+      "brand": "JH Audio",
       "count": 1
     },
     {
-      "brand": "EM Acoustics",
+      "brand": "ChamSys",
       "count": 1
     },
     {
-      "brand": "Panorama Labs",
-      "count": 1
-    },
-    {
-      "brand": "Vienna Symphonic Library",
+      "brand": "Violet Audio",
       "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 21,
-      "pct": 68
+      "count": 25,
+      "pct": 66
     },
     {
       "category": "컨슈머오디오",
@@ -44,19 +44,19 @@
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 7,
-      "pct": 23
+      "count": 9,
+      "pct": 24
     },
     {
       "category": "기타",
-      "count": 2,
-      "pct": 6
+      "count": 3,
+      "pct": 8
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 110,
+      "count": 114,
       "pct": 64
     },
     {
@@ -66,34 +66,34 @@
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 34,
+      "count": 36,
       "pct": 20
     },
     {
       "category": "기타",
-      "count": 17,
+      "count": 18,
       "pct": 10
     }
   ],
   "latency_hours_month": {
     "median": 24.0,
     "p90": 96.0,
-    "sample": 172
+    "sample": 179
   },
   "source_health": [
     {
       "host": "prosoundweb.com",
-      "items": 202,
-      "last": "2026-12-22"
+      "items": 206,
+      "last": "2026-12-23"
     },
     {
       "host": "soundonsound.com",
-      "items": 44,
-      "last": "2026-12-22"
+      "items": 45,
+      "last": "2026-12-23"
     },
     {
       "host": "gearnews.com",
-      "items": 36,
+      "items": 37,
       "last": "2026-12-22"
     },
     {

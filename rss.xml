@@ -6,7 +6,77 @@
     <atom:link href="https://news.ainsonic.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>국내외 프로오디오 신제품, 펌웨어 업데이트, 공식 런칭 실시간 소식 피드</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+
+    <item>
+      <title>[신제품] JH Audio - 유니버설핏 인이어 모니터 7종 국내 출시</title>
+      <link>https://news.ainsonic.com/n/news-584.html</link>
+      <description>JH Audio가 국내 프로오디오 유통사 GEARLOUNGE와 함께 유니버설핏 인이어 모니터 7종을 한국 시장에 선보였습니다. Jessie, JH5, JH13v2, JH16v2, Layla, Roxanne, Sharona로 구성되며 모델마다 드라이버 구성과 음색이 다릅니다. 개인 이어몰드가 필요 없는 범용핏에 블랙·클리어 색상을 갖추고 서울 플래그십 매장에서 청음할 수 있으며, 커스텀핏 모델은 2027년 도입이 계획됐습니다.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-584</guid>
+      <category>신제품</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[업데이트] ChamSys - ChamSys·GeNetix 국내 유통 (씨앤씨라이트웨이)</title>
+      <link>https://news.ainsonic.com/n/news-585.html</link>
+      <description>Chauvet이 씨앤씨라이트웨이를 조명 제어·네트워킹·분배 제품군인 ChamSys와 GeNetix의 한국 유통사로 지정했습니다. 기존 CHAUVET Professional 유통에 더해 ChamSys MagicQ MQ500M Stadium 콘솔, MediaMaster 영상 제어 소프트웨어, 확장된 QuickQ+ 제품을 국내 시장에 공급합니다. 공연·극장 시장을 대상으로 현지 시연과 사후 지원을 제공하겠다는 계획도 함께 밝혔습니다.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-585</guid>
+      <category>업데이트</category>
+      <category>기타</category>
+    </item>
+
+    <item>
+      <title>[업데이트] Violet Audio - dMix 128 V3 펌웨어</title>
+      <link>https://news.ainsonic.com/n/news-586.html</link>
+      <description>Violet Audio가 디지털 믹싱 플랫폼 dMix 128용 V3 펌웨어를 공개했습니다. USB 저장장치에 선택 채널을 FLAC·WAV로 직접 멀티트랙 녹음하고 96kHz로 재생할 수 있으며, USB 오디오 클래스 2로 48·96kHz에서 2~128채널 인터페이스로도 동작합니다. 옥스 버스는 24개에서 32개로, 매트릭스는 12×12에서 16×16으로 늘었고, 라이브·투어·방송·설치 음향의 가상 사운드체크와 리허설에 쓰입니다.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-586</guid>
+      <category>업데이트</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[업데이트] FLUX:: - SPAT Revolution (Celestia 19.1 사례)</title>
+      <link>https://news.ainsonic.com/n/news-587.html</link>
+      <description>몬트리올의 3.6 Studio가 덴버 세인트존스 대성당의 몰입형 시청각 공연 Celestia에 FLUX:: SPAT Revolution을 사용했습니다. 오케스트라 음악과 공간 사운드 디자인, 대형 프로젝션 매핑을 19.1 오디오 시스템으로 결합해 소리를 성당 공간 곳곳에 배치하고 이동시켰습니다. 현장 스피커 배치를 가상 환경으로 재현하고 성당 임펄스 응답을 반영했으며, 최종 믹스에는 3,500개가 넘는 오브젝트 기반 오디오 트랙이 쓰였습니다.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-587</guid>
+      <category>업데이트</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[업데이트] KV2 Audio - 모나스 그랜드 콘서트 2026 시스템 사례</title>
+      <link>https://news.ainsonic.com/n/news-588.html</link>
+      <description>인도네시아 자카르타 메르데카 광장에서 열린 모나스 그랜드 콘서트 2026에 KV2 Audio VHD 시리즈 46개 구성 시스템이 사용됐습니다. 200명이 넘는 연주자의 2시간 공연을 약 2만 명 관객에게 전달했으며, 180도를 넘는 관객 구역을 덮기 위해 메인·아웃필·딜레이·프론트필을 나눠 배치했습니다. 카디오이드 서브우퍼 배열은 특정 주파수에서 최대 30dB의 후방 감쇠를 보였고, 무대와 70m 떨어진 믹싱 위치의 레벨 편차는 ±2.5dB로 측정됐습니다.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-588</guid>
+      <category>업데이트</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[신제품] Rapid Flow - omniFX</title>
+      <link>https://news.ainsonic.com/n/news-589.html</link>
+      <description>Rapid Flow가 창의적 이펙트 프로세서 12종을 한 플러그인에 담은 omniFX를 출시했습니다. 필터, 새추레이션, 테이프 에뮬레이션, 컨볼루션, 스테레오 폭, 코러스, 시간·피치 이동, 클리핑, 리미팅 등을 순서 제한 없이 최대 64개 모듈까지 연결할 수 있습니다. 9개 모듈은 적용 주파수 범위를 좁히는 Focus, 7개 모듈은 Send·Blend 방식 Mix를 지원하며 VST3·AU·AAX로 제공됩니다.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-589</guid>
+      <category>신제품</category>
+      <category>레코딩소프트웨어</category>
+    </item>
+
+    <item>
+      <title>[신제품] Acustica Audio - BOY-8</title>
+      <link>https://news.ainsonic.com/n/news-590.html</link>
+      <description>Acustica Audio가 1980년대 미국 폴리신스를 겨냥한 소프트웨어 신시사이저 BOY-8을 출시했습니다. 8보이스 구성에 오실레이터 2개와 서브 오실레이터, 유니즌 모드, 12·24dB/Oct 전환이 가능한 듀얼 슬로프 로우패스 필터, LFO 2개를 갖췄습니다. 보이스별 팬과 오실레이터 스프레드로 음상을 넓힐 수 있고, 새추레이션 20종·딜레이 20종·리버브 공간 100개 이상을 담은 FX 섹션을 VST3·AAX·AU로 제공합니다.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-590</guid>
+      <category>신제품</category>
+      <category>레코딩소프트웨어</category>
+    </item>
 
     <item>
       <title>[업데이트] Pan Acoustics - Pan Beam PB08-D (브루넬대학교 설치 사례)</title>
@@ -334,76 +404,6 @@
       <description>덴마크 DJ·프로듀서 Martin Jensen이 Void Acoustics와 함께 라이브 스트리밍 전용 시설 MMO Studios를 열었습니다. DJ 공연과 온라인 방송을 위해 방송 장비와 조명, 맞춤 사운드 시스템을 구성했습니다. Sony 시네마 카메라 4대와 LED 26,000개, 동기화된 조명·영상, 맞춤 DJ 부스를 갖췄습니다. 개관 방송은 12월 4일 Twitch에서 진행됐습니다.</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">news-564</guid>
-      <category>신제품</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] CODA Audio - CoRAY (게이어티 극장 설치 사례)</title>
-      <link>https://news.ainsonic.com/n/news-557.html</link>
-      <description>Adlib이 맨섬 더글러스의 878석 게이어티 극장에 CODA Audio CoRAY 중심의 새 음향 시스템을 설치했습니다. 1997년부터 쓰던 시스템을 교체한 것으로, 객석 좌우에 CoRAY를 쌍으로 두고 무대 앞채움, 발코니 아래 딜레이, 서브우퍼를 구역별로 배치했습니다. 스피커는 실내 색상에 맞춰 도장했고, 구동은 LINUS6.4 DSP 앰프가 맡습니다.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-557</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[업데이트] Sonuscore - LUX Orchestral Strings v1.2</title>
-      <link>https://news.ainsonic.com/n/news-546.html</link>
-      <description>Sonuscore가 오케스트라 현악 라이브러리 LUX Orchestral Strings v1.2 업데이트를 공개했습니다. 레가토와 서스테인, 포르타멘토, 마르카토를 담은 Molto Espressivo 녹음이 추가됐고, 음 길이에 따라 아티큘레이션을 자동으로 고르는 Adaptive Articulations가 들어갔습니다. 키스위치 구성 템플릿과 믹서 프리셋 등 작업 흐름 개선도 포함됐습니다.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-546</guid>
-      <category>업데이트</category>
-      <category>레코딩소프트웨어</category>
-    </item>
-
-    <item>
-      <title>[업데이트] Allen &amp; Heath - dLive S7000·SQ-5+·Qu-5 (홍콩 Yan Fook Church 설치 사례)</title>
-      <link>https://news.ainsonic.com/n/news-538.html</link>
-      <description>홍콩 Yan Fook Church가 20층 예배 센터 전반에 Allen &amp; Heath 시스템을 도입한 사례가 공개됐습니다. 약 1,700석 본당은 dLive S7000과 CDM64, SQ-6, AHM-64를 Dante로 연결했고, 400석 규모 행사 공간에는 SQ-5+와 GX4816, ME-1 개인 모니터 6대를 갖췄습니다. 다목적 공간에는 Qu-5를 배치해 자원봉사 운영자도 같은 방식으로 조작할 수 있게 했습니다.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-538</guid>
-      <category>업데이트</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[업데이트] Genelec - Hotel Skáld Akureyri 설치 사례</title>
-      <link>https://news.ainsonic.com/n/news-539.html</link>
-      <description>아이슬란드 Hotel Skáld Akureyri가 로비와 식당, 바, 헬스장, 옥상 테라스에 Genelec Smart IP 스피커 30대와 서브우퍼 4대를 설치했습니다. 각 스피커는 네트워크 케이블 하나로 전원과 오디오, 제어를 함께 받으며, 구역별로 음량을 따로 조절할 수 있습니다. 바와 식당에는 Dante 입력 어댑터를 둬 DJ와 라이브 공연 장비도 네트워크에 연결할 수 있게 했습니다.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-539</guid>
-      <category>업데이트</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] 1 SOUND - Sona Focus (SF35i·SF35m)</title>
-      <link>https://news.ainsonic.com/n/news-540.html</link>
-      <description>1 SOUND가 벽면·천장 설치용 패시브 3웨이 포인트소스 스피커 Sona Focus를 발표했습니다. 5인치 동축 중고역 유닛과 5인치 우퍼 2개, 패시브 라디에이터 2개를 담았고, 주파수 응답은 58Hz~18kHz, 최대 음압은 123dB입니다. SF35i와 SF35m 두 모델 모두 IP55 등급으로 실내외에 쓸 수 있으며, 회의실과 교육 시설, 분산 음향 용도를 겨냥했습니다.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-540</guid>
-      <category>신제품</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[업데이트] Solid State Logic - SSL 360° V2.2</title>
-      <link>https://news.ainsonic.com/n/news-543.html</link>
-      <description>Solid State Logic이 소프트웨어 플랫폼 SSL 360° V2.2를 무료 업데이트로 공개했습니다. SSL 12·SSL 18 오디오 인터페이스와 UF1·UF8 컨트롤러를 연동해 모니터 믹스와 헤드폰 전송, 토크백, 라우팅을 컨트롤러에서 다룰 수 있습니다. Logic Pro와 Pro Tools에서는 트랙마다 플러그인을 넣지 않아도 페이더와 솔로, 뮤트 등을 제어하는 DAW Tracks 기능이 확대됐습니다.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-543</guid>
-      <category>업데이트</category>
-      <category>레코딩소프트웨어</category>
-    </item>
-
-    <item>
-      <title>[신제품] Blustream - BLUNet BN12P·BN24P·BN24F·BN48F</title>
-      <link>https://news.ainsonic.com/n/news-558.html</link>
-      <description>Blustream이 ISE 2027에서 선보일 BLUNet 네트워크 허브 4종을 공개했습니다. BN12P, BN24P, BN24F, BN48F는 AV-over-IP와 Dante 오디오용으로 설계됐고 12·24·48포트 구성을 갖춥니다. 12포트와 24포트에는 팬 없는 모델도 있어 소음에 민감한 공간에 쓸 수 있으며, 최대 48개 엔드포인트 규모의 AV 프로젝트를 겨냥했습니다.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-558</guid>
       <category>신제품</category>
       <category>프로오디오</category>
     </item>
