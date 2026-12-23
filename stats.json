@@ -1,23 +1,15 @@
 {
-  "generated_at": "2026-12-22T21:38:30Z",
+  "generated_at": "2026-12-23T03:27:51Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 39,
-    "month": 175,
+    "week": 31,
+    "month": 172,
     "total": 570
   },
   "top_brands_week": [
-    {
-      "brand": "Solid State Logic",
-      "count": 2
-    },
-    {
-      "brand": "Allen & Heath",
-      "count": 2
-    },
     {
       "brand": "Extron",
       "count": 2
@@ -29,45 +21,53 @@
     {
       "brand": "EM Acoustics",
       "count": 1
+    },
+    {
+      "brand": "Panorama Labs",
+      "count": 1
+    },
+    {
+      "brand": "Vienna Symphonic Library",
+      "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 26,
-      "pct": 67
+      "count": 21,
+      "pct": 68
     },
     {
       "category": "컨슈머오디오",
-      "count": 2,
-      "pct": 5
+      "count": 1,
+      "pct": 3
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 9,
+      "count": 7,
       "pct": 23
     },
     {
       "category": "기타",
       "count": 2,
-      "pct": 5
+      "pct": 6
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 112,
+      "count": 110,
       "pct": 64
     },
     {
       "category": "컨슈머오디오",
-      "count": 12,
-      "pct": 7
+      "count": 11,
+      "pct": 6
     },
     {
       "category": "레코딩소프트웨어",
       "count": 34,
-      "pct": 19
+      "pct": 20
     },
     {
       "category": "기타",
@@ -78,7 +78,7 @@
   "latency_hours_month": {
     "median": 24.0,
     "p90": 96.0,
-    "sample": 175
+    "sample": 172
   },
   "source_health": [
     {
