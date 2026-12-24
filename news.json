@@ -13,7 +13,9 @@
     "status": "published",
     "isDomestic": true,
     "category": "프로오디오",
-    "addedDate": "2026-12-25"
+    "addedDate": "2026-12-25",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fblogthumb.pstatic.net%2FMjAyNjEyMjJfMjEg%2FMDAxNzk3OTE5NTg3Mzcz.gytN6GBTNe1PYn8HM03lEMvU_ZhmgTsIDp5wC3sUQCYg.3F8KpFq2v0DOTvWimDGxb_uDNIssM4LUWMmWeL-LvqEg.JPEG%2FPS_SkyCinemaAviation.jpg%3Ftype%3Dw2&w=640&default=1",
+    "imageSource": "original"
   },
   {
     "id": "news-598",
@@ -29,7 +31,8 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2026-12-25"
+    "addedDate": "2026-12-25",
+    "imageTried": "2026-12-24:g"
   },
   {
     "id": "news-599",
@@ -45,7 +48,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2026-12-25"
+    "addedDate": "2026-12-25",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.prosoundweb.com%2Fwp-content%2Fuploads%2F2026%2F12%2FYorkville-NAMM-e1796406243779-300x250.webp&w=640&default=1",
+    "imageSource": "body"
   },
   {
     "id": "news-600",
@@ -61,7 +66,8 @@
     "status": "published",
     "isDomestic": false,
     "category": "레코딩소프트웨어",
-    "addedDate": "2026-12-25"
+    "addedDate": "2026-12-25",
+    "imageTried": "2026-12-24:g"
   },
   {
     "id": "news-596",
