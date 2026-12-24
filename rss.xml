@@ -9,11 +9,31 @@
     <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
 
     <item>
+      <title>[신제품] Gainlab Audio - Plugin Recall Sheet 무료 플러그인</title>
+      <link>https://news.ainsonic.com/n/news-602.html</link>
+      <description>Gainlab Audio가 아날로그 아웃보드 설정 기록용 무료 플러그인 Plugin Recall Sheet를 공개했습니다. 하드웨어 패널 배치를 그대로 재현해 노브 설정을 DAW 세션과 함께 저장하므로, 세션을 다시 열 때 장비를 같은 상태로 맞출 수 있습니다. 64비트 윈도우와 Apple Silicon·Intel 맥을 지원하며 사진이나 수기 메모 의존을 줄이는 것이 목적입니다.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-602</guid>
+      <category>신제품</category>
+      <category>레코딩소프트웨어</category>
+    </item>
+
+    <item>
       <title>[업데이트] JBL Professional·Crown·AMX - 태국 파타야 리조트 존별 음향 구축</title>
       <link>https://news.ainsonic.com/n/news-598.html</link>
       <description>태국 파타야의 약 25,000㎡ 리조트에 JBL Professional 스피커와 Crown 앰프, AMX 제어를 조합한 음향 시스템이 구축됐습니다. 실내에는 Control 시리즈, 야외에는 전천후 AWC 시리즈, 행사 공간에는 PRX915와 PRX918XLF를 배치했습니다. AMX MU-2300 컨트롤러와 터치패널로 직원이 공간별 음향을 직접 운용하는 구조입니다.</description>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">news-598</guid>
+      <category>업데이트</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[업데이트] dBTechnologies - VIO 라인어레이 아레나 공연 시스템</title>
+      <link>https://news.ainsonic.com/n/news-601.html</link>
+      <description>Ocean AVL이 미국 메인주 9,500석 아레나 공연에 dBTechnologies VIO 시스템 64캐비닛을 투입했습니다. 메인 VIO L212를 좌우 각 14대, 아웃필 L1610을 각 8대 배치하고 VIO S218 서브우퍼 16대를 지면에 쌓았습니다. 콘크리트 구조의 잔향 속에서도 좌석 전반 커버리지 편차를 ±2dB 안으로 맞췄다고 전했습니다.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-601</guid>
       <category>업데이트</category>
       <category>프로오디오</category>
     </item>
@@ -385,26 +405,6 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">news-549</guid>
       <category>신제품</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] DirectOut - PRODIGY.MP (로열 앨버트 홀 공연 사례)</title>
-      <link>https://news.ainsonic.com/n/news-550.html</link>
-      <description>런던 로열 앨버트 홀의 Rick Astley Swinging Christmas 공연에서 DirectOut PRODIGY.MP가 드라이브 랙 중심 프로세서로 쓰였습니다. FOH의 Yamaha RIVAGE PM5와 공연장 d&amp;b audiotechnik PA를 연결해 정렬·포맷 변환·신호 분배를 맡았습니다. globcon 소프트웨어로 구성을 조정했고, 이중 전원과 동시 페일오버 출력도 갖췄습니다.</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-550</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] KV2 Audio - VHD2.0·SL412·ES1.0 (튀니지 Fabrika Festival 사례)</title>
-      <link>https://news.ainsonic.com/n/news-551.html</link>
-      <description>튀니지 모나스티르에서 열린 제14회 Fabrika Festival 야외 무대 3곳에 KV2 Audio 시스템이 투입됐습니다. 5일간 100팀 넘는 출연진과 38개국 2,000명 이상 관객을 대상으로 운영됐습니다. 메인 무대는 VHD2.0 4대와 VHD 서브우퍼, 2번 무대는 SL412 2대와 VHD4.18 서브우퍼 12대로 구성했습니다.</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-551</guid>
-      <category>행사</category>
       <category>프로오디오</category>
     </item>
 

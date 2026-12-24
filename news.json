@@ -1,5 +1,37 @@
 [
   {
+    "id": "news-601",
+    "date": "2026-12-23",
+    "sourceDate": "2026-12-23",
+    "company": "Ocean AVL",
+    "brand": "dBTechnologies",
+    "productName": "VIO 라인어레이 아레나 공연 시스템",
+    "type": "업데이트",
+    "summary": "Ocean AVL이 미국 메인주 9,500석 아레나 공연에 dBTechnologies VIO 시스템 64캐비닛을 투입했습니다. 메인 VIO L212를 좌우 각 14대, 아웃필 L1610을 각 8대 배치하고 VIO S218 서브우퍼 16대를 지면에 쌓았습니다. 콘크리트 구조의 잔향 속에서도 좌석 전반 커버리지 편차를 ±2dB 안으로 맞췄다고 전했습니다.",
+    "link": "https://www.prosoundweb.com/ocean-avl-deploys-dbtechnologies-for-the-black-keys-live-in-maine/",
+    "evidence": "64-cabinet dBTechnologies sound reinforcement system to deliver coverage in the 9,500-capacity venue",
+    "status": "published",
+    "isDomestic": false,
+    "category": "프로오디오",
+    "addedDate": "2026-12-25"
+  },
+  {
+    "id": "news-602",
+    "date": "2026-12-24",
+    "sourceDate": "2026-12-24",
+    "company": "Gainlab Audio",
+    "brand": "Gainlab Audio",
+    "productName": "Plugin Recall Sheet 무료 플러그인",
+    "type": "신제품",
+    "summary": "Gainlab Audio가 아날로그 아웃보드 설정 기록용 무료 플러그인 Plugin Recall Sheet를 공개했습니다. 하드웨어 패널 배치를 그대로 재현해 노브 설정을 DAW 세션과 함께 저장하므로, 세션을 다시 열 때 장비를 같은 상태로 맞출 수 있습니다. 64비트 윈도우와 Apple Silicon·Intel 맥을 지원하며 사진이나 수기 메모 의존을 줄이는 것이 목적입니다.",
+    "link": "https://www.soundonsound.com/news/gainlab-audio-release-plugin-recall-sheet",
+    "evidence": "allows users to document their front-panel settings and have the information saved along with their DAW session",
+    "status": "published",
+    "isDomestic": false,
+    "category": "레코딩소프트웨어",
+    "addedDate": "2026-12-25"
+  },
+  {
     "id": "news-597",
     "date": "2026-12-22",
     "sourceDate": "2026-12-22",

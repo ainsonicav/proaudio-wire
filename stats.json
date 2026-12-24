@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T21:35:33Z",
+  "generated_at": "2026-12-24T21:37:14Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 41,
-    "month": 181,
-    "total": 587
+    "week": 43,
+    "month": 183,
+    "total": 589
   },
   "top_brands_week": [
     {
@@ -23,19 +23,19 @@
       "count": 2
     },
     {
-      "brand": "Powersoft·K-array",
+      "brand": "dBTechnologies",
       "count": 1
     },
     {
-      "brand": "JBL Professional·Crown·AMX",
+      "brand": "Gainlab Audio",
       "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 27,
-      "pct": 66
+      "count": 28,
+      "pct": 65
     },
     {
       "category": "컨슈머오디오",
@@ -44,19 +44,19 @@
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 9,
-      "pct": 22
+      "count": 10,
+      "pct": 23
     },
     {
       "category": "기타",
       "count": 4,
-      "pct": 10
+      "pct": 9
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 118,
+      "count": 119,
       "pct": 65
     },
     {
@@ -66,8 +66,8 @@
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 35,
-      "pct": 19
+      "count": 36,
+      "pct": 20
     },
     {
       "category": "기타",
@@ -78,18 +78,18 @@
   "latency_hours_month": {
     "median": 24.0,
     "p90": 96.0,
-    "sample": 181
+    "sample": 183
   },
   "source_health": [
     {
       "host": "prosoundweb.com",
-      "items": 211,
+      "items": 212,
       "last": "2026-12-24"
     },
     {
       "host": "soundonsound.com",
-      "items": 46,
-      "last": "2026-12-23"
+      "items": 47,
+      "last": "2026-12-24"
     },
     {
       "host": "gearnews.com",
