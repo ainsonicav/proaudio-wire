@@ -6,7 +6,17 @@
     <atom:link href="https://news.ainsonic.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>국내외 프로오디오 신제품, 펌웨어 업데이트, 공식 런칭 실시간 소식 피드</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
+
+    <item>
+      <title>[업데이트] JBL Professional·Crown·AMX - 태국 파타야 리조트 존별 음향 구축</title>
+      <link>https://news.ainsonic.com/n/news-598.html</link>
+      <description>태국 파타야의 약 25,000㎡ 리조트에 JBL Professional 스피커와 Crown 앰프, AMX 제어를 조합한 음향 시스템이 구축됐습니다. 실내에는 Control 시리즈, 야외에는 전천후 AWC 시리즈, 행사 공간에는 PRX915와 PRX918XLF를 배치했습니다. AMX MU-2300 컨트롤러와 터치패널로 직원이 공간별 음향을 직접 운용하는 구조입니다.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-598</guid>
+      <category>업데이트</category>
+      <category>프로오디오</category>
+    </item>
 
     <item>
       <title>[신제품] IK Multimedia - TONEX Parametric Tone Partner 컬렉션 9종</title>
@@ -75,6 +85,26 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">news-589</guid>
       <category>신제품</category>
+      <category>레코딩소프트웨어</category>
+    </item>
+
+    <item>
+      <title>[행사] Powersoft·K-array - SkyCinema 개인 항공기 오디오 독점 계약</title>
+      <link>https://news.ainsonic.com/n/news-597.html</link>
+      <description>다산SR에 따르면 Powersoft와 K-array가 SkyCinema Aviation과 개인·VVIP 항공기용 오디오 시스템 독점 다년 계약을 맺었습니다. SkyCinema는 두 브랜드 제품만으로 전 세계에 시스템을 홍보·통합·판매하며, 이미 항공기 6대가 계약을 마쳤습니다. 첫 설치는 2027년 2분기 완료 예정으로, 좁은 기내 공간에 맞춘 스피커와 앰프 조합이 핵심입니다.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-597</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[업데이트] Neural DSP - CorOS 4.2.0·Quad Cortex Control 4.2.0</title>
+      <link>https://news.ainsonic.com/n/news-600.html</link>
+      <description>Neural DSP가 CorOS 4.2.0과 Quad Cortex Control 4.2.0을 공개했습니다. Quad Cortex와 mini에 가상 디바이스 18종이 추가되고 MIDI 제어가 확장됐으며, 상대 MIDI CC로 외부 장비 파라미터를 조정할 수 있습니다. 메인 메뉴는 전체 화면으로 바뀌어 자주 쓰는 항목 최대 9개를 바로가기로 둘 수 있고, 윈도우 드라이버 6.14.0도 함께 나왔습니다.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-600</guid>
+      <category>업데이트</category>
       <category>레코딩소프트웨어</category>
     </item>
 
@@ -166,6 +196,16 @@
       <guid isPermaLink="false">news-583</guid>
       <category>업데이트</category>
       <category>기타</category>
+    </item>
+
+    <item>
+      <title>[행사] SSL - NAMM 2027 Odyssey·L100 Plus 전시</title>
+      <link>https://news.ainsonic.com/n/news-599.html</link>
+      <description>Solid State Logic이 NAMM 2027에서 Odyssey Future Analogue Console을 처음 선보인다고 알렸습니다. 아날로그 처리와 콘솔 전체 Instant Recall을 결합해 세션 이동 시 설정을 빠르게 불러올 수 있습니다. 라이브용 L100 Plus는 SolidPitch 보컬 튜닝과 KLANG 이머시브 모니터 믹싱 제어를 시연하며, 부스는 18101입니다.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-599</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
     </item>
 
     <item>
@@ -366,46 +406,6 @@
       <guid isPermaLink="false">news-551</guid>
       <category>행사</category>
       <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] KRK - V Series Five</title>
-      <link>https://news.ainsonic.com/n/news-552.html</link>
-      <description>KRK Systems가 플래그십 니어필드 모니터 5세대 V Series Five를 발표했습니다. 전용 트랜스듀서와 현대화된 전자회로, 확장된 룸 음향 최적화 도구를 갖췄습니다. 블루투스 기반 KRK Mesh로 KRK Control 앱에서 무선 제어할 수 있어 뒤쪽 패널을 만지지 않고 설정·EQ 프로파일·신호 레벨을 조정하고 그룹 제어도 가능합니다.</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-552</guid>
-      <category>신제품</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[업데이트] Polyend - Tracker CE 1.1.0</title>
-      <link>https://news.ainsonic.com/n/news-570.html</link>
-      <description>사운드캣이 Polyend 트래커 시리즈 펌웨어 Tracker CE 1.1.0 공개를 알렸습니다. 인터페이스 렌더링 속도가 3~4배 빨라지고 오디오 CPU 사용량이 30~36% 줄었으며, 오리지널 트래커에도 스테레오 샘플·USB 스토리지·2채널 USB 오디오가 추가됐습니다. 트래커·트래커+·트래커 미니를 모두 지원합니다.</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-570</guid>
-      <category>업데이트</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] Extron - NAV 1G (MTSU e스포츠 아레나 사례)</title>
-      <link>https://news.ainsonic.com/n/news-556.html</link>
-      <description>AVDG가 미국 테네시주 MTSU의 확장된 e스포츠 아레나에 Extron NAV AV-over-IP 분배와 제어 프로그래밍을 마쳤습니다. NAV 1G로 영상·오디오·USB·이더넷을 저지연 전송하고, 접수·해설 구역 터치패널에서 게임과 선수 카메라 영상을 미리 보며 4개 주 화면과 제작 시스템으로 보낼 수 있습니다. 시설에는 게임 PC 42대, 코치석 3곳, 선수 카메라 18대가 갖춰졌습니다.</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-556</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[업데이트] KeySolutions Sounds - Traveler 1.3·KeyView</title>
-      <link>https://news.ainsonic.com/n/news-561.html</link>
-      <description>KeySolutions Sounds가 소프트웨어 신시사이저 Traveler 1.3과 미터링 플러그인 KeyView를 냈습니다. Traveler 1.3은 음마다 피치·압력·음색을 따로 조절하는 MPE, 프리셋 130개, 웨이브테이블 70개를 추가했습니다. KeyView는 오실로스코프, 레벨 미터, 스테레오 분석, VU 미터를 한곳에 모았고 신규 고객 가격은 20달러입니다.</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-561</guid>
-      <category>업데이트</category>
-      <category>레코딩소프트웨어</category>
     </item>
 
   </channel>
