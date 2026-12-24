@@ -1,15 +1,19 @@
 {
-  "generated_at": "2026-12-24T03:31:28Z",
+  "generated_at": "2026-12-24T09:29:04Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 36,
-    "month": 176,
-    "total": 582
+    "week": 37,
+    "month": 177,
+    "total": 583
   },
   "top_brands_week": [
+    {
+      "brand": "L-Acoustics",
+      "count": 2
+    },
     {
       "brand": "Solid State Logic",
       "count": 2
@@ -25,17 +29,13 @@
     {
       "brand": "DuTCH.audio",
       "count": 1
-    },
-    {
-      "brand": "Out of the Box Audio",
-      "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 23,
-      "pct": 64
+      "count": 24,
+      "pct": 65
     },
     {
       "category": "컨슈머오디오",
@@ -56,7 +56,7 @@
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 114,
+      "count": 115,
       "pct": 65
     },
     {
@@ -78,7 +78,7 @@
   "latency_hours_month": {
     "median": 24.0,
     "p90": 96.0,
-    "sample": 176
+    "sample": 177
   },
   "source_health": [
     {
