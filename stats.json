@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T23:34:20Z",
+  "generated_at": "2026-12-24T03:31:28Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 43,
-    "month": 184,
+    "week": 36,
+    "month": 176,
     "total": 582
   },
   "top_brands_week": [
@@ -19,45 +19,45 @@
       "count": 2
     },
     {
-      "brand": "Extron",
-      "count": 2
-    },
-    {
       "brand": "Waves",
       "count": 1
     },
     {
       "brand": "DuTCH.audio",
       "count": 1
+    },
+    {
+      "brand": "Out of the Box Audio",
+      "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 29,
-      "pct": 67
+      "count": 23,
+      "pct": 64
     },
     {
       "category": "컨슈머오디오",
       "count": 1,
-      "pct": 2
+      "pct": 3
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 9,
-      "pct": 21
+      "count": 8,
+      "pct": 22
     },
     {
       "category": "기타",
       "count": 4,
-      "pct": 9
+      "pct": 11
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 118,
-      "pct": 64
+      "count": 114,
+      "pct": 65
     },
     {
       "category": "컨슈머오디오",
@@ -66,19 +66,19 @@
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 36,
-      "pct": 20
+      "count": 34,
+      "pct": 19
     },
     {
       "category": "기타",
-      "count": 19,
+      "count": 17,
       "pct": 10
     }
   ],
   "latency_hours_month": {
     "median": 24.0,
     "p90": 96.0,
-    "sample": 184
+    "sample": 176
   },
   "source_health": [
     {
