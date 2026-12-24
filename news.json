@@ -13,7 +13,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2026-12-25"
+    "addedDate": "2026-12-25",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.prosoundweb.com%2Fwp-content%2Fuploads%2F2026%2F12%2FVioletAudio_V3_Automix-300x250.jpg&w=640&default=1",
+    "imageSource": "body"
   },
   {
     "id": "news-602",
@@ -29,7 +31,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "레코딩소프트웨어",
-    "addedDate": "2026-12-25"
+    "addedDate": "2026-12-25",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fdt7v1i9vyp3mf.cloudfront.net%2Fstyles%2Fheader%2Fs3%2Fimagelibrary%2Fg%2Fgainlab_audio_plugin_recall_sheet-T7pABjEPvxRzK3y8gsffs60Aa3c8R2zY.jpeg&w=640&default=1",
+    "imageSource": "body"
   },
   {
     "id": "news-597",
