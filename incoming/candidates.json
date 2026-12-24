@@ -1,5 +1,19 @@
 [
   {
+    "source": "soundonsound",
+    "sourceName": "Sound on Sound",
+    "title": "Gainlab Audio release Plugin Recall Sheet",
+    "link": "https://www.soundonsound.com/news/gainlab-audio-release-plugin-recall-sheet",
+    "sourceDate": "2026-12-24",
+    "date": "2026-12-24",
+    "brand": "",
+    "company": "Sound on Sound",
+    "category": "레코딩소프트웨어",
+    "isDomestic": false,
+    "evidence": "Plugin Recall Sheet allows users of Gainlab Audio's outboard gear to document their settings and save them with their DAW session.",
+    "fetchedAt": "2026-12-24T19:34+09:00"
+  },
+  {
     "source": "prosoundweb",
     "sourceName": "ProSoundWeb",
     "title": "Avoiding The Quiet Drift: What Happens After You Get Good At Mixing?",
@@ -1274,6 +1288,48 @@
     "fetchedAt": "2026-12-21T09:27+09:00"
   },
   {
+    "source": "avnetwork",
+    "sourceName": "AVNetwork",
+    "title": "SCN Stocking Stuffers: Cobalt SAPPHIRE BBG-2110 Mini Converters",
+    "link": "https://www.avnetwork.com/products/cables-connectors/scn-stocking-stuffers-cobalt-sapphire-bbg-2110-mini-converters",
+    "sourceDate": "2026-12-18",
+    "date": "2026-12-18",
+    "brand": "",
+    "company": "AVNetwork",
+    "category": "프로오디오",
+    "isDomestic": false,
+    "evidence": "Bring legacy and IP-based systems together for the holidays.",
+    "fetchedAt": "2026-12-24T19:34+09:00"
+  },
+  {
+    "source": "brand-qsc",
+    "sourceName": "QSC",
+    "title": "The CoLAB at QSC: Where Innovation Meets Experience",
+    "link": "https://blogs.qsc.com/systems/2026/12/17/the-colab-at-qsc-where-innovation-meets-experience/",
+    "sourceDate": "2026-12-18",
+    "date": "2026-12-18",
+    "brand": "QSC",
+    "company": "QSC",
+    "category": "프로오디오",
+    "isDomestic": false,
+    "evidence": "Happy holidays from the Alliances &#38; Ecosystem Technical Operations team at QSC! As the year winds down, we want to thank the customers, partners, and colleagues who spent time with us in The CoLAB. Your visits helped us test, refine, and prove what&#8217;s possible.&#160;&#160; When QSC introduced The CoLAB at its Costa Mesa headquarters in &#8230; Read More The post The CoLAB at QSC: Where In",
+    "fetchedAt": "2026-12-24T19:35+09:00"
+  },
+  {
+    "source": "brand-claypaky",
+    "sourceName": "Claypaky",
+    "title": "Claypaky Celebrates new APAC Showroom Opening and Four New Flagship Fixtures",
+    "link": "https://www.claypaky.it/en/news/claypaky-celebrates-new-apac-showroom-opening-and-four-new-flagship-fixtures/",
+    "sourceDate": "2026-12-18",
+    "date": "2026-12-18",
+    "brand": "Claypaky",
+    "company": "Claypaky",
+    "category": "프로오디오",
+    "isDomestic": false,
+    "evidence": "Claypaky has marked another significant milestone in its global journey with the grand opening of its new APAC showroom in Malaysia. The inauguration, held on 16 December 2026 in Johor Bahru, represents an important step in strengthening the company&#8217;s presence and commitment to customers and partners across Southeast Asia. Members of the global leadership team... The post Claypaky Celebrates",
+    "fetchedAt": "2026-12-24T19:35+09:00"
+  },
+  {
     "source": "brand-native-instruments",
     "sourceName": "Native Instruments",
     "title": "December 2026 Data Incident Information",
@@ -1341,62 +1397,6 @@
     "category": "프로오디오",
     "isDomestic": false,
     "evidence": "Veteran of the company since 2013 focusing on building owners with large, multi-site portfolios, including healthcare systems, higher education campuses, performing arts and venue operators, and corporate workplaces. The post Henderson Names Kevin Butler Senior Acoustics Consulting Manager appeared first on ProSoundWeb .",
-    "fetchedAt": "2026-12-21T09:27+09:00"
-  },
-  {
-    "source": "prosoundweb",
-    "sourceName": "ProSoundWeb",
-    "title": "In Review: Waves Audio eMotion LV1 Classic",
-    "link": "https://www.prosoundweb.com/in-review-waves-audio-emotion-lv1-classic/",
-    "sourceDate": "2026-12-18",
-    "date": "2026-12-18",
-    "brand": "",
-    "company": "ProSoundWeb",
-    "category": "프로오디오",
-    "isDomestic": false,
-    "evidence": "Evaluating a versatile, compact live digital mixing console as well as the new v17 update from Waves. The post In Review: Waves Audio eMotion LV1 Classic appeared first on ProSoundWeb .",
-    "fetchedAt": "2026-12-21T09:27+09:00"
-  },
-  {
-    "source": "soundonsound",
-    "sourceName": "Sound on Sound",
-    "title": "Tape Theory from Modbap",
-    "link": "https://www.soundonsound.com/news/tape-theory-modbap",
-    "sourceDate": "2026-12-18",
-    "date": "2026-12-18",
-    "brand": "",
-    "company": "Sound on Sound",
-    "category": "레코딩소프트웨어",
-    "isDomestic": false,
-    "evidence": "Modbap have just introduced the third plug-in in their oneTHNG series, and as its name suggests, its focus is on tape emulation.",
-    "fetchedAt": "2026-12-21T09:27+09:00"
-  },
-  {
-    "source": "soundonsound",
-    "sourceName": "Sound on Sound",
-    "title": "Acon Digital release Mix & Mastering Suite 2",
-    "link": "https://www.soundonsound.com/news/acon-digital-release-mix-mastering-suite-2",
-    "sourceDate": "2026-12-18",
-    "date": "2026-12-18",
-    "brand": "",
-    "company": "Sound on Sound",
-    "category": "레코딩소프트웨어",
-    "isDomestic": false,
-    "evidence": "Said to “reengineer how digital audio is processed”, Acon Digital's new tech has apparently produced 25–44 dB less aliasing than 8× oversampling in the company’s own tests, as well as only requiring around a third of the processing power.",
-    "fetchedAt": "2026-12-21T09:27+09:00"
-  },
-  {
-    "source": "gearnews",
-    "sourceName": "Gearnews",
-    "title": "Steinberg Cubasis 3.9: A Free Update Brings Stem Separation, Tape Saturation, and More",
-    "link": "https://www.gearnews.com/steinberg-cubasis-studio/",
-    "sourceDate": "2026-12-18",
-    "date": "2026-12-18",
-    "brand": "",
-    "company": "Gearnews",
-    "category": "레코딩소프트웨어",
-    "isDomestic": false,
-    "evidence": "Now in version 3.9, Steinberg Cubasis introduces a range of useful creative enhancements, workflow features, and iPhone Duo compatibility. The post Steinberg Cubasis 3.9: A Free Update Brings Stem Separation, Tape Saturation, and More appeared first on gearnews.com .",
     "fetchedAt": "2026-12-21T09:27+09:00"
   }
 ]
