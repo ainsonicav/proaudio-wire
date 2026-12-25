@@ -13,7 +13,9 @@
     "evidence": "The finalized loudspeaker configuration relies on two Aimline ALX-24D digitally steerable arrays",
     "summary": "미국 Guthrie의 St. Mary Catholic Church가 104주년을 맞아 AtlasIED 장비로 본당 음향을 개편했습니다. 잔향이 심한 공간 양쪽에 디지털 스티어러블 컬럼 어레이 Aimline ALX-24D 2대를 맞춤 도장해 설치하고, Dante 지원 Atmosphere AZMP8-D(8존 DSP·1200W 앰프 내장)로 단일 랙에 통합했습니다. 성구실에는 4.3인치 컨트롤러 C-T4를 두어 후면 성가대 발코니까지 음성 명료도를 확보했습니다.",
     "status": "published",
-    "addedDate": "2026-12-26"
+    "addedDate": "2026-12-26",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fgeartechs.com%2Fcdn%2Fshop%2Ffiles%2Fatlas-azmp8-d-rear.jpg%3Fv%3D1769468659%26width%3D2048&w=640&default=1",
+    "imageSource": "search"
   },
   {
     "id": "news-608",
@@ -29,7 +31,9 @@
     "evidence": "In the main bar, four Cannon C8 loudspeakers ring the room",
     "summary": "레스토랑 Scilla에 다이닝룸·메인 바·야외 파티오·프라이빗 다이닝을 아우르는 1 SOUND 멀티존 오디오 시스템이 구축됐습니다. 주력인 Cannon C8은 8인치 저역 드라이버와 동축 압축 드라이버, 후면 7인치 패시브 라디에이터를 갖추고 55Hz–18kHz 재생과 최대 120dB SPL을 냅니다. 메인 바에는 맞춤 목재 마감의 Cannon C8 4대와 천장 매립 서브우퍼 2대를 설치해 차분한 식사 분위기부터 DJ 공연까지 전환할 수 있게 했습니다.",
     "status": "published",
-    "addedDate": "2026-12-26"
+    "addedDate": "2026-12-26",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2FzNoQEMmskmKLBSNjnUf5Lo.jpg&w=640&default=1",
+    "imageSource": "body"
   },
   {
     "id": "news-609",
@@ -45,7 +49,9 @@
     "evidence": "main arrays of two L-Acoustics L2 enclosures over one L2D per side, with a cardioid stack of four KS28 subwoofers",
     "summary": "미국 볼티모어의 2,564석 극장 The Lyric에 L-Acoustics L 시리즈 상설 시스템이 설치됐습니다. 메인 어레이는 좌우 각 L2 2대와 L2D 1대, 무대 아래 카디오이드 KS28 서브우퍼 4대 구성이고, X8 프론트필과 A15 발코니필, 기존 Kara 사이드필을 함께 씁니다. LA7.16i 9대와 LA12X 8대가 구동하며 신호는 Milan-AVB와 아날로그 백업으로 분배됩니다. 매 공연 렌탈 장비를 들이던 방식에서 상설 운영으로 바뀝니다.",
     "status": "published",
-    "addedDate": "2026-12-26"
+    "addedDate": "2026-12-26",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.l-acoustics.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fla-lyric-5-scaled.jpg&w=640&default=1",
+    "imageSource": "original"
   },
   {
     "id": "news-610",
@@ -61,7 +67,9 @@
     "evidence": "supported by the Fourier Audio transform.engine plugin hosting platform working with a DiGiCo Quantum7T front of house console",
     "summary": "런던 웨스트엔드 뮤지컬 Jesus Christ Superstar에 Fourier Audio transform.engine이 DiGiCo Quantum7T 콘솔과 함께 쓰이고 있습니다. 1970년 원본 앨범 질감의 빈티지 리버브와 현대적인 오케스트라 리버브를 곡별 큐로 전환하며, 프리셋을 여러 큐에서 공유해 한 번 수정하면 모두 반영됩니다. 극장이 바뀌어도 같은 워크플로를 유지했습니다.",
     "status": "published",
-    "addedDate": "2026-12-26"
+    "addedDate": "2026-12-26",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.mixonline.com%2Fwp-content%2Fuploads%2F2026%2F12%2FFourier_JCS_4-726x545.jpg&w=640&default=1",
+    "imageSource": "search"
   },
   {
     "id": "news-611",
@@ -77,7 +85,9 @@
     "link": "https://www.prosoundweb.com/dual-digico-deployed-in-support-of-big-thiefs-2026-somersault-slide-360-tour/",
     "evidence": "worked with DiGiCo Quantum326 Pulse consoles during Big Thief's 2026 Somersault Slide 360 Tour",
     "summary": "밴드 Big Thief의 2026년 Somersault Slide 360 투어에서 FOH와 모니터 엔지니어가 DiGiCo Quantum326 Pulse 콘솔을 각각 운용했습니다. FOH는 Mustard와 Spice Rack의 다이나믹 EQ·멀티밴드 컴프레션으로 악기를 곡마다 다르게 처리했고, 모니터는 Nodal Processing으로 채널별 처리를 웨지 믹스마다 따로 보냈습니다. 고정 셋리스트가 없는 공연이라 스냅샷 대신 실시간 조정과 매크로를 활용했습니다.",
-    "addedDate": "2026-12-26"
+    "addedDate": "2026-12-26",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.prosoundweb.com%2Fwp-content%2Fuploads%2F2026%2F12%2FDiGiCo_BigThief_1.jpg&w=640&default=1",
+    "imageSource": "original"
   },
   {
     "id": "news-605",
