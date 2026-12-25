@@ -1,5 +1,33 @@
 [
   {
+    "source": "soundonsound",
+    "sourceName": "Sound on Sound",
+    "title": "Steinberg Cubasis 3.9 now available",
+    "link": "https://www.soundonsound.com/news/steinberg-cubasis-39-now-available",
+    "sourceDate": "2026-12-25",
+    "date": "2026-12-25",
+    "brand": "",
+    "company": "Sound on Sound",
+    "category": "레코딩소프트웨어",
+    "isDomestic": false,
+    "evidence": "Steinberg’s mobile DAW has recently received an update that introduces built-in six-stem separation along with two new instruments, a complete mobile music production bundle and full support for Apple’s iPhone Duo.",
+    "fetchedAt": "2026-12-25T19:43+09:00"
+  },
+  {
+    "source": "gearnews",
+    "sourceName": "Gearnews",
+    "title": "Happy Holidays 2026: Gearnews Wishes You and Yours a Wonderful Holiday Season",
+    "link": "https://www.gearnews.com/happy-holidays-2026-gearnews/",
+    "sourceDate": "2026-12-25",
+    "date": "2026-12-25",
+    "brand": "",
+    "company": "Gearnews",
+    "category": "레코딩소프트웨어",
+    "isDomestic": false,
+    "evidence": "The holidays are at last upon us. And what better way to spend them than with friends, loved ones and music? The post Happy Holidays 2026: Gearnews Wishes You and Yours a Wonderful Holiday Season appeared first on gearnews.com .",
+    "fetchedAt": "2026-12-25T19:43+09:00"
+  },
+  {
     "source": "gearnews",
     "sourceName": "Gearnews",
     "title": "Unique Audio Plugins that Sound Like Nothing Else",
@@ -1370,33 +1398,5 @@
     "isDomestic": false,
     "evidence": "Vibe coding hasn’t killed the plugin industry yet. These are the best software synths of 2026 - and boy do they sound amazing. The post Best Software Synths of 2026 appeared first on gearnews.com .",
     "fetchedAt": "2026-12-21T09:27+09:00"
-  },
-  {
-    "source": "gearnews",
-    "sourceName": "Gearnews",
-    "title": "Best Christmas Guitar Songs: 5 Riffs to Jingle Your Bells",
-    "link": "https://www.gearnews.com/best-christmas-guitar-songs-5-riffs/",
-    "sourceDate": "2026-12-19",
-    "date": "2026-12-19",
-    "brand": "",
-    "company": "Gearnews",
-    "category": "레코딩소프트웨어",
-    "isDomestic": false,
-    "evidence": "The best Christmas guitar songs are subjective to your own tastes. However, here are 5 picks that are undeniably great fun to play on guitar. The post Best Christmas Guitar Songs: 5 Riffs to Jingle Your Bells appeared first on gearnews.com .",
-    "fetchedAt": "2026-12-21T09:27+09:00"
-  },
-  {
-    "source": "brand-l-acoustics",
-    "sourceName": "L-Acoustics",
-    "title": "A Premier League First: L-Acoustics L Series Gives Aston Villa’s Sports Illustrated Warehouse One System for Four Very Different Nights",
-    "link": "https://www.l-acoustics.com/press-releases/a-premier-league-first-l-acoustics-l-series-gives-aston-villas-sports-illustrated-warehouse-one-system-for-four-very-different-nights/",
-    "sourceDate": "2026-12-18",
-    "date": "2026-12-18",
-    "brand": "L-Acoustics",
-    "company": "L-Acoustics",
-    "category": "프로오디오",
-    "isDomestic": false,
-    "evidence": "Solotech equips the 3,500-capacity venue beside Villa Park to carry matchday roar, live music and everything in between BIRMINGHAM, UK – December 2026 – Aston Villa have played at Villa Park since 1897, and few grounds in English football carry more history. History, though, does not fill the hours before kick-off, and supporters now expect [&#8230;] The post A Premier League First: L-Acoustics L ",
-    "fetchedAt": "2026-12-25T10:25+09:00"
   }
 ]
