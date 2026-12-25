@@ -13,7 +13,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "레코딩소프트웨어",
-    "addedDate": "2026-12-26"
+    "addedDate": "2026-12-26",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fcdn-uploads.gearnews.com%2Fuploads%2F2026%2F12%2Fbehringer-mutator-ft.jpg&w=640&default=1",
+    "imageSource": "original"
   },
   {
     "id": "news-606",
@@ -29,7 +31,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "기타",
-    "addedDate": "2026-12-26"
+    "addedDate": "2026-12-26",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.elationlighting.com%2Fcdn%2Fshop%2Farticles%2FBaylor_Fuze_Teatro_Header.jpg%3Fv%3D1797960831%26width%3D2048&w=640&default=1",
+    "imageSource": "original"
   },
   {
     "id": "news-603",
