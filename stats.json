@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-25T21:36:40Z",
+  "generated_at": "2026-12-25T21:41:45Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 35,
-    "month": 173,
-    "total": 591
+    "week": 37,
+    "month": 175,
+    "total": 593
   },
   "top_brands_week": [
     {
@@ -19,15 +19,15 @@
       "count": 2
     },
     {
+      "brand": "Behringer",
+      "count": 1
+    },
+    {
+      "brand": "Elation",
+      "count": 1
+    },
+    {
       "brand": "JBL Professional·Crown·dbx",
-      "count": 1
-    },
-    {
-      "brand": "Steinberg",
-      "count": 1
-    },
-    {
-      "brand": "dBTechnologies",
       "count": 1
     }
   ],
@@ -35,7 +35,7 @@
     {
       "category": "프로오디오",
       "count": 24,
-      "pct": 69
+      "pct": 65
     },
     {
       "category": "컨슈머오디오",
@@ -44,13 +44,13 @@
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 8,
-      "pct": 23
+      "count": 9,
+      "pct": 24
     },
     {
       "category": "기타",
-      "count": 3,
-      "pct": 9
+      "count": 4,
+      "pct": 11
     }
   ],
   "category_ratio_month": [
@@ -66,19 +66,19 @@
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 35,
-      "pct": 20
+      "count": 36,
+      "pct": 21
     },
     {
       "category": "기타",
-      "count": 13,
+      "count": 14,
       "pct": 8
     }
   ],
   "latency_hours_month": {
     "median": 24.0,
     "p90": 96.0,
-    "sample": 173
+    "sample": 175
   },
   "source_health": [
     {
@@ -93,8 +93,8 @@
     },
     {
       "host": "gearnews.com",
-      "items": 37,
-      "last": "2026-12-22"
+      "items": 38,
+      "last": "2026-12-24"
     },
     {
       "host": "blog.naver.com",
