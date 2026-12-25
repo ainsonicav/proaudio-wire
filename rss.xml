@@ -6,7 +6,17 @@
     <atom:link href="https://news.ainsonic.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>국내외 프로오디오 신제품, 펌웨어 업데이트, 공식 런칭 실시간 소식 피드</description>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
+
+    <item>
+      <title>[업데이트] Steinberg - Cubasis 3.9 모바일 DAW 업데이트</title>
+      <link>https://news.ainsonic.com/n/news-604.html</link>
+      <description>Steinberg가 모바일 DAW Cubasis 3.9를 공개했습니다. Stems Pro V2로 믹스된 오디오를 최대 6개 스템으로 분리할 수 있고, Magneto 테이프 새추레이션과 MIDI 아르페지에이터, AUv3 MIDI Learn이 추가됐습니다. iPhone·iPad용 악기 Tales와 Terra Pulse도 함께 나왔으며, 기존 Cubasis 3 사용자는 무료로 업데이트할 수 있습니다.</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-604</guid>
+      <category>업데이트</category>
+      <category>레코딩소프트웨어</category>
+    </item>
 
     <item>
       <title>[신제품] Gainlab Audio - Plugin Recall Sheet 무료 플러그인</title>
@@ -329,6 +339,16 @@
     </item>
 
     <item>
+      <title>[업데이트] JBL Professional·Crown·dbx - GBT Kristus Alfa Omega 본당 VTX·청년실 BRX 시스템</title>
+      <link>https://news.ainsonic.com/n/news-603.html</link>
+      <description>인도네시아 스마랑 GBT Kristus Alfa Omega 교회가 본당과 청년실 음향을 JBL Professional 스피커와 Crown 앰프, dbx 처리로 교체했습니다. 본당은 VTX F35/95 4대와 발코니 아래 AC28/26 13대를 Crown I-Tech 4x3500HD 등으로 구동합니다. 4층 청년실은 BRX308-LA 8대와 SRX928S 서브우퍼 2대, DriveRack VENU360으로 독립 운용합니다.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-603</guid>
+      <category>업데이트</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
       <title>[신제품] Studiomood - VolumeKeys</title>
       <link>https://news.ainsonic.com/n/news-571.html</link>
       <description>Studiomood가 macOS 메뉴바 앱 VolumeKeys를 출시했습니다. 오디오 인터페이스 선택 시 비활성화되던 키보드 볼륨 키(F10~F12)로 출력 레벨을 조절할 수 있게 하고, 출력 쌍별 레벨·밸런스와 클릭 없는 스피커 전환을 지원합니다. 모노 확인과 150Hz 베이스 포커스 등 청취 체크 기능도 갖췄으며 가격은 15.99달러입니다.</description>
@@ -386,26 +406,6 @@
       <guid isPermaLink="false">news-566</guid>
       <category>신제품</category>
       <category>기타</category>
-    </item>
-
-    <item>
-      <title>[신제품] Sony - MDR-MV700</title>
-      <link>https://news.ainsonic.com/n/news-560.html</link>
-      <description>소니가 중국에서 개방형 모니터 헤드폰 MDR-MV700을 출시했습니다. MDR-MV1을 바탕으로 같은 드라이버 설계를 이어받았고, 주파수 응답은 5Hz~80kHz, 무게는 약 198g입니다. 공간 오디오 믹싱용 360VME를 지원하며 1.2m와 2.5m 탈착 케이블을 함께 제공합니다. 중국 권장 가격은 1,399위안입니다.</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-560</guid>
-      <category>신제품</category>
-      <category>컨슈머오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] Digital Audio Denmark - 64채널 AVB MILAN 카드 (Thunder | Core·Penta·AX32용)</title>
-      <link>https://news.ainsonic.com/n/news-549.html</link>
-      <description>Digital Audio Denmark(DAD)가 Thunder | Core, Penta, AX32 인터페이스에 AVB MILAN 이더넷 연결을 추가했습니다. 새 64채널 AVB MILAN 카드와 개정된 DADman 소프트웨어·펌웨어가 함께 나왔고, 기존 MADI 카드는 DADlink 모드로도 쓸 수 있게 됐습니다. 새 카드는 네트워크와 내부 클록 사이 샘플레이트 변환을 지원하며, 업데이트는 무료입니다.</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-549</guid>
-      <category>신제품</category>
-      <category>프로오디오</category>
     </item>
 
   </channel>

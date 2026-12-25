@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-25T03:15:11Z",
+  "generated_at": "2026-12-25T21:36:21Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 33,
-    "month": 171,
-    "total": 589
+    "week": 35,
+    "month": 173,
+    "total": 591
   },
   "top_brands_week": [
     {
@@ -19,23 +19,23 @@
       "count": 2
     },
     {
+      "brand": "JBL Professional·Crown·dbx",
+      "count": 1
+    },
+    {
+      "brand": "Steinberg",
+      "count": 1
+    },
+    {
       "brand": "dBTechnologies",
-      "count": 1
-    },
-    {
-      "brand": "Gainlab Audio",
-      "count": 1
-    },
-    {
-      "brand": "Powersoft·K-array",
       "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 23,
-      "pct": 70
+      "count": 24,
+      "pct": 69
     },
     {
       "category": "컨슈머오디오",
@@ -44,8 +44,8 @@
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 7,
-      "pct": 21
+      "count": 8,
+      "pct": 23
     },
     {
       "category": "기타",
@@ -56,8 +56,8 @@
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 114,
-      "pct": 67
+      "count": 115,
+      "pct": 66
     },
     {
       "category": "컨슈머오디오",
@@ -66,7 +66,7 @@
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 34,
+      "count": 35,
       "pct": 20
     },
     {
@@ -77,8 +77,8 @@
   ],
   "latency_hours_month": {
     "median": 24.0,
-    "p90": 72.0,
-    "sample": 171
+    "p90": 96.0,
+    "sample": 173
   },
   "source_health": [
     {
@@ -88,8 +88,8 @@
     },
     {
       "host": "soundonsound.com",
-      "items": 47,
-      "last": "2026-12-24"
+      "items": 48,
+      "last": "2026-12-25"
     },
     {
       "host": "gearnews.com",

@@ -1,5 +1,37 @@
 [
   {
+    "id": "news-603",
+    "date": "2026-12-19",
+    "sourceDate": "2026-12-19",
+    "company": "HARMAN Professional",
+    "brand": "JBL Professional·Crown·dbx",
+    "productName": "GBT Kristus Alfa Omega 본당 VTX·청년실 BRX 시스템",
+    "type": "업데이트",
+    "summary": "인도네시아 스마랑 GBT Kristus Alfa Omega 교회가 본당과 청년실 음향을 JBL Professional 스피커와 Crown 앰프, dbx 처리로 교체했습니다. 본당은 VTX F35/95 4대와 발코니 아래 AC28/26 13대를 Crown I-Tech 4x3500HD 등으로 구동합니다. 4층 청년실은 BRX308-LA 8대와 SRX928S 서브우퍼 2대, DriveRack VENU360으로 독립 운용합니다.",
+    "link": "https://www.churchproduction.com/daily411/indonesia%E2%80%99s-gbt-kristus-alfa-omega-semarang-upgrades-sanctua/",
+    "evidence": "four JBL Professional VTX F35/95 Dual 15-inch 3-Way loudspeakers powered by two Crown I-Tech 4x3500HD amplifiers",
+    "status": "published",
+    "isDomestic": false,
+    "category": "프로오디오",
+    "addedDate": "2026-12-26"
+  },
+  {
+    "id": "news-604",
+    "date": "2026-12-25",
+    "sourceDate": "2026-12-25",
+    "company": "Steinberg",
+    "brand": "Steinberg",
+    "productName": "Cubasis 3.9 모바일 DAW 업데이트",
+    "type": "업데이트",
+    "summary": "Steinberg가 모바일 DAW Cubasis 3.9를 공개했습니다. Stems Pro V2로 믹스된 오디오를 최대 6개 스템으로 분리할 수 있고, Magneto 테이프 새추레이션과 MIDI 아르페지에이터, AUv3 MIDI Learn이 추가됐습니다. iPhone·iPad용 악기 Tales와 Terra Pulse도 함께 나왔으며, 기존 Cubasis 3 사용자는 무료로 업데이트할 수 있습니다.",
+    "link": "https://www.soundonsound.com/news/steinberg-cubasis-39-now-available",
+    "evidence": "Stems Pro V2 offers up to six-stem separation",
+    "status": "published",
+    "isDomestic": false,
+    "category": "레코딩소프트웨어",
+    "addedDate": "2026-12-26"
+  },
+  {
     "id": "news-601",
     "date": "2026-12-23",
     "sourceDate": "2026-12-23",
