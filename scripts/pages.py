@@ -193,7 +193,9 @@ def render_sitemap(items):
     latest = max((i["pub"] for i in items), default="")
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-           f"  <url><loc>{SITE_URL}/</loc><lastmod>{latest}</lastmod></url>"]
+           f"  <url><loc>{SITE_URL}/</loc><lastmod>{latest}</lastmod></url>",
+           f"  <url><loc>{SITE_URL}/library.html</loc><lastmod>{latest}</lastmod></url>",
+           f"  <url><loc>{SITE_URL}/picks.html</loc><lastmod>{latest}</lastmod></url>"]
     out += [f"  <url><loc>{escape(page_url(i))}</loc><lastmod>{i['pub']}</lastmod></url>" for i in items]
     out += ["</urlset>", ""]
     return "\n".join(out)
