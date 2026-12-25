@@ -13,7 +13,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2026-12-26"
+    "addedDate": "2026-12-26",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.churchproduction.com%2Fdownloads%2F34427%2Fdownload%2FJBL%2520Professional%2520VTX%2520%25281%2529.jpg%3Fcb%3Dab8d785aa21e5b088d76dc8fbe92cbcd%26w%3D%7Bwidth%7D%26h%3D%7Bheight%7D&w=640&default=1",
+    "imageSource": "body"
   },
   {
     "id": "news-604",
@@ -29,7 +31,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "레코딩소프트웨어",
-    "addedDate": "2026-12-26"
+    "addedDate": "2026-12-26",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fdt7v1i9vyp3mf.cloudfront.net%2Fstyles%2Fheader%2Fs3%2Fimagelibrary%2Fs%2Fsteinberg_cubasis_3_9-MTmwOAwenbnwtSNctqF8Qh8dSvchKBhF.jpg&w=640&default=1",
+    "imageSource": "body"
   },
   {
     "id": "news-601",
