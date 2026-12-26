@@ -1,0 +1,44 @@
+[
+  {
+    "date": "2026-12-23",
+    "sourceDate": "2026-12-23",
+    "company": "Low Hiss Systems",
+    "brand": "Low Hiss Systems",
+    "productName": "eSPI Mini 휴대용 샘플러",
+    "type": "신제품",
+    "summary": "Low Hiss Systems가 SP-1200 작업 방식을 휴대용으로 옮긴 eSPI Mini 시제품을 공개했습니다. 배터리와 USB 전원을 지원하고 아날로그 로우·하이패스 필터, 26,040Hz로 동작하는 12비트 DAC·ADC를 갖출 예정입니다. SP-1200 디스크 읽기와 쓰기, USB·블루투스 MIDI, 마이크로SD 저장을 지원하며 2027년 출시와 1,000달러 미만 가격을 목표로 합니다.",
+    "link": "https://www.gearnews.com/low-hiss-systems-espi-mini-synth/",
+    "evidence": "Low Hiss Systems' eSPI Mini promises to let you take the SP-1200 workflow on the road, with a battery, analog filters, a 12-bit DAC and more.",
+    "status": "published",
+    "isDomestic": false,
+    "category": "레코딩소프트웨어"
+  },
+  {
+    "date": "2026-12-21",
+    "sourceDate": "2026-12-21",
+    "company": "GLP",
+    "brand": "GLP",
+    "productName": "MAD MAXX·JDC Burst 1 Wacken 조명",
+    "type": "행사",
+    "summary": "독일 Wacken Open Air 35회 행사에 GLP MAD MAXX와 JDC Burst 1, WildWash 12가 사용됐습니다. 쌍둥이 메인 무대 날개에 MAD MAXX 16대와 측면 벽에 8대를 배치했고, Louder 무대에는 MAD MAXX 8대와 JDC Burst 1 34대를 더했습니다. MAD MAXX는 750mm 빔과 IP66 등급, 2,500W 소비전력을 갖추고 WildWash 12는 IP65 등급으로 무대 앞쪽에 24대가 놓였습니다.",
+    "link": "https://glp.de/en/news/news-stories/glp-mad-maxx-and-and-jdc-burst-1-carry-the-visual-look-of-wacken-open-airs-35th-edition",
+    "evidence": "Lighting designer Jerry Appelt put 16 MAD MAXX across the wings and 8 on the sidewalls of the twin side-by-side main stages Faster and Harder",
+    "status": "published",
+    "isDomestic": false,
+    "category": "기타"
+  },
+  {
+    "date": "2026-12-25",
+    "sourceDate": "2026-12-25",
+    "company": "Chromaphon",
+    "brand": "Chromaphon",
+    "productName": "Chromaphon X 그루브박스",
+    "type": "신제품",
+    "summary": "스페인 Chromaphon이 신스 엔진과 샘플링, 이펙트, 생성형 시퀀서를 한 대에 담은 라이브 퍼포먼스 그루브박스 Chromaphon X를 준비하고 있습니다. Plaits 기반 24종을 포함해 신스 엔진 30종과 SD 카드 스트리밍 샘플러를 갖추고, 32트랙·패턴당 128스텝 시퀀서와 트랙당 오토메이션 레인 48개를 지원합니다. MIDI 출력 2개와 CV·게이트 출력 각 8개를 제공하며 2027년 2분기 출시 예정입니다.",
+    "link": "https://www.gearnews.com/chromaphon-x-kaleidoscope-synth-journal/",
+    "evidence": "Chromaphon X is a new groovebox from Spain that combines various synth engines, sampling, effects, and a powerful generative sequencer in an all-in-one device",
+    "status": "published",
+    "isDomestic": false,
+    "category": "레코딩소프트웨어"
+  }
+]
