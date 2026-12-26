@@ -1,5 +1,37 @@
 [
   {
+    "id": "news-612",
+    "date": "2026-12-26",
+    "sourceDate": "2026-12-26",
+    "company": "Expressive E",
+    "brand": "Expressive E",
+    "productName": "Zebra 3 Expressive Suite 프리셋",
+    "type": "신제품",
+    "summary": "Expressive E가 u-he Zebra 3용 MPE 프리셋 모음 Zebra 3 Expressive Suite를 출시했습니다. Aeon·Oblivion·Ascend 세 개 사운드 뱅크에 각 100개씩 총 300개 패치를 담아 아날로그풍 톤부터 실험적 사운드스케이프까지 다룹니다. Osmose 시리즈와 Push 3·Seaboard 등 MPE 컨트롤러에 맞춰 피치·압력·음색을 연주 제스처로 다룰 수 있으며 단독 구매 가격은 35.99유로입니다.",
+    "link": "https://www.soundonsound.com/news/zebra-3-expressive-suite-expressive-e",
+    "evidence": "Spanning three distinct sound banks, Zebra 3 Expressive Suite comprises 300 patches that cover everything from warm, analogue-like tones to experimental soundscapes.",
+    "status": "published",
+    "isDomestic": false,
+    "category": "레코딩소프트웨어",
+    "addedDate": "2026-12-27"
+  },
+  {
+    "id": "news-613",
+    "date": "2026-12-21",
+    "sourceDate": "2026-12-21",
+    "company": "Ayrton",
+    "brand": "Ayrton",
+    "productName": "Rivale Profile·Diablo 바티칸 Shalom 2026 조명",
+    "type": "행사",
+    "summary": "바티칸 바오로 6세 알현실에서 열린 Shalom 2026 뮤지컬에 Ayrton 조명이 사용됐습니다. 무대에서 약 45m 떨어진 양쪽 높은 위치에 Rivale Profile 8대를 프런트 라이트로 설치하고, 바닥에는 스팟 모드의 Diablo 10대를 백라이트로 배치했습니다. 무대 양쪽 사이드 조명에는 Nando 502와 Diablo를, 기둥 앞에는 Nando를 두어 공연과 건축 요소를 함께 비췄습니다.",
+    "link": "https://www.ayrton.eu/live/shalom2026/",
+    "evidence": "For the front lighting, 8 Ayrton Rivale Profile fixtures were installed at height on both the right and left sides of the hall, approximately 45 metres from the stage.",
+    "status": "published",
+    "isDomestic": false,
+    "category": "기타",
+    "addedDate": "2026-12-27"
+  },
+  {
     "id": "news-607",
     "company": "AtlasIED",
     "brand": "AtlasIED",

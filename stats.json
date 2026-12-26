@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-26T03:12:43Z",
+  "generated_at": "2026-12-26T21:32:57Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 40,
-    "month": 175,
-    "total": 598
+    "week": 42,
+    "month": 177,
+    "total": 600
   },
   "top_brands_week": [
     {
@@ -23,11 +23,11 @@
       "count": 2
     },
     {
-      "brand": "AtlasIED",
+      "brand": "Expressive E",
       "count": 1
     },
     {
-      "brand": "1 SOUND",
+      "brand": "Ayrton",
       "count": 1
     }
   ],
@@ -35,7 +35,7 @@
     {
       "category": "프로오디오",
       "count": 28,
-      "pct": 70
+      "pct": 67
     },
     {
       "category": "컨슈머오디오",
@@ -44,20 +44,20 @@
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 8,
-      "pct": 20
+      "count": 9,
+      "pct": 21
     },
     {
       "category": "기타",
-      "count": 4,
-      "pct": 10
+      "count": 5,
+      "pct": 12
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
       "count": 117,
-      "pct": 67
+      "pct": 66
     },
     {
       "category": "컨슈머오디오",
@@ -66,19 +66,19 @@
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 35,
+      "count": 36,
       "pct": 20
     },
     {
       "category": "기타",
-      "count": 13,
-      "pct": 7
+      "count": 14,
+      "pct": 8
     }
   ],
   "latency_hours_month": {
     "median": 24.0,
     "p90": 96.0,
-    "sample": 175
+    "sample": 177
   },
   "source_health": [
     {
@@ -88,8 +88,8 @@
     },
     {
       "host": "soundonsound.com",
-      "items": 48,
-      "last": "2026-12-25"
+      "items": 49,
+      "last": "2026-12-26"
     },
     {
       "host": "gearnews.com",

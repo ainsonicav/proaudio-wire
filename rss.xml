@@ -6,7 +6,17 @@
     <atom:link href="https://news.ainsonic.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>국내외 프로오디오 신제품, 펌웨어 업데이트, 공식 런칭 실시간 소식 피드</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 GMT</lastBuildDate>
+
+    <item>
+      <title>[신제품] Expressive E - Zebra 3 Expressive Suite 프리셋</title>
+      <link>https://news.ainsonic.com/n/news-612.html</link>
+      <description>Expressive E가 u-he Zebra 3용 MPE 프리셋 모음 Zebra 3 Expressive Suite를 출시했습니다. Aeon·Oblivion·Ascend 세 개 사운드 뱅크에 각 100개씩 총 300개 패치를 담아 아날로그풍 톤부터 실험적 사운드스케이프까지 다룹니다. Osmose 시리즈와 Push 3·Seaboard 등 MPE 컨트롤러에 맞춰 피치·압력·음색을 연주 제스처로 다룰 수 있으며 단독 구매 가격은 35.99유로입니다.</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-612</guid>
+      <category>신제품</category>
+      <category>레코딩소프트웨어</category>
+    </item>
 
     <item>
       <title>[업데이트] Steinberg - Cubasis 3.9 모바일 DAW 업데이트</title>
@@ -289,6 +299,16 @@
     </item>
 
     <item>
+      <title>[행사] Ayrton - Rivale Profile·Diablo 바티칸 Shalom 2026 조명</title>
+      <link>https://news.ainsonic.com/n/news-613.html</link>
+      <description>바티칸 바오로 6세 알현실에서 열린 Shalom 2026 뮤지컬에 Ayrton 조명이 사용됐습니다. 무대에서 약 45m 떨어진 양쪽 높은 위치에 Rivale Profile 8대를 프런트 라이트로 설치하고, 바닥에는 스팟 모드의 Diablo 10대를 백라이트로 배치했습니다. 무대 양쪽 사이드 조명에는 Nando 502와 Diablo를, 기둥 앞에는 Nando를 두어 공연과 건축 요소를 함께 비췄습니다.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-613</guid>
+      <category>행사</category>
+      <category>기타</category>
+    </item>
+
+    <item>
       <title>[업데이트] DiGiCo - Big Thief Somersault Slide 360 투어 FOH·모니터 운용</title>
       <link>https://news.ainsonic.com/n/news-611.html</link>
       <description>밴드 Big Thief의 2026년 Somersault Slide 360 투어에서 FOH와 모니터 엔지니어가 DiGiCo Quantum326 Pulse 콘솔을 각각 운용했습니다. FOH는 Mustard와 Spice Rack의 다이나믹 EQ·멀티밴드 컴프레션으로 악기를 곡마다 다르게 처리했고, 모니터는 Nodal Processing으로 채널별 처리를 웨지 믹스마다 따로 보냈습니다. 고정 셋리스트가 없는 공연이라 스냅샷 대신 실시간 조정과 매크로를 활용했습니다.</description>
@@ -384,26 +404,6 @@
       <description>ADJ가 태블릿 기반 DMX 조명 제어 시스템 myDMX 2Go를 공개했습니다. 블루투스와 2.4/5GHz 듀얼밴드 Wi-Fi를 지원하고 3핀 DMX 출력을 갖추며, 15,000개 이상 조명 프로필 라이브러리에서 픽스처를 구성해 움직임·컬러 FX와 BPM 동기 효과를 만들 수 있습니다. 하드웨어는 미국에서 출하 중이고 새 앱은 2027년 2~3월 예정입니다.</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">news-567</guid>
-      <category>신제품</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] Allen &amp; Heath - AHM (독일 아이스하키·컬링 훈련센터 사례)</title>
-      <link>https://news.ainsonic.com/n/news-568.html</link>
-      <description>독일 퓌센 국립 아이스하키·컬링 훈련센터가 두 아레나의 음향을 Allen &amp; Heath AHM 매트릭스 시스템으로 교체했습니다. 방송·경기·안내방송과 음성 경보를 한 시스템으로 통합하고, 페이더 기반 컨트롤로 전담 기술자 없이도 운영할 수 있게 했습니다. 실내 빙상장의 까다로운 음향 조건에서도 방송 수준 음질을 확보한 사례입니다.</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-568</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] L-Acoustics - L1 vs PANTHER vs GSL8 플래그십 라인어레이 비교</title>
-      <link>https://news.ainsonic.com/n/news-596.html</link>
-      <description>플래그십 라인어레이 3종 중 어느 스피커가 더 멀리 던지는지를 묻는 비교가 화제입니다. 캐비닛 1통 기준 최대 SPL은 L-Acoustics L1이 160dB, Meyer Sound PANTHER가 150.5dB, d&amp;b GSL8이 150dB입니다. 다만 폭 1.5m 초대형 캐비닛인 L1은 크기가 훨씬 크고 측정 방식도 제조사마다 달라 단순 비교는 어렵습니다. 실제 도달 거리는 어레이 길이와 고음 감쇠, 공기 흡수가 결정합니다.</description>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-596</guid>
       <category>신제품</category>
       <category>프로오디오</category>
     </item>
