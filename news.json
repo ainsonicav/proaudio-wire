@@ -13,7 +13,8 @@
     "status": "published",
     "isDomestic": false,
     "category": "레코딩소프트웨어",
-    "addedDate": "2026-12-27"
+    "addedDate": "2026-12-27",
+    "imageTried": "2026-12-26:g"
   },
   {
     "id": "news-615",
@@ -29,7 +30,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "레코딩소프트웨어",
-    "addedDate": "2026-12-27"
+    "addedDate": "2026-12-27",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fcdn-uploads.gearnews.com%2Fuploads%2F2026%2F12%2Flow-hiss-systems-espi-mini-T.jpg&w=640&default=1",
+    "imageSource": "original"
   },
   {
     "id": "news-616",
@@ -45,7 +48,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "기타",
-    "addedDate": "2026-12-27"
+    "addedDate": "2026-12-27",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fglp.de%2Ftemplates%2Fyootheme%2Fcache%2F0e%2F2026_WACKEN_5-0ee3147f.jpeg&w=640&default=1",
+    "imageSource": "body"
   },
   {
     "id": "news-612",
