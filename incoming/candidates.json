@@ -1,5 +1,33 @@
 [
   {
+    "source": "gearnews",
+    "sourceName": "Gearnews",
+    "title": "The Best Hardware Synths of 2026: Bangers All Year Long",
+    "link": "https://www.gearnews.com/the-best-hardware-synths-of-2026-synth/",
+    "sourceDate": "2026-12-26",
+    "date": "2026-12-26",
+    "brand": "",
+    "company": "Gearnews",
+    "category": "레코딩소프트웨어",
+    "isDomestic": false,
+    "evidence": "In a year of some real bangers, these are the synthesizers that we’re still going on about months later. These are the best hardware synths of 2026. The post The Best Hardware Synths of 2026: Bangers All Year Long appeared first on gearnews.com .",
+    "fetchedAt": "2026-12-26T10:16+09:00"
+  },
+  {
+    "source": "gearnews",
+    "sourceName": "Gearnews",
+    "title": "What to Buy With Your Christmas Money: 5 Additions to Your Holiday Haul",
+    "link": "https://www.gearnews.com/what-to-buy-with-your-christmas-money-5-additions/",
+    "sourceDate": "2026-12-26",
+    "date": "2026-12-26",
+    "brand": "",
+    "company": "Gearnews",
+    "category": "레코딩소프트웨어",
+    "isDomestic": false,
+    "evidence": "If your loved ones gave you cash rather than crap, here are some items you may wish spend you Christmas money on. The post What to Buy With Your Christmas Money: 5 Additions to Your Holiday Haul appeared first on gearnews.com .",
+    "fetchedAt": "2026-12-26T10:16+09:00"
+  },
+  {
     "source": "soundonsound",
     "sourceName": "Sound on Sound",
     "title": "Steinberg Cubasis 3.9 now available",
@@ -1369,34 +1397,6 @@
     "category": "레코딩소프트웨어",
     "isDomestic": false,
     "evidence": "Studiomood’s latest release aims to tackle a common problem faced by Mac users, and allows the volume shortcut keys on their keyboard to take control over the level of Core Audio output devices.",
-    "fetchedAt": "2026-12-21T09:27+09:00"
-  },
-  {
-    "source": "gearnews",
-    "sourceName": "Gearnews",
-    "title": "Native Instruments Massive XL Update Brings MPE to the Bass Monster &#8211; And Now Half Price!",
-    "link": "https://www.gearnews.com/native-instruments-massive-xl-synth/",
-    "sourceDate": "2026-12-19",
-    "date": "2026-12-19",
-    "brand": "",
-    "company": "Gearnews",
-    "category": "레코딩소프트웨어",
-    "isDomestic": false,
-    "evidence": "Native Instruments updates Massive XL with MPE, a faster preset generator and more. Plus it’s 55% off right now. The post Native Instruments Massive XL Update Brings MPE to the Bass Monster &#8211; And Now Half Price! appeared first on gearnews.com .",
-    "fetchedAt": "2026-12-21T09:27+09:00"
-  },
-  {
-    "source": "gearnews",
-    "sourceName": "Gearnews",
-    "title": "Best Software Synths of 2026",
-    "link": "https://www.gearnews.com/best-software-synths-of-2026-synth/",
-    "sourceDate": "2026-12-19",
-    "date": "2026-12-19",
-    "brand": "",
-    "company": "Gearnews",
-    "category": "레코딩소프트웨어",
-    "isDomestic": false,
-    "evidence": "Vibe coding hasn’t killed the plugin industry yet. These are the best software synths of 2026 - and boy do they sound amazing. The post Best Software Synths of 2026 appeared first on gearnews.com .",
     "fetchedAt": "2026-12-21T09:27+09:00"
   }
 ]
