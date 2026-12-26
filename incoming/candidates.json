@@ -1,5 +1,19 @@
 [
   {
+    "source": "churchproduction",
+    "sourceName": "Church Production Magazine",
+    "title": "Christmas Is Over. Are You Still Thankful?",
+    "link": "https://www.churchproduction.com/life/christmas-is-over-are-you-still-thankful/",
+    "sourceDate": "2026-12-26",
+    "date": "2026-12-26",
+    "brand": "",
+    "company": "Church Production Magazine",
+    "category": "프로오디오",
+    "isDomestic": false,
+    "evidence": "After a demanding Christmas production season, giving thanks may not come easily. Discover how practicing gratitude, even when we don't feel thankful, can deepen our appreciation for God's goodness in all circumstances.",
+    "fetchedAt": "2026-12-27T02:43+09:00"
+  },
+  {
     "source": "soundonsound",
     "sourceName": "Sound on Sound",
     "title": "Zebra 3 Expressive Suite from Expressive E",
@@ -1383,20 +1397,6 @@
     "category": "레코딩소프트웨어",
     "isDomestic": false,
     "evidence": "STIMMVERK brings Kraftwerk's robot voices to your DAW, VORLAN is a multi-engine synth, and loadNgo lets you mix and match IRs: Free Plugins of the Week! The post STIMMVERK, VORLAN, loadNgo: Free Plugins of the Week appeared first on gearnews.com .",
-    "fetchedAt": "2026-12-21T09:27+09:00"
-  },
-  {
-    "source": "gearnews",
-    "sourceName": "Gearnews",
-    "title": "What is the Future of Guitar?",
-    "link": "https://www.gearnews.com/what-is-the-future-of-guitar/",
-    "sourceDate": "2026-12-20",
-    "date": "2026-12-20",
-    "brand": "",
-    "company": "Gearnews",
-    "category": "레코딩소프트웨어",
-    "isDomestic": false,
-    "evidence": "This week I discuss some of my thoughts on the future of the guitar. Could it become even better? The post What is the Future of Guitar? appeared first on gearnews.com .",
     "fetchedAt": "2026-12-21T09:27+09:00"
   }
 ]
