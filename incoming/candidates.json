@@ -1,5 +1,33 @@
 [
   {
+    "source": "soundonsound",
+    "sourceName": "Sound on Sound",
+    "title": "Zebra 3 Expressive Suite from Expressive E",
+    "link": "https://www.soundonsound.com/news/zebra-3-expressive-suite-expressive-e",
+    "sourceDate": "2026-12-26",
+    "date": "2026-12-26",
+    "brand": "",
+    "company": "Sound on Sound",
+    "category": "레코딩소프트웨어",
+    "isDomestic": false,
+    "evidence": "Spanning three distinct sound banks, Zebra 3 Expressive Suite comprises 300 patches that cover everything from warm, analogue-like tones to experimental soundscapes.",
+    "fetchedAt": "2026-12-26T19:12+09:00"
+  },
+  {
+    "source": "gearnews",
+    "sourceName": "Gearnews",
+    "title": "Best Free Plugins of 2026: 10 Freebies Worth Downloading",
+    "link": "https://www.gearnews.com/best-free-plugins-freeware-2026/",
+    "sourceDate": "2026-12-26",
+    "date": "2026-12-26",
+    "brand": "",
+    "company": "Gearnews",
+    "category": "레코딩소프트웨어",
+    "isDomestic": false,
+    "evidence": "Amidst the vibe coding craze, picking the best free plugins is getting more difficult by the day. Here are my 10 favorite freebies of 2026! The post Best Free Plugins of 2026: 10 Freebies Worth Downloading appeared first on gearnews.com .",
+    "fetchedAt": "2026-12-26T19:12+09:00"
+  },
+  {
     "source": "gearnews",
     "sourceName": "Gearnews",
     "title": "The Best Hardware Synths of 2026: Bangers All Year Long",
@@ -1369,34 +1397,6 @@
     "category": "레코딩소프트웨어",
     "isDomestic": false,
     "evidence": "This week I discuss some of my thoughts on the future of the guitar. Could it become even better? The post What is the Future of Guitar? appeared first on gearnews.com .",
-    "fetchedAt": "2026-12-21T09:27+09:00"
-  },
-  {
-    "source": "churchproduction",
-    "sourceName": "Church Production Magazine",
-    "title": "Indonesia’s GBT Kristus Alfa Omega Semarang Upgrades Sanctuary and Youth Space with Harman Audio",
-    "link": "https://www.churchproduction.com/daily411/indonesia%E2%80%99s-gbt-kristus-alfa-omega-semarang-upgrades-sanctua/",
-    "sourceDate": "2026-12-19",
-    "date": "2026-12-19",
-    "brand": "",
-    "company": "Church Production Magazine",
-    "category": "프로오디오",
-    "isDomestic": false,
-    "evidence": "JBL Professional loudspeakers, Crown amplifiers and dbx processing, create two distinct audio environments that accommodate the traditional and contemporary worship styles of growing multigenerational congregation.",
-    "fetchedAt": "2026-12-21T09:27+09:00"
-  },
-  {
-    "source": "soundonsound",
-    "sourceName": "Sound on Sound",
-    "title": "Studiomood introduce VolumeKeys",
-    "link": "https://www.soundonsound.com/news/studiomood-introduce-volumekeys",
-    "sourceDate": "2026-12-19",
-    "date": "2026-12-19",
-    "brand": "",
-    "company": "Sound on Sound",
-    "category": "레코딩소프트웨어",
-    "isDomestic": false,
-    "evidence": "Studiomood’s latest release aims to tackle a common problem faced by Mac users, and allows the volume shortcut keys on their keyboard to take control over the level of Core Audio output devices.",
     "fetchedAt": "2026-12-21T09:27+09:00"
   }
 ]
