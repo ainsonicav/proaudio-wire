@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-26T21:39:52Z",
+  "generated_at": "2026-12-26T23:37:22Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 45,
-    "month": 180,
-    "total": 603
+    "week": 47,
+    "month": 182,
+    "total": 605
   },
   "top_brands_week": [
     {
@@ -23,19 +23,19 @@
       "count": 2
     },
     {
-      "brand": "Chromaphon",
+      "brand": "SDVoE",
       "count": 1
     },
     {
-      "brand": "Low Hiss Systems",
+      "brand": "Meyer Sound",
       "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 28,
-      "pct": 62
+      "count": 30,
+      "pct": 64
     },
     {
       "category": "컨슈머오디오",
@@ -45,7 +45,7 @@
     {
       "category": "레코딩소프트웨어",
       "count": 11,
-      "pct": 24
+      "pct": 23
     },
     {
       "category": "기타",
@@ -56,13 +56,13 @@
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 117,
+      "count": 119,
       "pct": 65
     },
     {
       "category": "컨슈머오디오",
       "count": 10,
-      "pct": 6
+      "pct": 5
     },
     {
       "category": "레코딩소프트웨어",
@@ -78,12 +78,12 @@
   "latency_hours_month": {
     "median": 24.0,
     "p90": 96.0,
-    "sample": 180
+    "sample": 182
   },
   "source_health": [
     {
       "host": "prosoundweb.com",
-      "items": 214,
+      "items": 215,
       "last": "2026-12-24"
     },
     {
