@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-26T21:33:23Z",
+  "generated_at": "2026-12-26T21:39:03Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 42,
-    "month": 177,
-    "total": 600
+    "week": 45,
+    "month": 180,
+    "total": 603
   },
   "top_brands_week": [
     {
@@ -23,11 +23,11 @@
       "count": 2
     },
     {
-      "brand": "Expressive E",
+      "brand": "Chromaphon",
       "count": 1
     },
     {
-      "brand": "Ayrton",
+      "brand": "Low Hiss Systems",
       "count": 1
     }
   ],
@@ -35,7 +35,7 @@
     {
       "category": "프로오디오",
       "count": 28,
-      "pct": 67
+      "pct": 62
     },
     {
       "category": "컨슈머오디오",
@@ -44,20 +44,20 @@
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 9,
-      "pct": 21
+      "count": 11,
+      "pct": 24
     },
     {
       "category": "기타",
-      "count": 5,
-      "pct": 12
+      "count": 6,
+      "pct": 13
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
       "count": 117,
-      "pct": 66
+      "pct": 65
     },
     {
       "category": "컨슈머오디오",
@@ -66,19 +66,19 @@
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 36,
-      "pct": 20
+      "count": 38,
+      "pct": 21
     },
     {
       "category": "기타",
-      "count": 14,
+      "count": 15,
       "pct": 8
     }
   ],
   "latency_hours_month": {
     "median": 24.0,
     "p90": 96.0,
-    "sample": 177
+    "sample": 180
   },
   "source_health": [
     {
@@ -93,8 +93,8 @@
     },
     {
       "host": "gearnews.com",
-      "items": 38,
-      "last": "2026-12-24"
+      "items": 40,
+      "last": "2026-12-25"
     },
     {
       "host": "blog.naver.com",
