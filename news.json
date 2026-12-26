@@ -13,7 +13,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "레코딩소프트웨어",
-    "addedDate": "2026-12-27"
+    "addedDate": "2026-12-27",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fdt7v1i9vyp3mf.cloudfront.net%2Fstyles%2Fheader%2Fs3%2Fimagelibrary%2Fe%2Fexpressive_e_zebra_3_expressive_suite-JkH2d5FWa.IBxZptjL2BnUIZQphWooch.jpeg&w=640&default=1",
+    "imageSource": "body"
   },
   {
     "id": "news-613",
@@ -29,7 +31,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "기타",
-    "addedDate": "2026-12-27"
+    "addedDate": "2026-12-27",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.ayrton.eu%2Fwp-content%2Fuploads%2F2023%2F04%2FRivaleP-2.png&w=640&default=1",
+    "imageSource": "search"
   },
   {
     "id": "news-607",
