@@ -1,5 +1,19 @@
 [
   {
+    "source": "gearnews",
+    "sourceName": "Gearnews",
+    "title": "My Favourite 2026 Highlights in the World of Synths",
+    "link": "https://www.gearnews.com/my-2026-highlights-in-the-world-of-synths/",
+    "sourceDate": "2026-12-27",
+    "date": "2026-12-27",
+    "brand": "",
+    "company": "Gearnews",
+    "category": "레코딩소프트웨어",
+    "isDomestic": false,
+    "evidence": "As 2026 draws to a close, I take a look back at my highlights of the year in the world of synths! The post My Favourite 2026 Highlights in the World of Synths appeared first on gearnews.com .",
+    "fetchedAt": "2026-12-27T14:55+09:00"
+  },
+  {
     "source": "churchproduction",
     "sourceName": "Church Production Magazine",
     "title": "Christmas Is Over. Are You Still Thankful?",
@@ -1383,20 +1397,6 @@
     "category": "레코딩소프트웨어",
     "isDomestic": false,
     "evidence": "Sonuscore’s renowned Lux Orchestral Strings library has just received a free update that introduces some new content and a set of workflow and editing tools that promise to make it faster than ever to build and recall a string setup.",
-    "fetchedAt": "2026-12-21T09:27+09:00"
-  },
-  {
-    "source": "gearnews",
-    "sourceName": "Gearnews",
-    "title": "STIMMVERK, VORLAN, loadNgo: Free Plugins of the Week",
-    "link": "https://www.gearnews.com/stimmverk-free-plugins/",
-    "sourceDate": "2026-12-20",
-    "date": "2026-12-20",
-    "brand": "",
-    "company": "Gearnews",
-    "category": "레코딩소프트웨어",
-    "isDomestic": false,
-    "evidence": "STIMMVERK brings Kraftwerk's robot voices to your DAW, VORLAN is a multi-engine synth, and loadNgo lets you mix and match IRs: Free Plugins of the Week! The post STIMMVERK, VORLAN, loadNgo: Free Plugins of the Week appeared first on gearnews.com .",
     "fetchedAt": "2026-12-21T09:27+09:00"
   }
 ]
