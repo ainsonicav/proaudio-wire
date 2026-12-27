@@ -6,7 +6,17 @@
     <atom:link href="https://news.ainsonic.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>국내외 프로오디오 신제품, 펌웨어 업데이트, 공식 런칭 실시간 소식 피드</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 GMT</lastBuildDate>
+
+    <item>
+      <title>[행사] K&amp;M - 2027 전시 일정 (NAMM·ISE·Prolight + Sound Guangzhou)</title>
+      <link>https://news.ainsonic.com/n/news-621.html</link>
+      <description>König &amp; Meyer가 2027년 주요 전시 참가 일정을 공개했습니다. 1월 26~30일 미국 애너하임 NAMM Show(전시 1월 28~30일, 부스 14708)와 2월 2~5일 스페인 바르셀로나 ISE(부스 7E100)에 참가하며, 5월 27~30일 중국 광저우 Prolight + Sound Guangzhou와 5월 27~29일 인도 뭄바이 PALM Expo 일정도 함께 안내했습니다.</description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-621</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
 
     <item>
       <title>[신제품] Expressive E - Zebra 3 Expressive Suite 프리셋</title>
@@ -179,6 +189,36 @@
     </item>
 
     <item>
+      <title>[신제품] Sonarworks - SoundID VoiceAI K-POP Voices 확장팩</title>
+      <link>https://news.ainsonic.com/n/news-619.html</link>
+      <description>사운드캣이 Sonarworks의 AI 음성 변환 플러그인 SoundID VoiceAI와 K-POP Voices 확장팩을 소개했습니다. DAW 안에서 녹음한 보컬을 다양한 음색으로 바꿔 가이드곡을 만들 수 있고, 하나의 보컬 트랙으로 백킹 보컬과 하모니를 구성하거나 흥얼거린 멜로디를 악기 사운드로 변환하는 용도도 제시했습니다. 확장팩은 실제 아티스트와의 협업과 정당한 보상을 기반으로 제작된 음성 프리셋을 제공한다고 밝혔습니다.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-619</guid>
+      <category>신제품</category>
+      <category>레코딩소프트웨어</category>
+    </item>
+
+    <item>
+      <title>[행사] Church Sound Podcast - 에피소드 156 드럼 컴프레션</title>
+      <link>https://news.ainsonic.com/n/news-622.html</link>
+      <description>Church Sound Podcast 에피소드 156이 공개됐습니다. 진행자들은 다이내믹 레인지를 조절해 드럼이 믹스 안에 제대로 자리 잡도록 돕는 컴프레션 운용 요령을 다뤘습니다. 이 팟캐스트는 DiGiCo와 Shure의 후원으로 제작되며, 예배 음향 현장에서 드럼 채널의 레벨과 질감을 다듬는 실무 참고 자료로 활용할 수 있습니다.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-622</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[행사] Steinberg - VST 30주년 eBook</title>
+      <link>https://news.ainsonic.com/n/news-623.html</link>
+      <description>Sound On Sound와 Steinberg가 Virtual Studio Technology(VST) 포맷 30주년을 기념하는 44페이지 분량의 eBook을 공개했습니다. 1980년대 중반의 구상에서 오늘날의 플러그인 산업을 만든 기술로 발전하기까지의 역사를 다루며, 현재 전용 페이지에서 내려받을 수 있다고 안내했습니다. DAW 플러그인 규격의 발전 과정을 한 번에 살펴보려는 제작자에게 참고 자료가 됩니다.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-623</guid>
+      <category>행사</category>
+      <category>레코딩소프트웨어</category>
+    </item>
+
+    <item>
       <title>[행사] SDVoE - SDVoE Academy 예배·e스포츠 과정 AVIXA CTS 갱신 승인</title>
       <link>https://news.ainsonic.com/n/news-617.html</link>
       <description>SDVoE Alliance의 온라인 교육 과정 2종이 AVIXA CTS 갱신 학점으로 승인됐습니다. 예배 공간과 e스포츠를 다루는 각 과정은 CTS·CTS-D·CTS-I·ANP 자격에 3단위씩 인정됩니다. 예배 과정은 영상 분배와 Dante 오디오, 10G 이더넷을, e스포츠 과정은 지연과 1080p 240Hz 신호를 다룹니다. 두 과정 모두 무료 자기주도형 SDVoE Academy에서 들을 수 있습니다.</description>
@@ -339,6 +379,26 @@
     </item>
 
     <item>
+      <title>[신제품] SoundForce - SFC-5 V3 전용 컨트롤러</title>
+      <link>https://news.ainsonic.com/n/news-620.html</link>
+      <description>사운드캣이 Prophet-5 계열 소프트웨어 신스를 실제 하드웨어처럼 조작하는 SoundForce SFC-5 V3를 소개했습니다. 로터리 노브 33개와 스위치 29개를 포함해 총 73개의 물리적 컨트롤을 갖추고 온보드 디스플레이와 인코더를 새로 더했으며, Arturia·GForce·u-he·Softube의 전용 모드와 양방향 통신을 지원합니다. USB-B 하나로 MIDI와 전원을 공급하며 macOS·Windows·iOS를 지원하고, 가격은 약 80만 원입니다.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-620</guid>
+      <category>신제품</category>
+      <category>기타</category>
+    </item>
+
+    <item>
+      <title>[행사] Recording Academy P&amp;E Wing - Jimmy Jam &amp; Terry Lewis 2027 Grammy Week 헌정</title>
+      <link>https://news.ainsonic.com/n/news-624.html</link>
+      <description>Recording Academy P&amp;E Wing이 2027년 2월 3일 Grammy Week Celebration에서 Jimmy Jam &amp; Terry Lewis를 헌정한다고 발표했습니다. 두 사람은 그래미 5회 수상자이며 Gold·Platinum·Diamond 인증 앨범·싱글이 200장이 넘고, Billboard R&amp;B 1위 26곡과 Hot 100 1위 16곡의 크레딧을 보유했습니다. 2027 그래미 어워드는 2월 7일 로스앤젤레스에서 열립니다.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-624</guid>
+      <category>행사</category>
+      <category>기타</category>
+    </item>
+
+    <item>
       <title>[행사] GLP - MAD MAXX·JDC Burst 1 Wacken 조명</title>
       <link>https://news.ainsonic.com/n/news-616.html</link>
       <description>독일 Wacken Open Air 35회 행사에 GLP MAD MAXX와 JDC Burst 1, WildWash 12가 사용됐습니다. 쌍둥이 메인 무대 날개에 MAD MAXX 16대와 측면 벽에 8대를 배치했고, Louder 무대에는 MAD MAXX 8대와 JDC Burst 1 34대를 더했습니다. MAD MAXX는 750mm 빔과 IP66 등급, 2,500W 소비전력을 갖추고 WildWash 12는 IP65 등급으로 무대 앞쪽에 24대가 놓였습니다.</description>
@@ -346,66 +406,6 @@
       <guid isPermaLink="false">news-616</guid>
       <category>행사</category>
       <category>기타</category>
-    </item>
-
-    <item>
-      <title>[행사] Ayrton - Rivale Profile·Diablo 바티칸 Shalom 2026 조명</title>
-      <link>https://news.ainsonic.com/n/news-613.html</link>
-      <description>바티칸 바오로 6세 알현실에서 열린 Shalom 2026 뮤지컬에 Ayrton 조명이 사용됐습니다. 무대에서 약 45m 떨어진 양쪽 높은 위치에 Rivale Profile 8대를 프런트 라이트로 설치하고, 바닥에는 스팟 모드의 Diablo 10대를 백라이트로 배치했습니다. 무대 양쪽 사이드 조명에는 Nando 502와 Diablo를, 기둥 앞에는 Nando를 두어 공연과 건축 요소를 함께 비췄습니다.</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-613</guid>
-      <category>행사</category>
-      <category>기타</category>
-    </item>
-
-    <item>
-      <title>[업데이트] DiGiCo - Big Thief Somersault Slide 360 투어 FOH·모니터 운용</title>
-      <link>https://news.ainsonic.com/n/news-611.html</link>
-      <description>밴드 Big Thief의 2026년 Somersault Slide 360 투어에서 FOH와 모니터 엔지니어가 DiGiCo Quantum326 Pulse 콘솔을 각각 운용했습니다. FOH는 Mustard와 Spice Rack의 다이나믹 EQ·멀티밴드 컴프레션으로 악기를 곡마다 다르게 처리했고, 모니터는 Nodal Processing으로 채널별 처리를 웨지 믹스마다 따로 보냈습니다. 고정 셋리스트가 없는 공연이라 스냅샷 대신 실시간 조정과 매크로를 활용했습니다.</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-611</guid>
-      <category>업데이트</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] SSL - NAMM 2027 Odyssey·L100 Plus 전시</title>
-      <link>https://news.ainsonic.com/n/news-599.html</link>
-      <description>Solid State Logic이 NAMM 2027에서 Odyssey Future Analogue Console을 처음 선보인다고 알렸습니다. 아날로그 처리와 콘솔 전체 Instant Recall을 결합해 세션 이동 시 설정을 빠르게 불러올 수 있습니다. 라이브용 L100 Plus는 SolidPitch 보컬 튜닝과 KLANG 이머시브 모니터 믹싱 제어를 시연하며, 부스는 18101입니다.</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-599</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] Out of the Box Audio - Stereo Program Tube Equalizer</title>
-      <link>https://news.ainsonic.com/n/news-594.html</link>
-      <description>Out of the Box Audio가 Pultec EQP-1 회로를 바탕으로 한 스테레오 튜브 이퀄라이저 Stereo Program Tube Equalizer 사전 주문을 시작했습니다. 3U 올디스크리트 패시브 방식에 Carnhill 트랜스포머와 Cinemag 인덕터를 쓰고 노이즈 플로어는 -89dB입니다. 전면 패널 설정을 소프트웨어와 DAW 플러그인으로 불러올 수 있으며, 첫 30대는 4,000달러, 정가는 5,000달러로 2027년 4월 배송 예정입니다.</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-594</guid>
-      <category>신제품</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] L-Acoustics - Creative Studio Network (L-ISA)</title>
-      <link>https://news.ainsonic.com/n/news-573.html</link>
-      <description>L-Acoustics가 L-ISA 몰입형 오디오 제작을 위한 전 세계 스튜디오 네트워크를 출범했습니다. 참여 스튜디오는 전면 5채널과 서라운드 4채널 이상 모니터링, L-ISA 처리 하드웨어 또는 소프트웨어, 인증 엔지니어 1명 이상을 갖춰야 합니다. 작곡과 믹싱 단계에서 공간 음향을 스피커로 확인하고 공연장 시스템으로 세션을 넘길 수 있으며, 프랑스·독일·영국·미국의 창립 멤버 6곳으로 시작했습니다.</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-573</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[업데이트] Powersoft - SkyCinema Aviation 전용 오디오 시스템 협약</title>
-      <link>https://news.ainsonic.com/n/news-574.html</link>
-      <description>Powersoft가 SkyCinema Aviation과 개인 항공 시장용 오디오 시스템 공급·통합을 위한 독점 다년 계약을 맺었습니다. Powersoft 앰프와 처리 기술에 K-array 스피커와 서브우퍼를 결합해 배경음악부터 Dolby Atmos 영화 환경까지 구성합니다. 현재 항공기 6대가 계약됐고 첫 설치는 2027년 2분기 완료 예정이며, 개조와 신규 완성 항공기를 모두 대상으로 합니다.</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-574</guid>
-      <category>업데이트</category>
-      <category>프로오디오</category>
     </item>
 
   </channel>
