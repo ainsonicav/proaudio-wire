@@ -1,0 +1,72 @@
+[
+  {
+    "date": "2026-12-24",
+    "sourceDate": "2026-12-24",
+    "company": "TEAC (TASCAM)",
+    "brand": "TASCAM",
+    "productName": "Sonicview Rack·Sonicview Matrix App",
+    "type": "신제품",
+    "summary": "TASCAM이 방송용 오디오 라우팅 매트릭스 믹서 Sonicview Rack과 N-1 매트릭스 앱 Sonicview Matrix App을 발표했습니다. 4U 랙 본체는 아날로그 16입력·16출력과 리던던트 Dante 64입력·64출력을 갖추고, 96kHz FPGA 믹싱 엔진으로 아날로그 입출력 지연 0.51ms를 냅니다. Matrix App은 최대 32×24 매트릭스 설정을 지원해 방송 N-1과 홀 설비 음향에 쓸 수 있습니다.",
+    "link": "https://www.nikkan.co.jp/releases/view/232083",
+    "evidence": "TASCAMは、オーディオルーティングマトリクスミキサー『TASCAM Sonicview Rack』およびN-1マトリクスアプリ『TASCAM Sonicview Matrix App』を発売いたします。",
+    "status": "published",
+    "isDomestic": false,
+    "category": "프로오디오"
+  },
+  {
+    "date": "2026-12-22",
+    "sourceDate": "2026-12-22",
+    "company": "MVM Distribution",
+    "brand": "Sontronics",
+    "productName": "MVM Distribution 한국 유통 파트너십",
+    "type": "업데이트",
+    "summary": "영국 마이크 제조사 Sontronics가 MVM Distribution과 한국 유통 파트너십을 맺었습니다. 국내 고객은 MVM과 작곡가의 미디가게 등 공인 판매망을 통해 Sontronics 마이크를 구입할 수 있게 됐습니다. 양사는 제품 시연과 교육, 기술 지원 행사도 함께 추진할 계획입니다. 스튜디오·라이브·방송용 마이크를 국내에서 구하고 지원받는 길이 넓어졌습니다.",
+    "link": "https://sontronics.com/blogs/news/sontronics-mvm-distribution-south-korea",
+    "evidence": "British microphone manufacturer Sontronics is proud to announce a new distribution partnership with MVM Distribution",
+    "status": "published",
+    "isDomestic": true,
+    "category": "프로오디오"
+  },
+  {
+    "date": "2026-12-23",
+    "sourceDate": "2026-12-23",
+    "company": "ProSoundWeb",
+    "brand": "ProSoundWeb",
+    "productName": "위상·극성 기술 해설 (Phase & Polarity)",
+    "type": "업데이트",
+    "summary": "ProSoundWeb이 위상과 극성의 차이를 그림으로 풀어 설명하는 기술 해설을 실었습니다. 극성은 플러스와 마이너스가 뒤집히는 것이고, 위상은 360도 주기 안에서 주파수가 어느 위치에 있는지를 뜻한다고 구분합니다. 같은 신호를 위상과 극성이 맞게 합치면 6dB가 오르고, 어긋나면 상쇄되는 과정을 수치로 보여줍니다. 스피커 정렬과 마이크 배치 점검에 참고할 내용입니다.",
+    "link": "https://www.prosoundweb.com/phase-polarity-causes-and-effects-differences-consequences/",
+    "evidence": "Polarity and Phase — these terms are often used as if they mean the same thing. They are not.",
+    "status": "published",
+    "isDomestic": false,
+    "category": "프로오디오"
+  },
+  {
+    "date": "2026-12-22",
+    "sourceDate": "2026-12-22",
+    "company": "Sound Devices",
+    "brand": "Sound Devices",
+    "productName": "Franc Le Moignan 기술영업 매니저 선임",
+    "type": "업데이트",
+    "summary": "Sound Devices가 Franc Le Moignan을 기술영업 매니저로 선임했습니다. 그는 25년 넘게 라이브 공연과 투어 현장에서 FOH·모니터 엔지니어로 일했고, 최근에는 Solotech UK에서 프로젝트 매니저와 사운드 엔지니어를 맡았습니다. 새 역할에서는 Astral 무선 시스템을 비롯한 Sound Devices 제품을 쓰는 고객과 파트너를 지원합니다. 현장 경험을 영업 지원에 붙인 인사입니다.",
+    "link": "https://www.prosoundweb.com/franc-le-moignan-joins-sound-devices-as-technical-sales-manager/",
+    "evidence": "Franc Le Moignan has been named technical sales manager for Sound Devices.",
+    "status": "published",
+    "isDomestic": false,
+    "category": "기타"
+  },
+  {
+    "date": "2026-12-22",
+    "sourceDate": "2026-12-22",
+    "company": "Blustream·Kordz Group",
+    "brand": "Blustream",
+    "productName": "Kordz Group 전략 파트너십·경영진 인수",
+    "type": "업데이트",
+    "summary": "AV 분배·신호 관리 업체 Blustream이 경영진 인수와 Kordz Group의 전략 투자를 발표했습니다. 창업자 Michael Henriksen이 AV 업계 50년 만에 은퇴를 준비하면서 기존 경영진이 Kordz Group과 함께 회사를 소유하게 됩니다. 두 브랜드는 독립적으로 운영되며 제품과 판매망도 그대로 유지합니다. 케이블·연결과 신호 관리 기술을 함께 키우는 구조입니다.",
+    "link": "https://www.kordz.com/media-release/blustream-enters-next-phase-of-growth-through-planned-management-succession-and-strategic-partnership-with-kordz-group/",
+    "evidence": "Blustream’s existing management team will take ownership of the business alongside strategic investor Kordz Group",
+    "status": "published",
+    "isDomestic": false,
+    "category": "기타"
+  }
+]
