@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-27T21:41:44Z",
+  "generated_at": "2026-12-27T23:37:40Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 52,
-    "month": 180,
-    "total": 611
+    "week": 57,
+    "month": 185,
+    "total": 616
   },
   "top_brands_week": [
     {
@@ -27,14 +27,14 @@
       "count": 2
     },
     {
-      "brand": "Sonarworks",
+      "brand": "Sontronics",
       "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 31,
+      "count": 34,
       "pct": 60
     },
     {
@@ -45,18 +45,18 @@
     {
       "category": "레코딩소프트웨어",
       "count": 13,
-      "pct": 25
+      "pct": 23
     },
     {
       "category": "기타",
-      "count": 8,
-      "pct": 15
+      "count": 10,
+      "pct": 18
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 119,
+      "count": 122,
       "pct": 66
     },
     {
@@ -67,23 +67,23 @@
     {
       "category": "레코딩소프트웨어",
       "count": 39,
-      "pct": 22
+      "pct": 21
     },
     {
       "category": "기타",
-      "count": 17,
-      "pct": 9
+      "count": 19,
+      "pct": 10
     }
   ],
   "latency_hours_month": {
     "median": 48.0,
-    "p90": 96.0,
-    "sample": 180
+    "p90": 120.0,
+    "sample": 185
   },
   "source_health": [
     {
       "host": "prosoundweb.com",
-      "items": 217,
+      "items": 219,
       "last": "2026-12-24"
     },
     {

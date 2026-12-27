@@ -49,6 +49,16 @@
     </item>
 
     <item>
+      <title>[신제품] TASCAM - Sonicview Rack·Sonicview Matrix App</title>
+      <link>https://news.ainsonic.com/n/news-626.html</link>
+      <description>TASCAM이 방송용 오디오 라우팅 매트릭스 믹서 Sonicview Rack과 N-1 매트릭스 앱 Sonicview Matrix App을 발표했습니다. 4U 랙 본체는 아날로그 16입력·16출력과 리던던트 Dante 64입력·64출력을 갖추고, 96kHz FPGA 믹싱 엔진으로 아날로그 입출력 지연 0.51ms를 냅니다. Matrix App은 최대 32×24 매트릭스 설정을 지원해 방송 N-1과 홀 설비 음향에 쓸 수 있습니다.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-626</guid>
+      <category>신제품</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
       <title>[업데이트] AtlasIED - Aimline ALX-24D·Atmosphere AZMP8-D 성당 음향 개편</title>
       <link>https://news.ainsonic.com/n/news-607.html</link>
       <description>미국 Guthrie의 St. Mary Catholic Church가 104주년을 맞아 AtlasIED 장비로 본당 음향을 개편했습니다. 잔향이 심한 공간 양쪽에 디지털 스티어러블 컬럼 어레이 Aimline ALX-24D 2대를 맞춤 도장해 설치하고, Dante 지원 Atmosphere AZMP8-D(8존 DSP·1200W 앰프 내장)로 단일 랙에 통합했습니다. 성구실에는 4.3인치 컨트롤러 C-T4를 두어 후면 성가대 발코니까지 음성 명료도를 확보했습니다.</description>
@@ -94,6 +104,16 @@
       <description>태국 파타야의 약 25,000㎡ 리조트에 JBL Professional 스피커와 Crown 앰프, AMX 제어를 조합한 음향 시스템이 구축됐습니다. 실내에는 Control 시리즈, 야외에는 전천후 AWC 시리즈, 행사 공간에는 PRX915와 PRX918XLF를 배치했습니다. AMX MU-2300 컨트롤러와 터치패널로 직원이 공간별 음향을 직접 운용하는 구조입니다.</description>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">news-598</guid>
+      <category>업데이트</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[업데이트] ProSoundWeb - 위상·극성 기술 해설 (Phase &amp; Polarity)</title>
+      <link>https://news.ainsonic.com/n/news-627.html</link>
+      <description>ProSoundWeb이 위상과 극성의 차이를 그림으로 풀어 설명하는 기술 해설을 실었습니다. 극성은 플러스와 마이너스가 뒤집히는 것이고, 위상은 360도 주기 안에서 주파수가 어느 위치에 있는지를 뜻한다고 구분합니다. 같은 신호를 위상과 극성이 맞게 합치면 6dB가 오르고, 어긋나면 상쇄되는 과정을 수치로 보여줍니다. 스피커 정렬과 마이크 배치 점검에 참고할 내용입니다.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-627</guid>
       <category>업데이트</category>
       <category>프로오디오</category>
     </item>
@@ -186,6 +206,36 @@
       <guid isPermaLink="false">news-589</guid>
       <category>신제품</category>
       <category>레코딩소프트웨어</category>
+    </item>
+
+    <item>
+      <title>[업데이트] Sontronics - MVM Distribution 한국 유통 파트너십</title>
+      <link>https://news.ainsonic.com/n/news-625.html</link>
+      <description>영국 마이크 제조사 Sontronics가 MVM Distribution과 한국 유통 파트너십을 맺었습니다. 국내 고객은 MVM과 작곡가의 미디가게 등 공인 판매망을 통해 Sontronics 마이크를 구입할 수 있게 됐습니다. 양사는 제품 시연과 교육, 기술 지원 행사도 함께 추진할 계획입니다. 스튜디오·라이브·방송용 마이크를 국내에서 구하고 지원받는 길이 넓어졌습니다.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-625</guid>
+      <category>업데이트</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[업데이트] Sound Devices - Franc Le Moignan 기술영업 매니저 선임</title>
+      <link>https://news.ainsonic.com/n/news-628.html</link>
+      <description>Sound Devices가 Franc Le Moignan을 기술영업 매니저로 선임했습니다. 그는 25년 넘게 라이브 공연과 투어 현장에서 FOH·모니터 엔지니어로 일했고, 최근에는 Solotech UK에서 프로젝트 매니저와 사운드 엔지니어를 맡았습니다. 새 역할에서는 Astral 무선 시스템을 비롯한 Sound Devices 제품을 쓰는 고객과 파트너를 지원합니다. 현장 경험을 영업 지원에 붙인 인사입니다.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-628</guid>
+      <category>업데이트</category>
+      <category>기타</category>
+    </item>
+
+    <item>
+      <title>[업데이트] Blustream - Kordz Group 전략 파트너십·경영진 인수</title>
+      <link>https://news.ainsonic.com/n/news-629.html</link>
+      <description>AV 분배·신호 관리 업체 Blustream이 경영진 인수와 Kordz Group의 전략 투자를 발표했습니다. 창업자 Michael Henriksen이 AV 업계 50년 만에 은퇴를 준비하면서 기존 경영진이 Kordz Group과 함께 회사를 소유하게 됩니다. 두 브랜드는 독립적으로 운영되며 제품과 판매망도 그대로 유지합니다. 케이블·연결과 신호 관리 기술을 함께 키우는 구조입니다.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-629</guid>
+      <category>업데이트</category>
+      <category>기타</category>
     </item>
 
     <item>
@@ -356,56 +406,6 @@
       <guid isPermaLink="false">news-581</guid>
       <category>신제품</category>
       <category>레코딩소프트웨어</category>
-    </item>
-
-    <item>
-      <title>[신제품] Vienna Symphonic Library - Lyrics Choir – Tenors</title>
-      <link>https://news.ainsonic.com/n/news-582.html</link>
-      <description>Vienna Symphonic Library가 가사를 입력해 노래로 연주하는 샘플 기반 합창 악기 Lyrics Choir – Tenors를 출시했습니다. 네 파트로 계획된 시리즈의 첫 제품으로 영어·독일어·라틴어 가사를 음절 단위로 나눠 음성 기호로 변환하며, 건반을 누를 때마다 다음 음절이 재생됩니다. 전체 합창단은 43명으로 구성됐고 스탠드얼론과 AU·VST·VST3·AAX Native 플러그인으로 사용할 수 있습니다.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-582</guid>
-      <category>신제품</category>
-      <category>레코딩소프트웨어</category>
-    </item>
-
-    <item>
-      <title>[업데이트] 1010music - bento 베타 펌웨어 1.7.7</title>
-      <link>https://news.ainsonic.com/n/news-583.html</link>
-      <description>1010music이 데스크톱 제작 장비 bento용 베타 펌웨어 1.7.7을 공개했습니다. 새로 도입된 플러그인 SDK로 만든 플러그인이 버튼 기능을 활용할 수 있고, 플러그인은 샌드박스 영역에서 실행돼 충돌해도 전체 시스템이 멈추지 않습니다. MIDI·오디오 트랙 FX와 새 아르페지에이터 기능, 비트 크러셔 이펙트가 추가됐으며 USB 오디오 기기는 기존 48kHz에 더해 44.1kHz도 지원합니다.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-583</guid>
-      <category>업데이트</category>
-      <category>기타</category>
-    </item>
-
-    <item>
-      <title>[신제품] SoundForce - SFC-5 V3 전용 컨트롤러</title>
-      <link>https://news.ainsonic.com/n/news-620.html</link>
-      <description>사운드캣이 Prophet-5 계열 소프트웨어 신스를 실제 하드웨어처럼 조작하는 SoundForce SFC-5 V3를 소개했습니다. 로터리 노브 33개와 스위치 29개를 포함해 총 73개의 물리적 컨트롤을 갖추고 온보드 디스플레이와 인코더를 새로 더했으며, Arturia·GForce·u-he·Softube의 전용 모드와 양방향 통신을 지원합니다. USB-B 하나로 MIDI와 전원을 공급하며 macOS·Windows·iOS를 지원하고, 가격은 약 80만 원입니다.</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-620</guid>
-      <category>신제품</category>
-      <category>기타</category>
-    </item>
-
-    <item>
-      <title>[행사] Recording Academy P&amp;E Wing - Jimmy Jam &amp; Terry Lewis 2027 Grammy Week 헌정</title>
-      <link>https://news.ainsonic.com/n/news-624.html</link>
-      <description>Recording Academy P&amp;E Wing이 2027년 2월 3일 Grammy Week Celebration에서 Jimmy Jam &amp; Terry Lewis를 헌정한다고 발표했습니다. 두 사람은 그래미 5회 수상자이며 Gold·Platinum·Diamond 인증 앨범·싱글이 200장이 넘고, Billboard R&amp;B 1위 26곡과 Hot 100 1위 16곡의 크레딧을 보유했습니다. 2027 그래미 어워드는 2월 7일 로스앤젤레스에서 열립니다.</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-624</guid>
-      <category>행사</category>
-      <category>기타</category>
-    </item>
-
-    <item>
-      <title>[행사] GLP - MAD MAXX·JDC Burst 1 Wacken 조명</title>
-      <link>https://news.ainsonic.com/n/news-616.html</link>
-      <description>독일 Wacken Open Air 35회 행사에 GLP MAD MAXX와 JDC Burst 1, WildWash 12가 사용됐습니다. 쌍둥이 메인 무대 날개에 MAD MAXX 16대와 측면 벽에 8대를 배치했고, Louder 무대에는 MAD MAXX 8대와 JDC Burst 1 34대를 더했습니다. MAD MAXX는 750mm 빔과 IP66 등급, 2,500W 소비전력을 갖추고 WildWash 12는 IP65 등급으로 무대 앞쪽에 24대가 놓였습니다.</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-616</guid>
-      <category>행사</category>
-      <category>기타</category>
     </item>
 
   </channel>
