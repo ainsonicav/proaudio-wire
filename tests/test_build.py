@@ -19,6 +19,7 @@ from pathlib import Path
 import conftest_helper  # noqa: F401  (scripts/ 를 sys.path에 추가)
 
 import build  # noqa: E402
+import pages  # noqa: E402
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
@@ -318,6 +319,23 @@ class CliIntegrationTests(unittest.TestCase):
         saved = json.loads(self.news_path.read_text(encoding="utf-8"))
         self.assertEqual(len(saved), 1)  # 추가되지 않음(원문 중복)
         self.assertEqual(self._gh_output_values().get("added_count"), "0")
+
+
+class ArticleCtaBannerTests(unittest.TestCase):
+    """모든 기사 페이지 하단에 비대면 진단 CTA 배너가 UTM 링크와 함께 들어가는지 검사."""
+
+    def test_render_page_has_cta_banner_with_utm_link(self):
+        html = pages.render_page(make_item(id="news-1", pub=_ymd(_today())), [])
+        self.assertIn('class="cta-banner"', html)
+        self.assertIn("우리 공간 하울링·울림, 장비 교체 전에 48시간 비대면 진단부터 받아보세요.", html)
+        self.assertIn(
+            'href="https://www.ainsonic.com/?utm_source=news&amp;utm_medium=article_cta#remote-inq" '
+            'target="_blank" rel="noopener">아인소닉 비대면 음향 컨설팅 신청</a>', html)
+        self.assertLess(html.index('class="cta-banner"'), html.index("</article>"))
+        # 정책: 상호는 '아인소닉'만, 카드 추가금·현금 할인 문구 금지
+        self.assertNotIn("주식회사", html)
+        self.assertNotIn("카드 추가", html)
+        self.assertNotIn("현금 할인", html)
 
 
 if __name__ == "__main__":
