@@ -1,5 +1,47 @@
 [
   {
+    "source": "gearnews",
+    "sourceName": "Gearnews",
+    "title": "Get Your Hands on Kai Tracid’s TB-303 as a Free Plugin",
+    "link": "https://www.gearnews.com/kai-tracids-tb-303-synth/",
+    "sourceDate": "2026-12-28",
+    "date": "2026-12-28",
+    "brand": "",
+    "company": "Gearnews",
+    "category": "레코딩소프트웨어",
+    "isDomestic": false,
+    "evidence": "What could be better than a free Roland TB-303 plugin? How about one that models acid trance artist Kai Tracid’s TB-303? The post Get Your Hands on Kai Tracid’s TB-303 as a Free Plugin appeared first on gearnews.com .",
+    "fetchedAt": "2026-12-28T10:17+09:00"
+  },
+  {
+    "source": "gearnews",
+    "sourceName": "Gearnews",
+    "title": "2026 in Review: The Year Vibe-Coding Broke the Software Industry",
+    "link": "https://www.gearnews.com/2026-in-review-the-year-vibe-coding-synth/",
+    "sourceDate": "2026-12-28",
+    "date": "2026-12-28",
+    "brand": "",
+    "company": "Gearnews",
+    "category": "레코딩소프트웨어",
+    "isDomestic": false,
+    "evidence": "Looking back at the year 2026, Adam ponders the vibe-coding music production plugin onslaught and wonders what comes next. The post 2026 in Review: The Year Vibe-Coding Broke the Software Industry appeared first on gearnews.com .",
+    "fetchedAt": "2026-12-28T10:17+09:00"
+  },
+  {
+    "source": "soundcat",
+    "sourceName": "사운드캣 제품소식",
+    "title": "[신제품 출시] 첫 곡을 고르는 3분, xDuoo MT-02·MT-04 진공관 헤드폰 앰프 국내 정식 출시",
+    "link": "https://soundcat.co.kr/product_news/?idx=177426479&bmode=view",
+    "sourceDate": "2026-12-28",
+    "date": "2026-12-28",
+    "brand": "",
+    "company": "사운드캣",
+    "category": "프로오디오",
+    "isDomestic": true,
+    "evidence": "",
+    "fetchedAt": "2026-12-28T10:17+09:00"
+  },
+  {
     "source": "soundonsound",
     "sourceName": "Sound on Sound",
     "title": "IK Multimedia announce Parametric Tonex Tone Partner Collections",
@@ -1356,47 +1398,5 @@
     "isDomestic": true,
     "evidence": "",
     "fetchedAt": "2026-12-21T19:46+09:00"
-  },
-  {
-    "source": "brand-sennheiser",
-    "sourceName": "Sennheiser",
-    "title": "Sennheiser and Neumann welcome the next generation of audio professionals in the North East",
-    "link": "https://newsroom.sennheiser.com/sennheiser-and-neumann-welcome-the-next-generation-of-audio-professionals-in-the-north-east",
-    "sourceDate": "2026-12-21",
-    "date": "2026-12-21",
-    "brand": "Sennheiser",
-    "company": "Sennheiser",
-    "category": "프로오디오",
-    "isDomestic": false,
-    "evidence": "",
-    "fetchedAt": "2026-12-21T19:46+09:00"
-  },
-  {
-    "source": "brand-ayrton",
-    "sourceName": "Ayrton",
-    "title": "Ayrton lights up Shalom 2026 at the Vatican",
-    "link": "https://www.ayrton.eu/live/shalom2026/",
-    "sourceDate": "2026-12-21",
-    "date": "2026-12-21",
-    "brand": "Ayrton",
-    "company": "Ayrton",
-    "category": "프로오디오",
-    "isDomestic": false,
-    "evidence": "As part of Shalom 2026, the Paul VI Audience Hall in the Vatican hosted a musical performed by a Brazilian company, in the presence of the Holy [&#8230;]",
-    "fetchedAt": "2026-12-21T19:47+09:00"
-  },
-  {
-    "source": "brand-glp",
-    "sourceName": "GLP",
-    "title": "GLP MAD MAXX and AND JDC Burst 1 carry the visual look of Wacken Open Air’s 35th edition",
-    "link": "https://glp.de/en/news/news-stories/glp-mad-maxx-and-and-jdc-burst-1-carry-the-visual-look-of-wacken-open-airs-35th-edition",
-    "sourceDate": "2026-12-21",
-    "date": "2026-12-21",
-    "brand": "GLP",
-    "company": "GLP",
-    "category": "프로오디오",
-    "isDomestic": false,
-    "evidence": "Lighting designer Jerry Appelt put 16 MAD MAXX across the wings and 8 on the sidewalls of the twin side-by-side main stages Faster and Harder, brought the WildWash 12 into the floor package for the first time, and built a JDC Burst 1 matrix behind the festival’s skull for four lineup announcement shows. The Louder Stage featured further 8 MAD MAXX and 34 JDC Burst 1",
-    "fetchedAt": "2026-12-21T19:47+09:00"
   }
 ]
