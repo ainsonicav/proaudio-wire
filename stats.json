@@ -1,73 +1,73 @@
 {
-  "generated_at": "2026-12-28T21:55:54Z",
+  "generated_at": "2026-12-28T23:34:19Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 48,
-    "month": 191,
-    "total": 622
+    "week": 54,
+    "month": 197,
+    "total": 628
   },
   "top_brands_week": [
     {
       "brand": "ProSoundWeb",
-      "count": 3
+      "count": 5
+    },
+    {
+      "brand": "Church Sound Podcast",
+      "count": 2
     },
     {
       "brand": "Steinberg",
       "count": 2
     },
     {
-      "brand": "JMK Music Pedals",
+      "brand": "PunQtum",
       "count": 1
     },
     {
-      "brand": "Lemus",
-      "count": 1
-    },
-    {
-      "brand": "Gearnews",
+      "brand": "xDuoo",
       "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 26,
-      "pct": 54
+      "count": 31,
+      "pct": 57
     },
     {
       "category": "컨슈머오디오",
-      "count": 0,
-      "pct": 0
+      "count": 1,
+      "pct": 2
     },
     {
       "category": "레코딩소프트웨어",
       "count": 16,
-      "pct": 33
+      "pct": 30
     },
     {
       "category": "기타",
       "count": 6,
-      "pct": 12
+      "pct": 11
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 125,
-      "pct": 65
+      "count": 130,
+      "pct": 66
     },
     {
       "category": "컨슈머오디오",
-      "count": 5,
+      "count": 6,
       "pct": 3
     },
     {
       "category": "레코딩소프트웨어",
       "count": 42,
-      "pct": 22
+      "pct": 21
     },
     {
       "category": "기타",
@@ -78,13 +78,13 @@
   "latency_hours_month": {
     "median": 48.0,
     "p90": 120.0,
-    "sample": 191
+    "sample": 197
   },
   "source_health": [
     {
       "host": "prosoundweb.com",
-      "items": 221,
-      "last": "2026-12-24"
+      "items": 225,
+      "last": "2026-12-28"
     },
     {
       "host": "soundonsound.com",
@@ -98,8 +98,8 @@
     },
     {
       "host": "blog.naver.com",
-      "items": 31,
-      "last": "2026-12-22"
+      "items": 32,
+      "last": "2026-12-28"
     },
     {
       "host": "gearspace.com",
@@ -108,8 +108,8 @@
     },
     {
       "host": "soundcat.co.kr",
-      "items": 21,
-      "last": "2026-12-22"
+      "items": 22,
+      "last": "2026-12-28"
     },
     {
       "host": "avnetwork.com",
