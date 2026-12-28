@@ -327,11 +327,15 @@ class ArticleCtaBannerTests(unittest.TestCase):
     def test_render_page_has_cta_banner_with_utm_link(self):
         html = pages.render_page(make_item(id="news-1", pub=_ymd(_today())), [])
         self.assertIn('class="cta-banner"', html)
-        self.assertIn("우리 공간 하울링·울림, 장비 교체 전에 48시간 비대면 진단부터 받아보세요.", html)
+        self.assertIn("우리 공간 하울링·울림, 장비 교체 전에 영업일 기준 48시간 내 비대면 진단부터 받아보세요.", html)
         self.assertIn(
             'href="https://www.ainsonic.com/?utm_source=news&amp;utm_medium=article_cta#remote-inq" '
-            'target="_blank" rel="noopener">아인소닉 비대면 음향 컨설팅 신청</a>', html)
+            'target="_blank" rel="noopener">사진 3장으로 개선안 3개 받기(영업일 48시간)</a>', html)
         self.assertLess(html.index('class="cta-banner"'), html.index("</article>"))
+        # CTA는 기사 본문(요약·근거) 직후, 원문 출처 링크·구독 박스보다 먼저
+        self.assertLess(html.index('class="summary"'), html.index('class="cta-banner"'))
+        self.assertLess(html.index('class="cta-banner"'), html.index("원문 출처 보기"))
+        self.assertLess(html.index('class="cta-banner"'), html.index('class="sub-box"'))
         # 정책: 상호는 '아인소닉'만, 카드 추가금·현금 할인 문구 금지
         self.assertNotIn("주식회사", html)
         self.assertNotIn("카드 추가", html)
