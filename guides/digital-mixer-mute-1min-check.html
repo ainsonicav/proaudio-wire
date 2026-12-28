@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>믹서 무음, 뮤트·라우팅 1분 점검 — 행사 전 사고 예방 가이드 | 프로오디오뉴스 PRO AUDIO WIRE</title>
+<meta name="description" content="디지털 믹서는 버튼 하나(Mute Group·DCA·Layer) 때문에 전체가 조용해질 수 있습니다. 행사 전 1분 점검 3줄과 백업 씬 복구법으로 사고를 예방하세요.">
+<link rel="canonical" href="https://news.ainsonic.com/guides/digital-mixer-mute-1min-check.html">
+<link rel="alternate" type="application/rss+xml" title="프로오디오뉴스 PRO AUDIO WIRE" href="https://news.ainsonic.com/rss.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="프로오디오뉴스 PRO AUDIO WIRE">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="믹서 무음, 뮤트·라우팅 1분 점검 — 행사 전 사고 예방 가이드">
+<meta property="og:description" content="디지털 믹서는 버튼 하나(Mute Group·DCA·Layer) 때문에 전체가 조용해질 수 있습니다. 행사 전 1분 점검 3줄과 백업 씬 복구법으로 사고를 예방하세요.">
+<meta property="og:url" content="https://news.ainsonic.com/guides/digital-mixer-mute-1min-check.html">
+<meta property="og:image" content="https://news.ainsonic.com/og.jpg">
+<meta property="article:published_time" content="2026-12-28">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "디지털 믹서 페이더가 올라가 있는데도 소리가 안 나는 이유는 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mute Group·DCA·Master LR Mute가 켜져 있거나, 현재 화면이 다른 레이어(Layer)이거나, 채널이 Main LR 출력으로 Assign되어 있지 않은 경우가 가장 흔합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "디지털 믹서 설정이 꼬였을 때 가장 빠른 복구 방법은 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "행사 전 평상시 정상 작동 상태를 표준 프리셋(백업 씬, Scene)으로 미리 저장해 두고 복구하세요. 단, 라이브 진행 중 씬 리콜 시 오디오가 순간 끊길 수 있으니 주의가 필요합니다."
+      }
+    }
+  ]
+}
+</script>
+<style>
+body{margin:0;background:#f8fafc;color:#0f172a;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;line-height:1.75;word-break:keep-all;overflow-wrap:anywhere}
+header{background:#fff;border-bottom:1px solid #e2e8f0}
+.hd{max-width:760px;margin:0 auto;padding:.85rem 1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.hd>a{color:#9F1239;font-weight:800;text-decoration:none;letter-spacing:-.01em;display:inline-flex;min-height:44px;align-items:center}
+.hd nav a{font-size:.85rem;color:#475569;text-decoration:none;margin-left:1rem;font-weight:600}
+.hd nav a:hover{color:#e11d48}
+main{max-width:760px;margin:0 auto;padding:1.5rem 1rem 3rem}
+.meta{font-size:.85rem;color:#64748b;margin:0}
+.badge{display:inline-block;background:#ffe4e6;color:#be123c;font-weight:700;font-size:.75rem;padding:.1rem .5rem;border-radius:4px;margin-right:.4rem}
+h1{font-size:1.6rem;line-height:1.35;margin:.5rem 0 1.2rem;letter-spacing:-.01em}
+h2{font-size:1.15rem;line-height:1.4;margin:2rem 0 .6rem;padding-top:.2rem}
+p{margin:.8rem 0}
+ul,ol{padding-left:1.3rem;margin:.8rem 0}
+li{margin:.4rem 0}
+code{background:#f1f5f9;border:1px solid #e2e8f0;border-radius:4px;padding:.05em .35em;font-size:.9em}
+.cta-band{box-sizing:border-box;margin:2.2rem 0 0;padding:1.4rem 1.2rem;background:#fff;border:1px solid #cbd5e1;border-top:4px solid #e11d48;border-radius:12px;color:#0f172a;font-size:16px;line-height:1.6}
+.cta-band-title{margin:0 0 .4rem;color:#0f172a;font-size:1.2rem;font-weight:700;line-height:1.35}
+.cta-band-desc{margin:0 0 .8rem;color:#334155;font-size:1rem}
+.cta-band-price{margin:0 0 1rem;color:#9f1239;font-weight:700;font-size:.95rem}
+.cta-band-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.cta-band-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.6rem 1.2rem;border-radius:8px;font-size:1rem;font-weight:700;line-height:1.35;text-align:center;text-decoration:none;box-sizing:border-box}
+.cta-band-btn--primary{background:#9f1239;border:1.5px solid #9f1239;color:#fff}
+.cta-band-btn:focus-visible{outline:3px solid #9f1239;outline-offset:2px}
+.tags{list-style:none;padding:0;margin:2rem 0 0;display:flex;flex-wrap:wrap;gap:.4rem}
+.tags li{margin:0}
+.tags span{display:inline-block;background:#f1f5f9;border:1px solid #e2e8f0;color:#334155;border-radius:999px;padding:.2rem .7rem;font-size:.8rem}
+.back-links{margin:2rem 0 0;font-size:.9rem}
+.back-links a{color:#9f1239;font-weight:600;text-decoration:none;margin-right:1rem}
+footer{text-align:center;font-size:.8rem;color:#94a3b8;padding:1.5rem 1rem;border-top:1px solid #e2e8f0}
+footer a{color:#64748b}
+@media (max-width:640px){.cta-band-actions{flex-direction:column}.cta-band-btn{width:100%}h1{font-size:1.4rem}}
+</style>
+<script src="/analytics.js" defer></script>
+</head>
+<body>
+<header><div class="hd"><a href="/" title="프로오디오뉴스 PRO AUDIO WIRE">PRO AUDIO WIRE</a><nav><a href="/">뉴스 홈</a><a href="/guides/">가이드</a></nav></div></header>
+<main>
+<article>
+<p class="meta"><span class="badge">가이드</span><time datetime="2026-12-28">2026-12-28</time></p>
+<h1>믹서 무음, 뮤트·라우팅 1분 점검 — 행사 전 사고 예방 가이드</h1>
+<p>아날로그 믹서와 달리 디지털 믹서는 페이더가 올라가 있어도 <strong>버튼 하나(Mute Group · DCA · Layer)</strong> 때문에 전체가 조용해질 수 있습니다. 실제 행사 직전에는 긴 매뉴얼을 읽을 여유가 없으므로, 아래 <strong>1분 점검 3줄</strong>을 방송실 모니터 옆에 미리 붙여 두세요.</p>
+<h2>1분 긴급 점검 3줄 (모니터 옆 부착용)</h2>
+<ol><li><strong>입력 불 들어오나?</strong> → 마이크에 말을 걸었을 때 채널 레벨 미터가 움직이는지 확인.</li><li><strong>전체 Mute 꺼졌나?</strong> → <code>Mute Group</code>, <code>DCA</code>, <code>Master LR Mute</code> 표시등이 켜져 있는지 확인.</li><li><strong>레이어·Main LR 맞나?</strong> → 현재 화면이 올바른 입력/출력 레이어인지, 해당 채널이 <strong>Main LR</strong>로 보내졌는지 확인.</li></ol>
+<h2>그래도 소리가 안 날 때 — 백업 씬(Scene) 복구</h2>
+<p>위 3줄로 해결되지 않고 설정이 크게 꼬였다면, <strong>행사 전에 백업 씬 저장 여부를 먼저 확인</strong>한 뒤 저장해 둔 <strong>표준 프리셋(백업 씬)</strong>을 불러와 복구하세요. <em>(※ 행사·예배 진행 중 씬 리콜 시 소리가 순간 끊길 수 있으니 주의하세요.)</em></p>
+<h2>담당자 교체 전 미리 막는 법</h2>
+<p>행사 직전에 검색해서 고치는 것보다, <strong>표준 프리셋 백업 + 5분 체크리스트 + 담당자 2시간 실습</strong>으로 사전 예방하는 것이 훨씬 안전합니다.</p>
+<section class="cta-band" aria-labelledby="cta-band-title">
+<h2 id="cta-band-title" class="cta-band-title">담당자가 바뀔 때마다 디지털 믹서 사고가 걱정되나요?</h2>
+<p class="cta-band-desc">우리 현장 장비 기준 2시간 온라인/단체 교육 + 표준 프리셋 운영법 &amp; 방송 사고 방지 체크리스트 제공</p>
+<p class="cta-band-price">B2B 방송실 실전 교육 (온라인 화상 1회 2시간 기준): 50만원 (부가세 별도)</p>
+<div class="cta-band-actions"><a class="cta-band-btn cta-band-btn--primary" href="https://www.ainsonic.com/?utm_source=news&utm_medium=article_cta&utm_campaign=mixer_mute_v2_a#inq" target="_blank" rel="noopener">방송 사고 방지 체크리스트 + 교육 커리큘럼 받아보기</a></div>
+</section>
+<ul class="tags" aria-label="태그"><li><span>#디지털 믹서</span></li><li><span>#믹서 소리 안 나옴</span></li><li><span>#Mute Group</span></li><li><span>#DCA</span></li><li><span>#믹서 라우팅</span></li><li><span>#방송실 교육</span></li></ul>
+<p class="back-links"><a href="/guides/">가이드 목록</a><a href="/">프로오디오뉴스 홈</a></p>
+</article>
+</main>
+<footer>프로오디오뉴스 PRO AUDIO WIRE · 프로오디오 신제품 · 업데이트 · 행사 소식 큐레이션 · 운영 <a href="https://www.ainsonic.com">아인소닉</a></footer>
+<script data-goatcounter="https://ainsonic-news.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

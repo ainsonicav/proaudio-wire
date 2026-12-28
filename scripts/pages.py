@@ -14,6 +14,23 @@ SITE_URL = "https://news.ainsonic.com"
 SITE_NAME = "프로오디오뉴스 PRO AUDIO WIRE"
 PRERENDER_ROWS = 30
 START, END = "<!-- PRERENDER:START -->", "<!-- PRERENDER:END -->"
+GUIDES_START, GUIDES_END = "<!-- GUIDES:START -->", "<!-- GUIDES:END -->"
+GUIDES_DATE = "2026-12-28"
+# 롱폼 현장 가이드 (guides/<slug>.html, 손으로 작성한 정적 문서)
+GUIDES = [
+    ("howling-30cm-check-guide", "하울링, 마이크 위치 30cm로 잡기 — 장비 탓하기 전에 확인할 3가지",
+     "수업·강연·예배 중 하울링이 터질 때 장비 교체 전에 먼저 확인할 3가지."),
+    ("wireless-mic-antenna-check-guide", "무선마이크 끊김, 안테나부터 보세요 — 교체 전 3분 확인법",
+     "무선 마이크 끊김·잡음이 날 때 교체 전에 확인할 안테나·배터리·채널 점검."),
+    ("backrow-speaker-angle-diagnosis", "뒷줄만 안 들리면 스피커 각도부터 — 사진 3장 비대면 진단 절차 안내",
+     "앞줄은 큰데 뒷줄 말소리가 안 들릴 때 확인할 스피커 각도·울림·EQ."),
+    ("speaker-one-side-silent-check", "스피커 한쪽 무음, 케이블 바꿔보기 — 10분 고장 지점 분리법",
+     "스피커 한쪽 무음·출력 불균형의 원인을 10분 안에 분리하는 방법."),
+    ("broadcast-handover-5min-checklist", "방송 담당 바뀌면 이 체크리스트부터 — 5분 사전 점검표",
+     "방송실 담당자 교체 시 무음·방전·팝 노이즈 사고를 줄이는 5분 점검표."),
+    ("digital-mixer-mute-1min-check", "믹서 무음, 뮤트·라우팅 1분 점검 — 행사 전 사고 예방 가이드",
+     "디지털 믹서 무음 원인(Mute Group·DCA·Layer) 1분 점검과 백업 씬 복구."),
+]
 
 PAGE = """<!DOCTYPE html>
 <html lang="ko">
@@ -200,7 +217,9 @@ def render_sitemap(items):
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
            f"  <url><loc>{SITE_URL}/</loc><lastmod>{latest}</lastmod></url>",
            f"  <url><loc>{SITE_URL}/library.html</loc><lastmod>{latest}</lastmod></url>",
-           f"  <url><loc>{SITE_URL}/picks.html</loc><lastmod>{latest}</lastmod></url>"]
+           f"  <url><loc>{SITE_URL}/picks.html</loc><lastmod>{latest}</lastmod></url>",
+           f"  <url><loc>{SITE_URL}/guides/</loc><lastmod>{GUIDES_DATE}</lastmod></url>"]
+    out += [f"  <url><loc>{SITE_URL}/guides/{g[0]}.html</loc><lastmod>{GUIDES_DATE}</lastmod></url>" for g in GUIDES]
     out += [f"  <url><loc>{escape(page_url(i))}</loc><lastmod>{i['pub']}</lastmod></url>" for i in items]
     out += ["</urlset>", ""]
     return "\n".join(out)
@@ -211,6 +230,18 @@ def write_if_changed(path, text):
         return False
     path.write_text(text, encoding="utf-8")
     return True
+
+
+def render_guides():
+    """index.html 가이드 섹션 (guides/ 롱폼 문서 목록)."""
+    e = lambda s: escape(str(s), quote=True)
+    rows = "\n".join(
+        f'<li style="margin:0 0 .5rem"><a href="/guides/{e(slug)}.html" style="font-weight:700;color:#0f172a;text-decoration:none">{e(title)}</a>'
+        f' <span class="meta" style="display:block;color:#64748b;font-size:.85rem;font-weight:400">{e(desc)}</span></li>'
+        for slug, title, desc in GUIDES)
+    return ('<ul style="list-style:none;margin:.6rem 0 0;padding:0;display:grid;gap:.2rem">\n'
+            + rows + '\n</ul>\n'
+            + '<p style="margin:.8rem 0 0"><a href="/guides/" style="color:#9f1239;font-weight:700;text-decoration:none">가이드 전체 보기 →</a></p>')
 
 
 def build_pages(root, items, pub):
@@ -236,6 +267,9 @@ def build_pages(root, items, pub):
     a, b = html.find(START), html.find(END)
     if a != -1 and b > a:
         new = html[: a + len(START)] + "\n" + render_rows(items) + "\n" + html[b:]
+        ga, gb = new.find(GUIDES_START), new.find(GUIDES_END)
+        if ga != -1 and gb > ga:
+            new = new[: ga + len(GUIDES_START)] + "\n" + render_guides() + "\n" + new[gb:]
 
         # COUPANG PICKS 삽입 로직
         cp_path = root / "coupang_picks.html"
