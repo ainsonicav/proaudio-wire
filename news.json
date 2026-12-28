@@ -13,7 +13,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2026-12-29"
+    "addedDate": "2026-12-29",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fdt7v1i9vyp3mf.cloudfront.net%2Fstyles%2Fheader%2Fs3%2Fimagelibrary%2Fj%2Fjmk_music_pedals_clockstep-_multi-yFT1rOkRONcbJM_.jzt_QiNmn24uVrXa.jpg&w=640&default=1",
+    "imageSource": "body"
   },
   {
     "id": "news-631",
@@ -29,7 +31,8 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2026-12-29"
+    "addedDate": "2026-12-29",
+    "imageTried": "2026-12-28:g"
   },
   {
     "id": "news-632",
@@ -45,7 +48,8 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2026-12-29"
+    "addedDate": "2026-12-29",
+    "imageTried": "2026-12-28:g"
   },
   {
     "id": "news-633",
@@ -61,7 +65,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "레코딩소프트웨어",
-    "addedDate": "2026-12-29"
+    "addedDate": "2026-12-29",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fcdn-uploads.gearnews.com%2Fuploads%2F2026%2F12%2Fkai-tracid-tb-303-T.jpg&w=640&default=1",
+    "imageSource": "original"
   },
   {
     "id": "news-634",
@@ -77,7 +83,8 @@
     "status": "published",
     "isDomestic": false,
     "category": "레코딩소프트웨어",
-    "addedDate": "2026-12-29"
+    "addedDate": "2026-12-29",
+    "imageTried": "2026-12-28:g"
   },
   {
     "id": "news-635",
@@ -93,7 +100,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "레코딩소프트웨어",
-    "addedDate": "2026-12-29"
+    "addedDate": "2026-12-29",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fdropinblog.net%2Fimg%2F35z6rtju%2F1200%2Fdo-songs-that-peak-above-1-dbtp-distort-on-streaming&w=640&default=1",
+    "imageSource": "original"
   },
   {
     "id": "news-625",
