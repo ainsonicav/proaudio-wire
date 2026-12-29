@@ -6,7 +6,67 @@
     <atom:link href="https://news.ainsonic.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>국내외 프로오디오 신제품, 펌웨어 업데이트, 공식 런칭 실시간 소식 피드</description>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 GMT</lastBuildDate>
+
+    <item>
+      <title>[행사] 인터엠 - 저지연 네트워크 오디오 기술 대통령표창</title>
+      <link>https://news.ainsonic.com/n/news-642.html</link>
+      <description>인터엠이 12월 10일 열린 2026 신기술실용화 촉진대회에서 산업기술진흥유공 신기술실용화진흥 부문 대통령표창을 받았습니다. PTP 동기화 환경 없이도 저지연 오디오 스트림을 안정적으로 수신하는 기술을 자체 개발해 제품화했고, 적용 네트워크 모듈은 기존 대비 부품 수를 61% 줄였다고 합니다. SIP 일반방송과 AES67 저지연 음향을 한 네트워크에서 처리하는 통합 기술로 확대 중입니다.</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-642</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[행사] 사운드캣 - 스튜디오 모니터 스피커 여러 쌍 활용 해설</title>
+      <link>https://news.ainsonic.com/n/news-643.html</link>
+      <description>사운드캣이 스튜디오에서 모니터 스피커를 여러 쌍 쓰는 이유를 정리했습니다. 근거리 모니터로 보컬 위치와 스테레오 이미지를, 중·원거리 모니터로 저음 무게감과 큰 음량 밸런스를, 작은 레퍼런스 스피커로 보컬과 중역대 전달력을 확인하는 방식입니다. 한 스피커에서만 맞는 믹스를 피하고 이어폰·자동차 등 다른 재생 환경에서도 균형이 유지되는지 교차검증하는 데 목적이 있다고 설명합니다.</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-643</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[업데이트] Polyend - FreePlay 1.0 커스텀 펌웨어</title>
+      <link>https://news.ainsonic.com/n/news-645.html</link>
+      <description>사운드캣이 Polyend Play와 Play+용 비공식 오픈소스 커스텀 펌웨어 FreePlay 1.0을 소개했습니다. 커뮤니티 개발자들이 만들었으며 파형 기반 샘플 슬라이싱, 자유 할당 LFO 4개, 트리거마다 Chance 페어 3개, MIDI 아르페지에이터와 에코를 더했습니다. SD 카드 긴 샘플 직접 스트리밍과 USB 오디오도 지원하지만 제조사 공식 펌웨어가 아니므로 설치 전 백업과 지원 기종 확인이 필요합니다.</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-645</guid>
+      <category>업데이트</category>
+      <category>레코딩소프트웨어</category>
+    </item>
+
+    <item>
+      <title>[신제품] AnalogX - AX-H2 Vintage Program EQ</title>
+      <link>https://news.ainsonic.com/n/news-647.html</link>
+      <description>AnalogX가 Pultec 스타일 EQ 회로를 신경망 모델링으로 재현한 AX-H2 Vintage Program EQ 플러그인을 출시했습니다. 저역은 20·30·60·100Hz, 고역은 3·5·8·10·12kHz에서 부스트와 감쇠를 함께 조절할 수 있고, CPU 하이브리드 모드와 지원 하드웨어용 GPU 처리를 제공합니다. Windows 11과 macOS 13 이상에서 VST3·AU·AAX로 사용할 수 있으며 가격은 34.99파운드로 안내됐습니다.</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-647</guid>
+      <category>신제품</category>
+      <category>레코딩소프트웨어</category>
+    </item>
+
+    <item>
+      <title>[신제품] Teenage Engineering - APC-2 레코드 커터</title>
+      <link>https://news.ainsonic.com/n/news-644.html</link>
+      <description>사운드캣이 Teenage Engineering과 PHONOCUT이 함께 선보인 전문 레코드 커터 APC-2를 소개했습니다. DAW 재생과 연동해 빈 디스크에 소릿골을 직접 새기며, 다이렉트 드라이브와 스테레오 피드백 커팅 헤드, 진공 시스템, Ethernet·Wi-Fi 연결을 갖췄습니다. 크기는 1,300×600×400mm, 무게는 140kg이며 2027년까지 총 50대 생산 예정으로 가격은 64,000유로로 안내됐습니다.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-644</guid>
+      <category>신제품</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[행사] ProSoundWeb - 전원 관련 실수 회고 Chapter 945</title>
+      <link>https://news.ainsonic.com/n/news-646.html</link>
+      <description>ProSoundWeb가 RF 코디네이션 현장에서 겪은 전원 관련 실수를 회고했습니다. 120V용 서지 보호 멀티탭을 어댑터로 230V 콘센트에 연결하자 내장 차단기가 작동하고 연기까지 나며 벽면 콘센트 전체 전원이 끊겼다고 합니다. 원인은 과전압에서 고장 나는 MOV 서지 억제 소자였으며, 해외 현장에서는 전압 규격을 먼저 확인해야 한다는 교훈을 전합니다.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-646</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
 
     <item>
       <title>[업데이트] PunQtum - PunQtum Q110·Q210P 유선 인터컴 (GUCCI 패션쇼 사례)</title>
@@ -346,66 +406,6 @@
       <guid isPermaLink="false">news-628</guid>
       <category>업데이트</category>
       <category>기타</category>
-    </item>
-
-    <item>
-      <title>[업데이트] Blustream - Kordz Group 전략 파트너십·경영진 인수</title>
-      <link>https://news.ainsonic.com/n/news-629.html</link>
-      <description>AV 분배·신호 관리 업체 Blustream이 경영진 인수와 Kordz Group의 전략 투자를 발표했습니다. 창업자 Michael Henriksen이 AV 업계 50년 만에 은퇴를 준비하면서 기존 경영진이 Kordz Group과 함께 회사를 소유하게 됩니다. 두 브랜드는 독립적으로 운영되며 제품과 판매망도 그대로 유지합니다. 케이블·연결과 신호 관리 기술을 함께 키우는 구조입니다.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-629</guid>
-      <category>업데이트</category>
-      <category>기타</category>
-    </item>
-
-    <item>
-      <title>[신제품] Sonarworks - SoundID VoiceAI K-POP Voices 확장팩</title>
-      <link>https://news.ainsonic.com/n/news-619.html</link>
-      <description>사운드캣이 Sonarworks의 AI 음성 변환 플러그인 SoundID VoiceAI와 K-POP Voices 확장팩을 소개했습니다. DAW 안에서 녹음한 보컬을 다양한 음색으로 바꿔 가이드곡을 만들 수 있고, 하나의 보컬 트랙으로 백킹 보컬과 하모니를 구성하거나 흥얼거린 멜로디를 악기 사운드로 변환하는 용도도 제시했습니다. 확장팩은 실제 아티스트와의 협업과 정당한 보상을 기반으로 제작된 음성 프리셋을 제공한다고 밝혔습니다.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-619</guid>
-      <category>신제품</category>
-      <category>레코딩소프트웨어</category>
-    </item>
-
-    <item>
-      <title>[행사] Church Sound Podcast - 에피소드 156 드럼 컴프레션</title>
-      <link>https://news.ainsonic.com/n/news-622.html</link>
-      <description>Church Sound Podcast 에피소드 156이 공개됐습니다. 진행자들은 다이내믹 레인지를 조절해 드럼이 믹스 안에 제대로 자리 잡도록 돕는 컴프레션 운용 요령을 다뤘습니다. 이 팟캐스트는 DiGiCo와 Shure의 후원으로 제작되며, 예배 음향 현장에서 드럼 채널의 레벨과 질감을 다듬는 실무 참고 자료로 활용할 수 있습니다.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-622</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[행사] Steinberg - VST 30주년 eBook</title>
-      <link>https://news.ainsonic.com/n/news-623.html</link>
-      <description>Sound On Sound와 Steinberg가 Virtual Studio Technology(VST) 포맷 30주년을 기념하는 44페이지 분량의 eBook을 공개했습니다. 1980년대 중반의 구상에서 오늘날의 플러그인 산업을 만든 기술로 발전하기까지의 역사를 다루며, 현재 전용 페이지에서 내려받을 수 있다고 안내했습니다. DAW 플러그인 규격의 발전 과정을 한 번에 살펴보려는 제작자에게 참고 자료가 됩니다.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-623</guid>
-      <category>행사</category>
-      <category>레코딩소프트웨어</category>
-    </item>
-
-    <item>
-      <title>[행사] SDVoE - SDVoE Academy 예배·e스포츠 과정 AVIXA CTS 갱신 승인</title>
-      <link>https://news.ainsonic.com/n/news-617.html</link>
-      <description>SDVoE Alliance의 온라인 교육 과정 2종이 AVIXA CTS 갱신 학점으로 승인됐습니다. 예배 공간과 e스포츠를 다루는 각 과정은 CTS·CTS-D·CTS-I·ANP 자격에 3단위씩 인정됩니다. 예배 과정은 영상 분배와 Dante 오디오, 10G 이더넷을, e스포츠 과정은 지연과 1080p 240Hz 신호를 다룹니다. 두 과정 모두 무료 자기주도형 SDVoE Academy에서 들을 수 있습니다.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-617</guid>
-      <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[업데이트] Meyer Sound - 2026 연말 리뷰 (TIGRA·1800-LFC·GEN-1)</title>
-      <link>https://news.ainsonic.com/n/news-618.html</link>
-      <description>Meyer Sound가 2026년 주요 성과를 정리한 연말 리뷰를 발표했습니다. TIGRA 라인어레이와 1800-LFC, GEN-1 기술과 Nebra 소프트웨어를 앞세웠고, David Geffen Hall의 TIGRA 주문과 몽트뢰 재즈 페스티벌 40년 협력을 소개했습니다. Constellation 20주년과 상하이 4,500㎡ 제조 시설 개소, 시스템 기술자 인증 프로그램 확대도 함께 담겼습니다.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-618</guid>
-      <category>업데이트</category>
-      <category>프로오디오</category>
     </item>
 
   </channel>

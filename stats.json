@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-29T04:46:16Z",
+  "generated_at": "2026-12-29T21:31:53Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 31,
-    "month": 196,
-    "total": 628
+    "week": 37,
+    "month": 202,
+    "total": 634
   },
   "top_brands_week": [
     {
       "brand": "ProSoundWeb",
-      "count": 5
+      "count": 6
     },
     {
-      "brand": "PunQtum",
+      "brand": "인터엠",
       "count": 1
     },
     {
-      "brand": "xDuoo",
+      "brand": "사운드캣",
       "count": 1
     },
     {
-      "brand": "ShowPulse",
+      "brand": "Teenage Engineering",
       "count": 1
     },
     {
-      "brand": "Church Sound Podcast",
+      "brand": "Polyend",
       "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 19,
-      "pct": 61
+      "count": 23,
+      "pct": 62
     },
     {
       "category": "컨슈머오디오",
@@ -44,19 +44,19 @@
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 9,
-      "pct": 29
+      "count": 11,
+      "pct": 30
     },
     {
       "category": "기타",
       "count": 2,
-      "pct": 6
+      "pct": 5
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 130,
+      "count": 134,
       "pct": 66
     },
     {
@@ -66,30 +66,30 @@
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 41,
+      "count": 43,
       "pct": 21
     },
     {
       "category": "기타",
       "count": 19,
-      "pct": 10
+      "pct": 9
     }
   ],
   "latency_hours_month": {
     "median": 48.0,
     "p90": 120.0,
-    "sample": 196
+    "sample": 202
   },
   "source_health": [
     {
       "host": "prosoundweb.com",
-      "items": 225,
+      "items": 226,
       "last": "2026-12-28"
     },
     {
       "host": "soundonsound.com",
-      "items": 51,
-      "last": "2026-12-28"
+      "items": 52,
+      "last": "2026-12-29"
     },
     {
       "host": "gearnews.com",
@@ -108,8 +108,8 @@
     },
     {
       "host": "soundcat.co.kr",
-      "items": 22,
-      "last": "2026-12-28"
+      "items": 25,
+      "last": "2026-12-29"
     },
     {
       "host": "avnetwork.com",
