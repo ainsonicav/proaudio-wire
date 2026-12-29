@@ -9,6 +9,36 @@
     <lastBuildDate>Tue, 29 Dec 2026 00:00:00 GMT</lastBuildDate>
 
     <item>
+      <title>[행사] HARMAN Professional - The Aspen Tree Dante 네트워크 오디오 시스템</title>
+      <link>https://news.ainsonic.com/n/news-648.html</link>
+      <description>태국 The Aspen Tree 주거 단지에 HARMAN Professional 장비로 Dante 기반 네트워크 오디오가 구축됐습니다. BSS BLU-160·BLU-100·BLU-50과 BLU-DAN이 신호 처리와 구역 분배를 맡고, JBL Control 계열과 Garden 85M 스피커가 실내외 공간을 담당합니다. Soundcraft Si Expression 1·2 믹서와 AMX 제어로 행사 운영과 중앙 관리를 함께 지원합니다.</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-648</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[행사] Pliant Technologies - MicroCom XR 무선 인터컴 (Geronimo Creek 도입)</title>
+      <link>https://news.ainsonic.com/n/news-649.html</link>
+      <description>로스앤젤레스 조명·그립 업체 Geronimo Creek이 현장 통신용으로 Pliant Technologies MicroCom XR 무선 인터컴을 도입했습니다. 별도 인프라 없이 벨트팩과 경량 헤드셋으로 운용하며, 900MHz 대역이 벽을 통과해 스테이지 사이 이동 중에도 음성이 안정적이라고 설명합니다. Dancing with the Stars 시즌 36 현장 크루 지원에도 쓰이고 있습니다.</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-649</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[업데이트] Behringer - Pro-800용 Klaine Pro-8000 대체 펌웨어</title>
+      <link>https://news.ainsonic.com/n/news-652.html</link>
+      <description>Behringer Pro-800용 오픈소스 대체 펌웨어 Klaine Pro-8000이 공개됐습니다. 2개 레이어의 바이팀브럴 운용, 레이어당 LFO 2개와 모듈레이션 매트릭스 16경로, 패치별 스텝 시퀀서를 더했고 MPE와 폴리포닉 애프터터치도 지원합니다. GitHub에서 무료로 받을 수 있으나 개발자는 실험용 펌웨어이며 기기나 패치 손상에 책임지지 않는다고 안내합니다.</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-652</guid>
+      <category>업데이트</category>
+      <category>기타</category>
+    </item>
+
+    <item>
       <title>[행사] 인터엠 - 저지연 네트워크 오디오 기술 대통령표창</title>
       <link>https://news.ainsonic.com/n/news-642.html</link>
       <description>인터엠이 12월 10일 열린 2026 신기술실용화 촉진대회에서 산업기술진흥유공 신기술실용화진흥 부문 대통령표창을 받았습니다. PTP 동기화 환경 없이도 저지연 오디오 스트림을 안정적으로 수신하는 기술을 자체 개발해 제품화했고, 적용 네트워크 모듈은 기존 대비 부품 수를 61% 줄였다고 합니다. SIP 일반방송과 AES67 저지연 음향을 한 네트워크에서 처리하는 통합 기술로 확대 중입니다.</description>
@@ -46,6 +76,26 @@
       <guid isPermaLink="false">news-647</guid>
       <category>신제품</category>
       <category>레코딩소프트웨어</category>
+    </item>
+
+    <item>
+      <title>[행사] Genelec - Smart IP 스피커 (코펜하겐 Admiral Hotel)</title>
+      <link>https://news.ainsonic.com/n/news-650.html</link>
+      <description>코펜하겐 Admiral Hotel에 Genelec Smart IP 스피커 54대(4430A 27대, 4420A 27대)와 7050C 서브우퍼 4대가 설치됐습니다. PoE+ 단일 네트워크 케이블로 전원·오디오·제어를 함께 보내 역사 건축물의 배선 부담을 줄였고, BSS BLU-160·BLU-DAN과 Dante로 구역별 운용을 관리합니다. 로비부터 레스토랑, 회의실까지 공간별로 나눠 쓸 수 있습니다.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-650</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[신제품] ModMonk - Complexor 아날로그 모듈러 다이내믹스 프로세서</title>
+      <link>https://news.ainsonic.com/n/news-651.html</link>
+      <description>ModMonk가 전 아날로그 모듈러 다이내믹스 프로세서 Complexor를 발표했습니다. 자동 업·다운 컴프레서, 리미터, 익스팬더, 게이트, 다이내믹 EQ와 새추레이터를 한 모듈에 담고 전압 제어를 지원합니다. 어택은 0.6ms에서 600ms, 릴리스는 6ms에서 6,000ms까지 조절되며, 하드웨어 구매 시 VST·AU·CLAP·LV2 가상 버전이 함께 제공됩니다.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-651</guid>
+      <category>신제품</category>
+      <category>프로오디오</category>
     </item>
 
     <item>
@@ -356,56 +406,6 @@
       <guid isPermaLink="false">news-587</guid>
       <category>업데이트</category>
       <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[업데이트] KV2 Audio - 모나스 그랜드 콘서트 2026 시스템 사례</title>
-      <link>https://news.ainsonic.com/n/news-588.html</link>
-      <description>인도네시아 자카르타 메르데카 광장에서 열린 모나스 그랜드 콘서트 2026에 KV2 Audio VHD 시리즈 46개 구성 시스템이 사용됐습니다. 200명이 넘는 연주자의 2시간 공연을 약 2만 명 관객에게 전달했으며, 180도를 넘는 관객 구역을 덮기 위해 메인·아웃필·딜레이·프론트필을 나눠 배치했습니다. 카디오이드 서브우퍼 배열은 특정 주파수에서 최대 30dB의 후방 감쇠를 보였고, 무대와 70m 떨어진 믹싱 위치의 레벨 편차는 ±2.5dB로 측정됐습니다.</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-588</guid>
-      <category>업데이트</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] Rapid Flow - omniFX</title>
-      <link>https://news.ainsonic.com/n/news-589.html</link>
-      <description>Rapid Flow가 창의적 이펙트 프로세서 12종을 한 플러그인에 담은 omniFX를 출시했습니다. 필터, 새추레이션, 테이프 에뮬레이션, 컨볼루션, 스테레오 폭, 코러스, 시간·피치 이동, 클리핑, 리미팅 등을 순서 제한 없이 최대 64개 모듈까지 연결할 수 있습니다. 9개 모듈은 적용 주파수 범위를 좁히는 Focus, 7개 모듈은 Send·Blend 방식 Mix를 지원하며 VST3·AU·AAX로 제공됩니다.</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-589</guid>
-      <category>신제품</category>
-      <category>레코딩소프트웨어</category>
-    </item>
-
-    <item>
-      <title>[행사] iZotope - 스트리밍 True Peak -1dBTP 해설</title>
-      <link>https://news.ainsonic.com/n/news-635.html</link>
-      <description>iZotope가 스트리밍 마스터의 True Peak가 -1dBTP를 넘어도 왜 바로 왜곡으로 들리지 않는지 분석했습니다. 손실 코덱 4종으로 마스터 60곡을 인코딩해 피크 변화를 측정했고, 노멀라이제이션 후에는 대개 0dBFS 아래로 돌아온다고 설명합니다. 다만 조용한 마스터의 음량 상승 한계와 무손실 재생 체인에서는 헤드룸이 중요합니다. 실무 기준으로는 0.5~1.0dB의 여유를 권했습니다.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-635</guid>
-      <category>행사</category>
-      <category>레코딩소프트웨어</category>
-    </item>
-
-    <item>
-      <title>[업데이트] Sontronics - MVM Distribution 한국 유통 파트너십</title>
-      <link>https://news.ainsonic.com/n/news-625.html</link>
-      <description>영국 마이크 제조사 Sontronics가 MVM Distribution과 한국 유통 파트너십을 맺었습니다. 국내 고객은 MVM과 작곡가의 미디가게 등 공인 판매망을 통해 Sontronics 마이크를 구입할 수 있게 됐습니다. 양사는 제품 시연과 교육, 기술 지원 행사도 함께 추진할 계획입니다. 스튜디오·라이브·방송용 마이크를 국내에서 구하고 지원받는 길이 넓어졌습니다.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-625</guid>
-      <category>업데이트</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[업데이트] Sound Devices - Franc Le Moignan 기술영업 매니저 선임</title>
-      <link>https://news.ainsonic.com/n/news-628.html</link>
-      <description>Sound Devices가 Franc Le Moignan을 기술영업 매니저로 선임했습니다. 그는 25년 넘게 라이브 공연과 투어 현장에서 FOH·모니터 엔지니어로 일했고, 최근에는 Solotech UK에서 프로젝트 매니저와 사운드 엔지니어를 맡았습니다. 새 역할에서는 Astral 무선 시스템을 비롯한 Sound Devices 제품을 쓰는 고객과 파트너를 지원합니다. 현장 경험을 영업 지원에 붙인 인사입니다.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-628</guid>
-      <category>업데이트</category>
-      <category>기타</category>
     </item>
 
   </channel>

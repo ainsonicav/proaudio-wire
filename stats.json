@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-29T21:33:25Z",
+  "generated_at": "2026-12-29T23:35:43Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 37,
-    "month": 202,
-    "total": 634
+    "week": 42,
+    "month": 207,
+    "total": 639
   },
   "top_brands_week": [
     {
@@ -15,49 +15,49 @@
       "count": 6
     },
     {
-      "brand": "인터엠",
+      "brand": "Behringer",
+      "count": 2
+    },
+    {
+      "brand": "HARMAN Professional",
       "count": 1
     },
     {
-      "brand": "사운드캣",
+      "brand": "Pliant Technologies",
       "count": 1
     },
     {
-      "brand": "Teenage Engineering",
-      "count": 1
-    },
-    {
-      "brand": "Polyend",
+      "brand": "Genelec",
       "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 23,
-      "pct": 62
+      "count": 27,
+      "pct": 64
     },
     {
       "category": "컨슈머오디오",
       "count": 1,
-      "pct": 3
+      "pct": 2
     },
     {
       "category": "레코딩소프트웨어",
       "count": 11,
-      "pct": 30
+      "pct": 26
     },
     {
       "category": "기타",
-      "count": 2,
-      "pct": 5
+      "count": 3,
+      "pct": 7
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 134,
-      "pct": 66
+      "count": 138,
+      "pct": 67
     },
     {
       "category": "컨슈머오디오",
@@ -71,14 +71,14 @@
     },
     {
       "category": "기타",
-      "count": 19,
-      "pct": 9
+      "count": 20,
+      "pct": 10
     }
   ],
   "latency_hours_month": {
     "median": 48.0,
     "p90": 120.0,
-    "sample": 202
+    "sample": 207
   },
   "source_health": [
     {
@@ -93,8 +93,8 @@
     },
     {
       "host": "gearnews.com",
-      "items": 42,
-      "last": "2026-12-28"
+      "items": 43,
+      "last": "2026-12-29"
     },
     {
       "host": "blog.naver.com",
@@ -103,8 +103,8 @@
     },
     {
       "host": "gearspace.com",
-      "items": 28,
-      "last": "2026-12-22"
+      "items": 29,
+      "last": "2026-12-28"
     },
     {
       "host": "soundcat.co.kr",
@@ -113,8 +113,8 @@
     },
     {
       "host": "avnetwork.com",
-      "items": 21,
-      "last": "2026-12-24"
+      "items": 24,
+      "last": "2026-12-29"
     },
     {
       "host": "martin-audio.com",
