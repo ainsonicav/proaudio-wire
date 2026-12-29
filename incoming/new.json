@@ -1,0 +1,72 @@
+[
+ {
+  "brand": "HARMAN Professional",
+  "category": "프로오디오",
+  "company": "AVNetwork",
+  "date": "2026-12-29",
+  "evidence": "JBL Professional, BSS Audio, Crown, Soundcraft, dbx, and AMX systems were integrated to provide networked audio",
+  "isDomestic": false,
+  "link": "https://www.avnetwork.com/news/how-harman-professional-connects-wellness-entertainment-and-community-spaces-for-a-community",
+  "productName": "The Aspen Tree Dante 네트워크 오디오 시스템",
+  "sourceDate": "2026-12-29",
+  "status": "published",
+  "summary": "태국 The Aspen Tree 주거 단지에 HARMAN Professional 장비로 Dante 기반 네트워크 오디오가 구축됐습니다. BSS BLU-160·BLU-100·BLU-50과 BLU-DAN이 신호 처리와 구역 분배를 맡고, JBL Control 계열과 Garden 85M 스피커가 실내외 공간을 담당합니다. Soundcraft Si Expression 1·2 믹서와 AMX 제어로 행사 운영과 중앙 관리를 함께 지원합니다.",
+  "type": "행사"
+ },
+ {
+  "brand": "Pliant Technologies",
+  "category": "프로오디오",
+  "company": "AVNetwork",
+  "date": "2026-12-29",
+  "evidence": "The Pliant Technologies’ MicroCom XR wireless intercom system as its preferred solution for professional on‑set communication.",
+  "isDomestic": false,
+  "link": "https://www.avnetwork.com/news/why-geronimo-creek-turns-to-pliant-technologies-for-reliable-plug-and-play-communication",
+  "productName": "MicroCom XR 무선 인터컴 (Geronimo Creek 도입)",
+  "sourceDate": "2026-12-29",
+  "status": "published",
+  "summary": "로스앤젤레스 조명·그립 업체 Geronimo Creek이 현장 통신용으로 Pliant Technologies MicroCom XR 무선 인터컴을 도입했습니다. 별도 인프라 없이 벨트팩과 경량 헤드셋으로 운용하며, 900MHz 대역이 벽을 통과해 스테이지 사이 이동 중에도 음성이 안정적이라고 설명합니다. Dancing with the Stars 시즌 36 현장 크루 지원에도 쓰이고 있습니다.",
+  "type": "행사"
+ },
+ {
+  "brand": "Genelec",
+  "category": "프로오디오",
+  "company": "AVNetwork",
+  "date": "2026-12-28",
+  "evidence": "From breakfast music to DJ sets, a Genelec sound system adapts to every space in the hotel.",
+  "isDomestic": false,
+  "link": "https://www.avnetwork.com/news/historic-hotel-embraces-modern-audio",
+  "productName": "Smart IP 스피커 (코펜하겐 Admiral Hotel)",
+  "sourceDate": "2026-12-28",
+  "status": "published",
+  "summary": "코펜하겐 Admiral Hotel에 Genelec Smart IP 스피커 54대(4430A 27대, 4420A 27대)와 7050C 서브우퍼 4대가 설치됐습니다. PoE+ 단일 네트워크 케이블로 전원·오디오·제어를 함께 보내 역사 건축물의 배선 부담을 줄였고, BSS BLU-160·BLU-DAN과 Dante로 구역별 운용을 관리합니다. 로비부터 레스토랑, 회의실까지 공간별로 나눠 쓸 수 있습니다.",
+  "type": "행사"
+ },
+ {
+  "brand": "ModMonk",
+  "category": "프로오디오",
+  "company": "Gearspace",
+  "date": "2026-12-28",
+  "evidence": "ModMonk has announced the Complexor, a playable, all-analogue dynamics processor",
+  "isDomestic": false,
+  "link": "https://gearspace.com/threads/modmonk-complexor-analogue-modular-auto-up-down-compressor-expander-dynamic-eq-saturator-audio-feedback-modulator.1473241/",
+  "productName": "Complexor 아날로그 모듈러 다이내믹스 프로세서",
+  "sourceDate": "2026-12-28",
+  "status": "published",
+  "summary": "ModMonk가 전 아날로그 모듈러 다이내믹스 프로세서 Complexor를 발표했습니다. 자동 업·다운 컴프레서, 리미터, 익스팬더, 게이트, 다이내믹 EQ와 새추레이터를 한 모듈에 담고 전압 제어를 지원합니다. 어택은 0.6ms에서 600ms, 릴리스는 6ms에서 6,000ms까지 조절되며, 하드웨어 구매 시 VST·AU·CLAP·LV2 가상 버전이 함께 제공됩니다.",
+  "type": "신제품"
+ },
+ {
+  "date": "2026-12-29",
+  "sourceDate": "2026-12-29",
+  "company": "Gearnews",
+  "brand": "Behringer",
+  "productName": "Pro-800용 Klaine Pro-8000 대체 펌웨어",
+  "type": "업데이트",
+  "summary": "Behringer Pro-800용 오픈소스 대체 펌웨어 Klaine Pro-8000이 공개됐습니다. 2개 레이어의 바이팀브럴 운용, 레이어당 LFO 2개와 모듈레이션 매트릭스 16경로, 패치별 스텝 시퀀서를 더했고 MPE와 폴리포닉 애프터터치도 지원합니다. GitHub에서 무료로 받을 수 있으나 개발자는 실험용 펌웨어이며 기기나 패치 손상에 책임지지 않는다고 안내합니다.",
+  "link": "https://www.gearnews.com/behringer-pro-800-synth/",
+  "evidence": "Klaine’s Pro-8000 firmware turns it into a powerful beast of a synth",
+  "status": "published",
+  "isDomestic": false,
+  "category": "기타"
+ }
+]
