@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-29T23:36:10Z",
+  "generated_at": "2026-12-30T03:35:54Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 42,
-    "month": 207,
+    "week": 31,
+    "month": 197,
     "total": 639
   },
   "top_brands_week": [
     {
       "brand": "ProSoundWeb",
-      "count": 6
+      "count": 4
     },
     {
       "brand": "Behringer",
@@ -34,29 +34,29 @@
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 27,
-      "pct": 64
+      "count": 20,
+      "pct": 65
     },
     {
       "category": "컨슈머오디오",
       "count": 1,
-      "pct": 2
+      "pct": 3
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 11,
-      "pct": 26
+      "count": 9,
+      "pct": 29
     },
     {
       "category": "기타",
-      "count": 3,
-      "pct": 7
+      "count": 1,
+      "pct": 3
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 138,
+      "count": 132,
       "pct": 67
     },
     {
@@ -66,19 +66,19 @@
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 43,
+      "count": 41,
       "pct": 21
     },
     {
       "category": "기타",
-      "count": 20,
-      "pct": 10
+      "count": 18,
+      "pct": 9
     }
   ],
   "latency_hours_month": {
     "median": 48.0,
     "p90": 120.0,
-    "sample": 207
+    "sample": 197
   },
   "source_health": [
     {
