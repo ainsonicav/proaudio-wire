@@ -13,7 +13,8 @@
     "status": "published",
     "isDomestic": true,
     "category": "컨슈머오디오",
-    "addedDate": "2026-12-31"
+    "addedDate": "2026-12-31",
+    "imageTried": "2026-12-30:g"
   },
   {
     "id": "news-654",
@@ -29,7 +30,8 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2026-12-31"
+    "addedDate": "2026-12-31",
+    "imageTried": "2026-12-30:g"
   },
   {
     "id": "news-655",
@@ -45,7 +47,8 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2026-12-31"
+    "addedDate": "2026-12-31",
+    "imageTried": "2026-12-30:g"
   },
   {
     "id": "news-656",
@@ -61,7 +64,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2026-12-31"
+    "addedDate": "2026-12-31",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.churchproduction.com%2Fdownloads%2F34406%2Fdownload%2FAllen%2526Heath-Avantis-Ultra-Console-1200px.jpg%3Fcb%3D55538c068b1793c67580414e6e94ae68%26w%3D1200&w=640&default=1",
+    "imageSource": "original"
   },
   {
     "id": "news-657",
@@ -77,7 +82,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "레코딩소프트웨어",
-    "addedDate": "2026-12-31"
+    "addedDate": "2026-12-31",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fdt7v1i9vyp3mf.cloudfront.net%2Fstyles%2Fheader%2Fs3%2Fimagelibrary%2Fu%2Fujam_schmidt-qc8MzmnUCyTkAaXxYGWEyOV.p.5CLv0q.jpg&w=640&default=1",
+    "imageSource": "body"
   },
   {
     "id": "news-648",
