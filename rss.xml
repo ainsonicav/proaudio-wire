@@ -6,7 +6,57 @@
     <atom:link href="https://news.ainsonic.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>국내외 프로오디오 신제품, 펌웨어 업데이트, 공식 런칭 실시간 소식 피드</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
+
+    <item>
+      <title>[행사] ProSoundWeb - 믹싱 콘솔 교체 시점 판단 기준</title>
+      <link>https://news.ainsonic.com/n/news-654.html</link>
+      <description>ProSoundWeb가 라이브 현장에서 믹싱 콘솔을 교체할 시점을 판단하는 기준을 정리했습니다. 무선 채널과 재생, 원격 연결이 늘면 엔터테인먼트 입력 전에도 60개가 넘는 입력이 필요해질 수 있고, 방송·녹음·통역 등으로 나가는 매트릭스와 믹스 버스 수도 빠르게 늘어납니다. 핵심은 음질보다 입력·버스·라우팅 구조가 현재 공연 규모를 감당하는지라고 설명합니다.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-654</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[행사] ProSoundWeb - 시야 없는 모니터 믹싱 운용 사례</title>
+      <link>https://news.ainsonic.com/n/news-655.html</link>
+      <description>ProSoundWeb가 무대를 직접 볼 수 없는 위치에서 모니터 믹싱을 운용한 사례를 소개했습니다. 연주자 전원이 푸시투토크 마이크와 인이어를 쓰고, 엔지니어는 솔로 버스와 함께 요청 음성을 상시 청취하며 매크로로 개별 토크백을 운용했습니다. 무대 앞 담당자가 아티스트와 시선을 맞추고 카메라 화면을 보조로 쓰는 방식으로 대규모 공연에서도 소통을 유지했다고 합니다.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-655</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
+      <title>[신제품] UJAM - Schmidt Vi 가상악기</title>
+      <link>https://news.ainsonic.com/n/news-657.html</link>
+      <description>UJAM이 Schmidt Synthesizer의 플래그십 아날로그 신스 Eightvoice를 재현한 Schmidt Vi를 자사 라인업에 추가했습니다. Moog와 Oberheim 방식 필터, 두 개의 신호 경로와 넓은 모듈레이션을 회로 모델링으로 옮겼고, 원본 프리셋 490개와 MPE, 랜더마이저 기능을 제공합니다. 와이드스크린과 분할 패널 화면을 선택할 수 있으며 가격은 159달러로 안내됐습니다.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-657</guid>
+      <category>신제품</category>
+      <category>레코딩소프트웨어</category>
+    </item>
+
+    <item>
+      <title>[행사] SIMGOT - SuperMix 5 인이어 이어폰</title>
+      <link>https://news.ainsonic.com/n/news-653.html</link>
+      <description>사운드캣이 SIMGOT SuperMix 5의 해외 매체 수상 소식을 전했습니다. 이 제품은 골전도 1개, 다이내믹 1개, 밸런스드 아마추어 2개, 마이크로 플래너 1개를 결합한 쿼드브리드 구성이며, 10mm 골전도 드라이버는 200Hz~7kHz에서 질감과 반응을 보완합니다. 임피던스는 19Ω, 주파수 범위는 8Hz~40kHz이고 3.5mm와 4.4mm 교체형 플러그를 제공합니다.</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-653</guid>
+      <category>행사</category>
+      <category>컨슈머오디오</category>
+    </item>
+
+    <item>
+      <title>[업데이트] Allen &amp; Heath - Avantis Ultra·RackUltra FX</title>
+      <link>https://news.ainsonic.com/n/news-656.html</link>
+      <description>Allen &amp; Heath Avantis Ultra에 RackUltra FX를 더한 구성이 소개됐습니다. dPack와 펌웨어를 적용하면 입력 96채널, 구성 가능한 버스 56개, Dyn8 24개까지 확장되며, RackUltra FX는 기존 12개 슬롯에 전용 이펙트 슬롯 8개를 추가합니다. 실시간 피치 보정 Vocal Tuner와 최대 60초 잔향의 Space Reverb Designer 등을 콘솔 안에서 바로 쓸 수 있습니다.</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-656</guid>
+      <category>업데이트</category>
+      <category>프로오디오</category>
+    </item>
 
     <item>
       <title>[행사] HARMAN Professional - The Aspen Tree Dante 네트워크 오디오 시스템</title>
@@ -354,56 +404,6 @@
       <description>Ocean AVL이 미국 메인주 9,500석 아레나 공연에 dBTechnologies VIO 시스템 64캐비닛을 투입했습니다. 메인 VIO L212를 좌우 각 14대, 아웃필 L1610을 각 8대 배치하고 VIO S218 서브우퍼 16대를 지면에 쌓았습니다. 콘크리트 구조의 잔향 속에서도 좌석 전반 커버리지 편차를 ±2dB 안으로 맞췄다고 전했습니다.</description>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">news-601</guid>
-      <category>업데이트</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] IK Multimedia - TONEX Parametric Tone Partner 컬렉션 9종</title>
-      <link>https://news.ainsonic.com/n/news-595.html</link>
-      <description>IK Multimedia가 Tone Partner 5곳의 첫 TONEX Parametric 컬렉션 9종을 출시했습니다. Amalgam Audio, Boutique Tones, Custom Guitar Tones, Jason Sadites, Tone Junkie가 참여했으며, 캡처된 앰프·페달의 노브·스위치를 최대 6개까지 돌려 톤 변화를 들을 수 있습니다. ToneNET에서 구매할 수 있고 TONEX Board 펌웨어 1.3.0에서도 재생됩니다.</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-595</guid>
-      <category>신제품</category>
-      <category>기타</category>
-    </item>
-
-    <item>
-      <title>[신제품] JH Audio - 유니버설핏 인이어 모니터 7종 국내 출시</title>
-      <link>https://news.ainsonic.com/n/news-584.html</link>
-      <description>JH Audio가 국내 프로오디오 유통사 GEARLOUNGE와 함께 유니버설핏 인이어 모니터 7종을 한국 시장에 선보였습니다. Jessie, JH5, JH13v2, JH16v2, Layla, Roxanne, Sharona로 구성되며 모델마다 드라이버 구성과 음색이 다릅니다. 개인 이어몰드가 필요 없는 범용핏에 블랙·클리어 색상을 갖추고 서울 플래그십 매장에서 청음할 수 있으며, 커스텀핏 모델은 2027년 도입이 계획됐습니다.</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-584</guid>
-      <category>신제품</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[업데이트] ChamSys - ChamSys·GeNetix 국내 유통 (씨앤씨라이트웨이)</title>
-      <link>https://news.ainsonic.com/n/news-585.html</link>
-      <description>Chauvet이 씨앤씨라이트웨이를 조명 제어·네트워킹·분배 제품군인 ChamSys와 GeNetix의 한국 유통사로 지정했습니다. 기존 CHAUVET Professional 유통에 더해 ChamSys MagicQ MQ500M Stadium 콘솔, MediaMaster 영상 제어 소프트웨어, 확장된 QuickQ+ 제품을 국내 시장에 공급합니다. 공연·극장 시장을 대상으로 현지 시연과 사후 지원을 제공하겠다는 계획도 함께 밝혔습니다.</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-585</guid>
-      <category>업데이트</category>
-      <category>기타</category>
-    </item>
-
-    <item>
-      <title>[업데이트] Violet Audio - dMix 128 V3 펌웨어</title>
-      <link>https://news.ainsonic.com/n/news-586.html</link>
-      <description>Violet Audio가 디지털 믹싱 플랫폼 dMix 128용 V3 펌웨어를 공개했습니다. USB 저장장치에 선택 채널을 FLAC·WAV로 직접 멀티트랙 녹음하고 96kHz로 재생할 수 있으며, USB 오디오 클래스 2로 48·96kHz에서 2~128채널 인터페이스로도 동작합니다. 옥스 버스는 24개에서 32개로, 매트릭스는 12×12에서 16×16으로 늘었고, 라이브·투어·방송·설치 음향의 가상 사운드체크와 리허설에 쓰입니다.</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-586</guid>
-      <category>업데이트</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[업데이트] FLUX:: - SPAT Revolution (Celestia 19.1 사례)</title>
-      <link>https://news.ainsonic.com/n/news-587.html</link>
-      <description>몬트리올의 3.6 Studio가 덴버 세인트존스 대성당의 몰입형 시청각 공연 Celestia에 FLUX:: SPAT Revolution을 사용했습니다. 오케스트라 음악과 공간 사운드 디자인, 대형 프로젝션 매핑을 19.1 오디오 시스템으로 결합해 소리를 성당 공간 곳곳에 배치하고 이동시켰습니다. 현장 스피커 배치를 가상 환경으로 재현하고 성당 임펄스 응답을 반영했으며, 최종 믹스에는 3,500개가 넘는 오브젝트 기반 오디오 트랙이 쓰였습니다.</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-587</guid>
       <category>업데이트</category>
       <category>프로오디오</category>
     </item>

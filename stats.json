@@ -1,51 +1,51 @@
 {
-  "generated_at": "2026-12-30T03:35:54Z",
+  "generated_at": "2026-12-30T21:35:11Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 31,
-    "month": 197,
-    "total": 639
+    "week": 36,
+    "month": 202,
+    "total": 644
   },
   "top_brands_week": [
     {
       "brand": "ProSoundWeb",
-      "count": 4
+      "count": 6
     },
     {
       "brand": "Behringer",
       "count": 2
     },
     {
-      "brand": "HARMAN Professional",
+      "brand": "SIMGOT",
       "count": 1
     },
     {
-      "brand": "Pliant Technologies",
+      "brand": "Allen & Heath",
       "count": 1
     },
     {
-      "brand": "Genelec",
+      "brand": "UJAM",
       "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 20,
-      "pct": 65
+      "count": 23,
+      "pct": 64
     },
     {
       "category": "컨슈머오디오",
-      "count": 1,
-      "pct": 3
+      "count": 2,
+      "pct": 6
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 9,
-      "pct": 29
+      "count": 10,
+      "pct": 28
     },
     {
       "category": "기타",
@@ -56,17 +56,17 @@
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 132,
+      "count": 135,
       "pct": 67
     },
     {
       "category": "컨슈머오디오",
-      "count": 6,
+      "count": 7,
       "pct": 3
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 41,
+      "count": 42,
       "pct": 21
     },
     {
@@ -78,18 +78,18 @@
   "latency_hours_month": {
     "median": 48.0,
     "p90": 120.0,
-    "sample": 197
+    "sample": 202
   },
   "source_health": [
     {
       "host": "prosoundweb.com",
-      "items": 226,
-      "last": "2026-12-28"
+      "items": 228,
+      "last": "2026-12-30"
     },
     {
       "host": "soundonsound.com",
-      "items": 52,
-      "last": "2026-12-29"
+      "items": 53,
+      "last": "2026-12-30"
     },
     {
       "host": "gearnews.com",
@@ -108,7 +108,7 @@
     },
     {
       "host": "soundcat.co.kr",
-      "items": 25,
+      "items": 26,
       "last": "2026-12-29"
     },
     {
