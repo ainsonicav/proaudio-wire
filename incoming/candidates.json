@@ -1,5 +1,19 @@
 [
   {
+    "source": "brand-elation",
+    "sourceName": "Elation",
+    "title": "LD Arthur Oudin Uses Elation Proteus to Bring Theatrical Impact to La Cassine’s ‘Les Folles Années’",
+    "link": "https://www.elationlighting.com/blogs/news/ld-arthur-oudin-uses-elation-proteus-to-bring-theatrical-impact-to-la-cassines-les-folles-annees",
+    "sourceDate": "2026-12-30",
+    "date": "2026-12-30",
+    "brand": "Elation",
+    "company": "Elation",
+    "category": "프로오디오",
+    "isDomestic": false,
+    "evidence": "",
+    "fetchedAt": "2026-12-31T08:43+09:00"
+  },
+  {
     "source": "prosoundweb",
     "sourceName": "ProSoundWeb",
     "title": "#6: Beyond Mere Hearing: The Numerous Benefits Of Really Listening To Music",
@@ -1344,59 +1358,45 @@
     "fetchedAt": "2026-12-23T10:28+09:00"
   },
   {
-    "source": "dasansr",
-    "sourceName": "다산SR 블로그",
-    "title": "dBTechnologies의 새 액티브 서브우퍼 OPERA SUB",
-    "link": "https://blog.naver.com/dasansr/224526732808?fromRss=true&trackingCode=rss",
-    "sourceDate": "2026-12-22",
-    "date": "2026-12-22",
-    "brand": "",
-    "company": "다산SR",
-    "category": "프로오디오",
-    "isDomestic": true,
-    "evidence": "#다산에스알 #디비테크놀로지스 #dBTechnologies #OPERASUB1015 #OPERASUB1018 #OPERA #액티브서브우퍼 안녕하세요. 다산에스알 입니다. 이탈리아 볼로냐(Bologna)의 dBTechnologies가 인기 액티브 스피커 OPERA 패밀리에 새 액티브 서브우퍼 2종을 추가했습니다. 15인치 모델 OPERA SUB 1015와 18인치 모델 OPERA SUB 1018입니다. 두 모델 모두 900W RMS 앰프를 내장했으며, 1018 모델은 최대 135dB(AES75)의 음압을 구현합니다. 주요 솔루션 및 활용 내역 1. 15인치·18인치 두 가지 선택지 OPERA SUB 1015는 15인치 우퍼로 최대 134dB(AES75), 45Hz부터 크로스오버 지점까지 재생합니다. OPERA",
-    "fetchedAt": "2026-12-31T02:05+09:00"
-  },
-  {
-    "source": "dasansr",
-    "sourceName": "다산SR 블로그",
-    "title": "Powersoft. K-array와 함께 개인 항공기 오디오 시장 진출",
-    "link": "https://blog.naver.com/dasansr/224526632118?fromRss=true&trackingCode=rss",
-    "sourceDate": "2026-12-22",
-    "date": "2026-12-22",
-    "brand": "",
-    "company": "다산SR",
-    "category": "프로오디오",
-    "isDomestic": true,
-    "evidence": "#다산에스알 #Powersoft #Karray #Nota #Dragon #KX2 #Keystone #KST110 #SPIXEL #MMFORCE #DolbyAtmos #기내오디오 안녕하세요. 다산에스알 입니다. 이탈리아 피렌체(Florence)의 앰프 전문 기업 Powersoft와 스피커 브랜드 K-array가 미국(United States)의 항공기 오디오 전문 기업 SkyCinema Aviation과 개인·VVIP 항공기용 오디오 시스템 독점 다년 계약을 맺었습니다. SkyCinema Aviation은 앞으로 두 브랜드 제품만을 사용해 전 세계에 시스템을 홍보·통합·판매합니다. 이미 항공기 6대가 계약을 마쳤고, 첫 설치는 2027년 2분기에 완료될 예정입니다. 주요 솔루션 및 활용 내역 1. 두 브랜드를",
-    "fetchedAt": "2026-12-31T02:05+09:00"
-  },
-  {
     "source": "avnetwork",
     "sourceName": "AVNetwork",
-    "title": "JUST IN: FORTÉ Acquires Niza",
-    "link": "https://www.avnetwork.com/news/forte-acquires-niza",
+    "title": "SCN Stocking Stuffers: CableEZ Sampler Pack",
+    "link": "https://www.avnetwork.com/products/cables-connectors/scn-stocking-stuffers-cableez-sampler-pack",
     "sourceDate": "2026-12-22",
     "date": "2026-12-22",
     "brand": "",
     "company": "AVNetwork",
     "category": "프로오디오",
     "isDomestic": false,
-    "evidence": "The Mexico City AV specialists will rebrand as FORTÉ Mexico in 2027.",
-    "fetchedAt": "2026-12-30T02:21+09:00"
+    "evidence": "Good connections belong on the nice list.",
+    "fetchedAt": "2026-12-31T08:42+09:00"
   },
   {
     "source": "avnetwork",
     "sourceName": "AVNetwork",
-    "title": "AV Technology Manager's Guide: Great Installs of 2026 & Your Pain Points Answered",
-    "link": "https://www.avnetwork.com/news/av-technology-managers-guide-great-installs-of-2026-and-your-pain-points-answered",
+    "title": "Kordz Group Makes Strategic Investment in Blustream",
+    "link": "https://www.avnetwork.com/news/kordz-group-makes-strategic-investment-in-blustream",
     "sourceDate": "2026-12-22",
     "date": "2026-12-22",
     "brand": "",
     "company": "AVNetwork",
     "category": "프로오디오",
     "isDomestic": false,
-    "evidence": "Check out more than 30 amazing installations and the teams behind them. Plus, 46 industry experts provide solutions to your pain points.",
-    "fetchedAt": "2026-12-30T02:21+09:00"
+    "evidence": "New ownership structure ensures continuity for Blustream customers and partners.",
+    "fetchedAt": "2026-12-31T08:42+09:00"
+  },
+  {
+    "source": "avnetwork",
+    "sourceName": "AVNetwork",
+    "title": "Cloud Power: Neoscalers Offer Custom Compute for Integrators",
+    "link": "https://www.avnetwork.com/news/cloud-power-neoscalers-offer-custom-compute-for-integrators",
+    "sourceDate": "2026-12-22",
+    "date": "2026-12-22",
+    "brand": "",
+    "company": "AVNetwork",
+    "category": "프로오디오",
+    "isDomestic": false,
+    "evidence": "These data centers offer advantages and opportunities for Pro AV.",
+    "fetchedAt": "2026-12-31T08:42+09:00"
   }
 ]
