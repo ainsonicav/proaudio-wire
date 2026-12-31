@@ -1,5 +1,33 @@
 [
   {
+    "source": "gearnews",
+    "sourceName": "Gearnews",
+    "title": "The Best Combo Amp for Every Budget: Orange, Marshall &#038; More",
+    "link": "https://www.gearnews.com/best-combo-amp-for-every-budget-guitar-1/",
+    "sourceDate": "2026-12-31",
+    "date": "2026-12-31",
+    "brand": "",
+    "company": "Gearnews",
+    "category": "레코딩소프트웨어",
+    "isDomestic": false,
+    "evidence": "The best combo amp for 2027 is one that lets you practice at home, jam in the rehearsal room, and play gigs. Check out these 8 picks! The post The Best Combo Amp for Every Budget: Orange, Marshall & More appeared first on gearnews.com .",
+    "fetchedAt": "2026-12-31T15:39+09:00"
+  },
+  {
+    "source": "gearnews",
+    "sourceName": "Gearnews",
+    "title": "My Highlights of 2026: My Equipment, Music, and Media Picks of the Year",
+    "link": "https://www.gearnews.com/my-highlights-stefan/",
+    "sourceDate": "2026-12-31",
+    "date": "2026-12-31",
+    "brand": "",
+    "company": "Gearnews",
+    "category": "레코딩소프트웨어",
+    "isDomestic": false,
+    "evidence": "A look back through some of my key gear releases, acquisitions, and my favourite music picks of the year. Here are my highlights of 2026! The post My Highlights of 2026: My Equipment, Music, and Media Picks of the Year appeared first on gearnews.com .",
+    "fetchedAt": "2026-12-31T15:39+09:00"
+  },
+  {
     "source": "brand-elation",
     "sourceName": "Elation",
     "title": "LD Arthur Oudin Uses Elation Proteus to Bring Theatrical Impact to La Cassine’s ‘Les Folles Années’",
@@ -1358,45 +1386,17 @@
     "fetchedAt": "2026-12-23T10:28+09:00"
   },
   {
-    "source": "avnetwork",
-    "sourceName": "AVNetwork",
-    "title": "SCN Stocking Stuffers: CableEZ Sampler Pack",
-    "link": "https://www.avnetwork.com/products/cables-connectors/scn-stocking-stuffers-cableez-sampler-pack",
+    "source": "dasansr",
+    "sourceName": "다산SR 블로그",
+    "title": "dBTechnologies의 새 액티브 서브우퍼 OPERA SUB",
+    "link": "https://blog.naver.com/dasansr/224526732808?fromRss=true&trackingCode=rss",
     "sourceDate": "2026-12-22",
     "date": "2026-12-22",
     "brand": "",
-    "company": "AVNetwork",
+    "company": "다산SR",
     "category": "프로오디오",
-    "isDomestic": false,
-    "evidence": "Good connections belong on the nice list.",
-    "fetchedAt": "2026-12-31T08:42+09:00"
-  },
-  {
-    "source": "avnetwork",
-    "sourceName": "AVNetwork",
-    "title": "Kordz Group Makes Strategic Investment in Blustream",
-    "link": "https://www.avnetwork.com/news/kordz-group-makes-strategic-investment-in-blustream",
-    "sourceDate": "2026-12-22",
-    "date": "2026-12-22",
-    "brand": "",
-    "company": "AVNetwork",
-    "category": "프로오디오",
-    "isDomestic": false,
-    "evidence": "New ownership structure ensures continuity for Blustream customers and partners.",
-    "fetchedAt": "2026-12-31T08:42+09:00"
-  },
-  {
-    "source": "avnetwork",
-    "sourceName": "AVNetwork",
-    "title": "Cloud Power: Neoscalers Offer Custom Compute for Integrators",
-    "link": "https://www.avnetwork.com/news/cloud-power-neoscalers-offer-custom-compute-for-integrators",
-    "sourceDate": "2026-12-22",
-    "date": "2026-12-22",
-    "brand": "",
-    "company": "AVNetwork",
-    "category": "프로오디오",
-    "isDomestic": false,
-    "evidence": "These data centers offer advantages and opportunities for Pro AV.",
-    "fetchedAt": "2026-12-31T08:42+09:00"
+    "isDomestic": true,
+    "evidence": "#다산에스알 #디비테크놀로지스 #dBTechnologies #OPERASUB1015 #OPERASUB1018 #OPERA #액티브서브우퍼 안녕하세요. 다산에스알 입니다. 이탈리아 볼로냐(Bologna)의 dBTechnologies가 인기 액티브 스피커 OPERA 패밀리에 새 액티브 서브우퍼 2종을 추가했습니다. 15인치 모델 OPERA SUB 1015와 18인치 모델 OPERA SUB 1018입니다. 두 모델 모두 900W RMS 앰프를 내장했으며, 1018 모델은 최대 135dB(AES75)의 음압을 구현합니다. 주요 솔루션 및 활용 내역 1. 15인치·18인치 두 가지 선택지 OPERA SUB 1015는 15인치 우퍼로 최대 134dB(AES75), 45Hz부터 크로스오버 지점까지 재생합니다. OPERA",
+    "fetchedAt": "2026-12-31T15:39+09:00"
   }
 ]
