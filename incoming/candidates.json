@@ -1106,6 +1106,20 @@
     "fetchedAt": "2026-12-24T10:31+09:00"
   },
   {
+    "source": "samasound-notice",
+    "sourceName": "삼아사운드 공지",
+    "title": "2026 삼아사운드 연말 휴무 및 배송 안내",
+    "link": "https://www.samasound.co.kr/article/공지사항/1/6805/",
+    "sourceDate": "2026-12-23",
+    "date": "2026-12-23",
+    "brand": "",
+    "company": "삼아사운드",
+    "category": "프로오디오",
+    "isDomestic": true,
+    "evidence": "",
+    "fetchedAt": "2027-01-01T08:41+09:00"
+  },
+  {
     "source": "prosoundweb",
     "sourceName": "ProSoundWeb",
     "title": "Phase &#038; Polarity: Causes And Effects, Differences, Consequences",
@@ -1383,20 +1397,6 @@
     "category": "레코딩소프트웨어",
     "isDomestic": false,
     "evidence": "Low Hiss Systems’ eSPI Mini promises to let you take the SP-1200 workflow on the road, with a battery, analog filters, a 12-bit DAC and more. The post Low Hiss Systems eSPI Mini: A Portable SP-1200 for Less Than $1000?! appeared first on gearnews.com .",
-    "fetchedAt": "2026-12-23T10:27+09:00"
-  },
-  {
-    "source": "gearnews",
-    "sourceName": "Gearnews",
-    "title": "Acon Digital Mix and Mastering Suite 2: New Core Technology and 2 New Plugins",
-    "link": "https://www.gearnews.com/acon-digital-mix-and-mastering-suite-studio/",
-    "sourceDate": "2026-12-23",
-    "date": "2026-12-23",
-    "brand": "",
-    "company": "Gearnews",
-    "category": "레코딩소프트웨어",
-    "isDomestic": false,
-    "evidence": "Inside Acon Digital Mix and Mastering Suite 2, you can find new processing tech under the hood along with some versatile new plugins for your workflow. The post Acon Digital Mix and Mastering Suite 2: New Core Technology and 2 New Plugins appeared first on gearnews.com .",
     "fetchedAt": "2026-12-23T10:27+09:00"
   }
 ]
