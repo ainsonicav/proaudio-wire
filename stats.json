@@ -1,51 +1,51 @@
 {
-  "generated_at": "2026-12-31T03:46:35Z",
+  "generated_at": "2026-12-31T21:36:02Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 29,
-    "month": 198,
-    "total": 644
+    "week": 34,
+    "month": 203,
+    "total": 649
   },
   "top_brands_week": [
     {
       "brand": "ProSoundWeb",
-      "count": 5
+      "count": 6
     },
     {
-      "brand": "SIMGOT",
+      "brand": "DALI",
       "count": 1
     },
     {
-      "brand": "Allen & Heath",
+      "brand": "AIMS",
       "count": 1
     },
     {
-      "brand": "UJAM",
+      "brand": "Elation",
       "count": 1
     },
     {
-      "brand": "HARMAN Professional",
+      "brand": "GC Audio",
       "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 18,
+      "count": 21,
       "pct": 62
     },
     {
       "category": "컨슈머오디오",
-      "count": 2,
-      "pct": 7
+      "count": 3,
+      "pct": 9
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 8,
-      "pct": 28
+      "count": 9,
+      "pct": 26
     },
     {
       "category": "기타",
@@ -56,40 +56,40 @@
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 134,
-      "pct": 68
+      "count": 137,
+      "pct": 67
     },
     {
       "category": "컨슈머오디오",
-      "count": 7,
+      "count": 8,
       "pct": 4
     },
     {
       "category": "레코딩소프트웨어",
-      "count": 40,
+      "count": 41,
       "pct": 20
     },
     {
       "category": "기타",
       "count": 17,
-      "pct": 9
+      "pct": 8
     }
   ],
   "latency_hours_month": {
     "median": 48.0,
     "p90": 120.0,
-    "sample": 198
+    "sample": 203
   },
   "source_health": [
     {
       "host": "prosoundweb.com",
-      "items": 228,
+      "items": 229,
       "last": "2026-12-30"
     },
     {
       "host": "soundonsound.com",
-      "items": 53,
-      "last": "2026-12-30"
+      "items": 54,
+      "last": "2026-12-31"
     },
     {
       "host": "gearnews.com",
@@ -108,8 +108,8 @@
     },
     {
       "host": "soundcat.co.kr",
-      "items": 26,
-      "last": "2026-12-29"
+      "items": 27,
+      "last": "2026-12-30"
     },
     {
       "host": "avnetwork.com",
