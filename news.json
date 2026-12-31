@@ -13,7 +13,9 @@
     "status": "published",
     "isDomestic": true,
     "category": "컨슈머오디오",
-    "addedDate": "2027-01-01"
+    "addedDate": "2027-01-01",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fres.cloudinary.com%2Fdalispeakers%2Fimage%2Fupload%2Fv1797603198%2FStoryblok%2FImages%2FNews%2FDALI-KUPID-wins-SoundStagfe-Network-Product-of-the-Year-Award-2026.jpg&w=640&default=1",
+    "imageSource": "body"
   },
   {
     "id": "news-659",
@@ -29,7 +31,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2027-01-01"
+    "addedDate": "2027-01-01",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.churchproduction.com%2Fdownloads%2F34352%2Fdownload%2FIPMX-networking-1024x576px.jpg%3Fcb%3Dd703e8401ced4b4e2be7751c4970dddf%26w%3D1024&w=640&default=1",
+    "imageSource": "original"
   },
   {
     "id": "news-660",
@@ -45,7 +49,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2027-01-01"
+    "addedDate": "2027-01-01",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.elationlighting.com%2Fcdn%2Fshop%2Farticles%2FLa_Cassine_Proteus_Header.jpg%3Fv%3D1798655191%26width%3D2048&w=640&default=1",
+    "imageSource": "original"
   },
   {
     "id": "news-661",
@@ -61,7 +67,8 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2027-01-01"
+    "addedDate": "2027-01-01",
+    "imageTried": "2026-12-31:g"
   },
   {
     "id": "news-662",
@@ -77,7 +84,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "레코딩소프트웨어",
-    "addedDate": "2027-01-01"
+    "addedDate": "2027-01-01",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fdt7v1i9vyp3mf.cloudfront.net%2Fstyles%2Fheader%2Fs3%2Fimagelibrary%2Fg%2Fgc_audio_advance_view-vVEo1.afNl7.dDPxsjDfJKOxaM9rczgx.jpg&w=640&default=1",
+    "imageSource": "body"
   },
   {
     "id": "news-653",
