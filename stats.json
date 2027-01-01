@@ -1,62 +1,62 @@
 {
-  "generated_at": "2027-01-01T21:40:27Z",
+  "generated_at": "2027-01-01T23:32:55Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 36,
-    "month": 201,
-    "total": 654
+    "week": 43,
+    "month": 208,
+    "total": 661
   },
   "top_brands_week": [
     {
       "brand": "ProSoundWeb",
-      "count": 8
+      "count": 11
     },
     {
-      "brand": "iFi Audio",
+      "brand": "Golden Age Audio",
       "count": 1
     },
     {
-      "brand": "RØDE",
+      "brand": "Heritage Audio",
       "count": 1
     },
     {
-      "brand": "Fryette",
+      "brand": "midiphy",
       "count": 1
     },
     {
-      "brand": "DALI",
+      "brand": "Peavey",
       "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 25,
-      "pct": 69
+      "count": 30,
+      "pct": 70
     },
     {
       "category": "컨슈머오디오",
       "count": 4,
-      "pct": 11
+      "pct": 9
     },
     {
       "category": "레코딩소프트웨어",
       "count": 6,
-      "pct": 17
+      "pct": 14
     },
     {
       "category": "기타",
-      "count": 1,
-      "pct": 3
+      "count": 3,
+      "pct": 7
     }
   ],
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 135,
+      "count": 140,
       "pct": 67
     },
     {
@@ -67,23 +67,23 @@
     {
       "category": "레코딩소프트웨어",
       "count": 40,
-      "pct": 20
+      "pct": 19
     },
     {
       "category": "기타",
-      "count": 17,
-      "pct": 8
+      "count": 19,
+      "pct": 9
     }
   ],
   "latency_hours_month": {
     "median": 48.0,
     "p90": 120.0,
-    "sample": 201
+    "sample": 208
   },
   "source_health": [
     {
       "host": "prosoundweb.com",
-      "items": 231,
+      "items": 234,
       "last": "2027-01-01"
     },
     {
@@ -93,17 +93,17 @@
     },
     {
       "host": "gearnews.com",
-      "items": 43,
-      "last": "2026-12-29"
+      "items": 44,
+      "last": "2026-12-31"
+    },
+    {
+      "host": "gearspace.com",
+      "items": 32,
+      "last": "2027-01-01"
     },
     {
       "host": "blog.naver.com",
       "items": 32,
-      "last": "2026-12-28"
-    },
-    {
-      "host": "gearspace.com",
-      "items": 29,
       "last": "2026-12-28"
     },
     {
