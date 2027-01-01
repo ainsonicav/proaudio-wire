@@ -1,51 +1,51 @@
 {
-  "generated_at": "2027-01-01T03:53:03Z",
+  "generated_at": "2027-01-01T21:37:45Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 31,
-    "month": 196,
-    "total": 649
+    "week": 35,
+    "month": 200,
+    "total": 653
   },
   "top_brands_week": [
     {
       "brand": "ProSoundWeb",
-      "count": 6
+      "count": 7
+    },
+    {
+      "brand": "iFi Audio",
+      "count": 1
+    },
+    {
+      "brand": "RØDE",
+      "count": 1
+    },
+    {
+      "brand": "Fryette",
+      "count": 1
     },
     {
       "brand": "DALI",
-      "count": 1
-    },
-    {
-      "brand": "AIMS",
-      "count": 1
-    },
-    {
-      "brand": "Elation",
-      "count": 1
-    },
-    {
-      "brand": "GC Audio",
       "count": 1
     }
   ],
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 21,
-      "pct": 68
+      "count": 24,
+      "pct": 69
     },
     {
       "category": "컨슈머오디오",
-      "count": 3,
-      "pct": 10
+      "count": 4,
+      "pct": 11
     },
     {
       "category": "레코딩소프트웨어",
       "count": 6,
-      "pct": 19
+      "pct": 17
     },
     {
       "category": "기타",
@@ -56,12 +56,12 @@
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 131,
+      "count": 134,
       "pct": 67
     },
     {
       "category": "컨슈머오디오",
-      "count": 8,
+      "count": 9,
       "pct": 4
     },
     {
@@ -72,24 +72,24 @@
     {
       "category": "기타",
       "count": 17,
-      "pct": 9
+      "pct": 8
     }
   ],
   "latency_hours_month": {
     "median": 48.0,
     "p90": 120.0,
-    "sample": 196
+    "sample": 200
   },
   "source_health": [
     {
       "host": "prosoundweb.com",
-      "items": 229,
-      "last": "2026-12-30"
+      "items": 230,
+      "last": "2027-01-01"
     },
     {
       "host": "soundonsound.com",
-      "items": 54,
-      "last": "2026-12-31"
+      "items": 55,
+      "last": "2027-01-01"
     },
     {
       "host": "gearnews.com",
@@ -108,7 +108,7 @@
     },
     {
       "host": "soundcat.co.kr",
-      "items": 27,
+      "items": 28,
       "last": "2026-12-30"
     },
     {
@@ -137,9 +137,9 @@
       "last": "2026-10-01"
     },
     {
-      "host": "newsroom.sennheiser.com",
+      "host": "churchproduction.com",
       "items": 5,
-      "last": "2026-12-21"
+      "last": "2027-01-01"
     }
   ]
 }
