@@ -1302,6 +1302,20 @@
     "fetchedAt": "2026-12-24T10:31+09:00"
   },
   {
+    "source": "avnetwork",
+    "sourceName": "AVNetwork",
+    "title": "You Voted. We Listened. Here Is Pro AV's Favorite Holiday Movie of All Time",
+    "link": "https://www.avnetwork.com/news/you-voted-we-listened-here-is-pro-avs-favorite-holiday-movie-of-all-time",
+    "sourceDate": "2026-12-23",
+    "date": "2026-12-23",
+    "brand": "",
+    "company": "AVNetwork",
+    "category": "프로오디오",
+    "isDomestic": false,
+    "evidence": "The Ho-Ho-Holiday Movie Blitz has spoken. And the winner is...",
+    "fetchedAt": "2027-01-02T08:48+09:00"
+  },
+  {
     "source": "samasound-notice",
     "sourceName": "삼아사운드 공지",
     "title": "2026 삼아사운드 연말 휴무 및 배송 안내",
@@ -1383,20 +1397,6 @@
     "category": "프로오디오",
     "isDomestic": false,
     "evidence": "An interactive journey just in time for the holidays.",
-    "fetchedAt": "2026-12-24T04:04+09:00"
-  },
-  {
-    "source": "avnetwork",
-    "sourceName": "AVNetwork",
-    "title": "SCN Stocking Stuffers: Mount-It! PRO’s MI-309 Ultra-Slim Full Motion Wall Mount",
-    "link": "https://www.avnetwork.com/products/scn-stocking-stuffers-mount-it-pros-mi-309-ultra-slim-full-motion-wall-mount",
-    "sourceDate": "2026-12-23",
-    "date": "2026-12-23",
-    "brand": "",
-    "company": "AVNetwork",
-    "category": "프로오디오",
-    "isDomestic": false,
-    "evidence": "Santa bringing you a TV this year? Give it a Lift.",
     "fetchedAt": "2026-12-24T04:04+09:00"
   }
 ]
