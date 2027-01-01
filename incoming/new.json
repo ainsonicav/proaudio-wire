@@ -1,0 +1,72 @@
+[
+  {
+    "date": "2027-01-01",
+    "sourceDate": "2027-01-01",
+    "company": "Røde",
+    "brand": "RØDE",
+    "productName": "RØDECaster Video 펌웨어 v1.5",
+    "type": "업데이트",
+    "summary": "Røde가 RØDECaster Video, Video S, Video Core용 펌웨어 v1.5를 공개했습니다. 4K와 FHD 캡처 모드에서 입력 버튼 1~4로 카메라를 전환하고, 전환 기록을 OTIO 파일로 저장해 DaVinci Resolve나 Adobe Premiere Pro에서 편집 타임라인을 자동으로 복원할 수 있습니다. 웹캠 같은 USB-C/UVC 기기도 입력으로 쓸 수 있으며, Video S와 Core는 네 번째 캡처·ISO 녹화 채널이 추가됩니다.",
+    "link": "https://www.churchproduction.com/gear/r%C3%B8decaster-free-firmware-update-v1-5-announced/",
+    "evidence": "Røde announces firmware v1.5, a free update for the RødeCaster Video, RødeCaster Video S and RødeCaster Video Core devices",
+    "status": "published",
+    "isDomestic": false,
+    "category": "프로오디오"
+  },
+  {
+    "date": "2027-01-01",
+    "sourceDate": "2027-01-01",
+    "company": "ProSoundWeb",
+    "brand": "ProSoundWeb",
+    "productName": "Power Amplifier 용어와 전압 증폭 해설",
+    "type": "행사",
+    "summary": "ProSoundWeb이 '파워 앰프'라는 용어가 왜 부정확한지 해설했습니다. 앰프는 전력을 직접 키우는 장치가 아니라 전압을 증폭하고 전류 공급을 조절하며, 전력은 전압과 전류의 곱으로 정해지는 결과값이라는 설명입니다. 출력 와트 표기는 부하 임피던스와 함께 봐야 하며, 이 관계를 이해하면 임피던스 정합과 클리핑, 정격 출력이 부하에 따라 달라지는 이유를 판단하기 쉽다고 정리했습니다.",
+    "link": "https://www.prosoundweb.com/3-a-common-misnomer-clarifying-the-term-power-amplifier-what-they-really-do/",
+    "evidence": "Amplifiers don't create power, nor do they directly amplify power as an independent quantity. What they actually amplify is voltage",
+    "status": "published",
+    "isDomestic": false,
+    "category": "프로오디오"
+  },
+  {
+    "date": "2027-01-01",
+    "sourceDate": "2027-01-01",
+    "company": "Fryette",
+    "brand": "Fryette",
+    "productName": "ZMACS 8X8 앰프·캐비닛 스위처",
+    "type": "신제품",
+    "summary": "Fryette가 앰프 8대와 캐비닛 8대를 연결해 조합을 바꿀 수 있는 ZMACS 8X8을 발표했습니다. 기존 ZMACS 4X4의 두 배 용량으로, 본체 조작이나 외부 MIDI 컨트롤러로 패치 변경 없이 전환할 수 있고 신호 경로는 전 아날로그 방식입니다. 임피던스는 2/4, 8, 16Ω 중 프로그래밍해 선택할 수 있으며 연속 100W까지 처리하고, 캐비닛 두 대 동시 선택도 지원합니다. 가격은 1,299달러이며 출시 시기는 아직 확정되지 않았습니다.",
+    "link": "https://www.soundonsound.com/news/fryette-launch-zmacs-8x8",
+    "evidence": "The ZMACS 8X8 doubles up on the capacity of the existing ZMACS 4X4, providing enough connectivity to hook up eight amps and eight cabinets.",
+    "status": "published",
+    "isDomestic": false,
+    "category": "프로오디오"
+  },
+  {
+    "date": "2026-12-28",
+    "sourceDate": "2026-12-28",
+    "company": "Behringer",
+    "brand": "Behringer",
+    "productName": "Pro VS Mini 펌웨어 3.0",
+    "type": "업데이트",
+    "summary": "Behringer가 소형 신시사이저 Pro VS Mini용 펌웨어 3.0을 공개했습니다. FM 합성이 새로 들어갔고 알고리즘 다섯 가지를 제공하며, 조이스틱으로 오실레이터 간 변조량을 조절할 수 있습니다. 플랜저, 페이저, 테이프 에코, 드라이브 네 가지 이펙트가 추가돼 전체 이펙트는 일곱 종류가 됐고, 전원과 MIDI에 쓰는 USB 케이블로 오디오 녹음도 가능해졌습니다. 새 팩토리 프리셋 32개도 함께 제공됩니다.",
+    "link": "https://www.gearnews.com/behringer-pro-vs-mini-update/",
+    "evidence": "Behringer's Pro VS Mini receives a v3.0 firmware update that brings a collection of useful updates, including FM, new FX and audio over USB!",
+    "status": "published",
+    "isDomestic": false,
+    "category": "레코딩소프트웨어"
+  },
+  {
+    "date": "2026-12-30",
+    "sourceDate": "2026-12-30",
+    "company": "사운드캣",
+    "brand": "iFi Audio",
+    "productName": "GO blu Air LDAC 990kbps 활용 해설",
+    "type": "행사",
+    "summary": "사운드캣이 유튜브 뮤직을 LDAC 990kbps로 들을 때의 음질 차이를 해설했습니다. 유튜브 뮤직 프리미엄은 최대 256kbps로 전송하지만, 스마트폰에서 블루투스 기기로 보낼 때는 다시 압축되므로 LDAC 전송률을 높이면 추가 손실을 줄일 수 있다는 설명입니다. LDAC 음질 우선 모드는 샘플링 주파수 48kHz나 96kHz에서 990kbps, 44.1kHz나 88.2kHz에서 909kbps로 동작하며, 무선 환경이 혼잡하면 자동 모드가 권장됩니다.",
+    "link": "https://soundcat.co.kr/product_news/?idx=177477239&bmode=view",
+    "evidence": "LDAC의 전송률을 높이면 블루투스로 소리를 보낼 때 생기는 추가 손실을 줄일 수 있거든요.",
+    "status": "published",
+    "isDomestic": true,
+    "category": "컨슈머오디오"
+  }
+]
