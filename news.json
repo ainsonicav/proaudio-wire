@@ -13,7 +13,9 @@
     "status": "published",
     "isDomestic": true,
     "category": "컨슈머오디오",
-    "addedDate": "2027-01-02"
+    "addedDate": "2027-01-02",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.imweb.me%2Fupload%2FS202204112306568c4f019%2F3c006513546f3.png&w=640&default=1",
+    "imageSource": "body"
   },
   {
     "id": "news-664",
@@ -29,7 +31,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2027-01-02"
+    "addedDate": "2027-01-02",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.churchproduction.com%2Fdownloads%2F34465%2Fdownload%2Frode-rodecaster-video-s-packaging-three-quarter-6690x4181-rgb.jpg%3Fcb%3Dd96dc9aa5a09912da6a21ecd49450571%26w%3D1024&w=640&default=1",
+    "imageSource": "original"
   },
   {
     "id": "news-665",
@@ -45,7 +49,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2027-01-02"
+    "addedDate": "2027-01-02",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.prosoundweb.com%2Fwp-content%2Fuploads%2F2026%2F04%2FAmplifier-Open-1024x683.jpg&w=640&default=1",
+    "imageSource": "original"
   },
   {
     "id": "news-666",
@@ -61,7 +67,9 @@
     "status": "published",
     "isDomestic": false,
     "category": "프로오디오",
-    "addedDate": "2027-01-02"
+    "addedDate": "2027-01-02",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fdt7v1i9vyp3mf.cloudfront.net%2Fstyles%2Fheader%2Fs3%2Fimagelibrary%2Ff%2Ffryette_zmacs_8x8-AlcD6dn4Gp9J5Y3hkDBMcoJz1YqxRrcl.jpg&w=640&default=1",
+    "imageSource": "body"
   },
   {
     "id": "news-658",
