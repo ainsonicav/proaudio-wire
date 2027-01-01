@@ -13,7 +13,8 @@
     "status": "published",
     "summary": "ProSoundWeb이 지역 음향 회사가 변동이 큰 시장에서 버티는 운영 전략을 정리했습니다. 라인어레이와 네트워크 DSP 같은 플랫폼 투자는 비수기에도 비용이 남고, 프리랜서 인력 확보도 성수기에 어려워진다는 점을 짚었습니다. 대안으로 핵심 인력을 유지하고 부족한 장비는 교차 대여로 채우며, 설치·기업 AV처럼 계절 변동을 덜 타는 일을 함께 맡는 방식을 제시했습니다.",
     "type": "행사",
-    "addedDate": "2027-01-02"
+    "addedDate": "2027-01-02",
+    "imageTried": "2027-01-01:g"
   },
   {
     "id": "news-669",
@@ -29,7 +30,9 @@
     "status": "published",
     "summary": "ProSoundWeb이 교회 음향 기술자 Gary Zandstra의 라이브 믹싱 실전 연재 'How Z Does It'를 2026년 인기 기사 1위로 소개했습니다. 연재는 킥드럼과 톰, 하이햇·심벌, 보컬, 전기·어쿠스틱 기타를 전체 밴드 믹스 안에 앉히는 방법을 단계별로 다룹니다. 마이크 선택과 배치, EQ·컴프레션 같은 기본기를 예배 믹스 기준으로 정리한 자료입니다.",
     "type": "행사",
-    "addedDate": "2027-01-02"
+    "addedDate": "2027-01-02",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.prosoundweb.com%2Fwp-content%2Fuploads%2F2026%2F05%2FStudio-Live-Open.jpg&w=640&default=1",
+    "imageSource": "search"
   },
   {
     "id": "news-670",
@@ -45,7 +48,8 @@
     "status": "published",
     "summary": "ProSoundWeb이 1978년 라이브 음향을 배우던 시절의 경험을 돌아보는 글을 실었습니다. 멘터 없이 장비 브로슈어와 Altec Lansing 기술 자료로 익혔고, 스피커를 나란히 붙이면 위상 상쇄가 생긴다는 원리를 현장에서 확인했다는 내용입니다. 혼을 쌓아 각도를 벌리는 배치와 5웨이 크로스오버 운용처럼, 지금도 설치·공연 현장에서 쓰는 기본 원칙이 어떻게 몸에 익었는지 보여줍니다.",
     "type": "행사",
-    "addedDate": "2027-01-02"
+    "addedDate": "2027-01-02",
+    "imageTried": "2027-01-01:g"
   },
   {
     "id": "news-671",
@@ -61,7 +65,9 @@
     "status": "published",
     "summary": "Golden Age Audio가 Pre-73 20주년 한정판 마이크 프리앰프를 발표했습니다. 빈티지 '73 프리앰프 16대를 분해·측정해 부품을 다시 골랐고, 최대 게인 80dB와 입력 임피던스 1200Ω·300Ω 전환, -14dB 출력 패드를 갖췄습니다. 마이크·라인·악기 입력과 인서트 단자를 갖춘 하프랙형으로, 2026년 12월 30일부터 사전 주문을 받고 2027년 1분기 초 출하 예정이며 미국 가격은 399달러입니다.",
     "type": "신제품",
-    "addedDate": "2027-01-02"
+    "addedDate": "2027-01-02",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fcdn11.bigcommerce.com%2Fs-1ipi5w%2Fimages%2Fstencil%2F1280x1280%2Fproducts%2F5221%2F13177%2FGolden_Age_-_Pre-73_20th_Anniversary_-_Top_Down__52820.1798643116.jpg%3Fc%3D2&w=640&default=1",
+    "imageSource": "search"
   },
   {
     "id": "news-672",
@@ -77,7 +83,9 @@
     "status": "published",
     "summary": "Heritage Audio가 LANG Electronics의 500 시리즈 EQ 두 종, 3밴드 350L과 10밴드 그래픽 EQ 360L을 발표했습니다. 350L은 세 밴드에서 18개 주파수를 고를 수 있고, 360L은 31Hz부터 16kHz까지 한 옥타브 간격으로 ±12dB를 조절합니다. 두 제품 모두 전용 LANG 트랜스포머를 쓰며, 구매 시 LANG 500 시리즈 플러그인 모음을 함께 제공합니다. 가격은 350L이 459달러, 360L이 399달러입니다.",
     "type": "신제품",
-    "addedDate": "2027-01-02"
+    "addedDate": "2027-01-02",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fmmagimg.speedgabia.com%2F2026%2F12%2Fimg-1798642286413-2560c456dc64db16.webp&w=640&default=1",
+    "imageSource": "search"
   },
   {
     "id": "news-673",
@@ -93,7 +101,9 @@
     "status": "published",
     "summary": "midiphy가 유로랙용 표현 시퀀서 LoopA v3를 발표했습니다. 연주하며 녹음하는 방식으로 MIDI·MPE·다성 CV를 다루고, 384 PPQN 해상도와 최대 15분 분량을 되살리는 고스트 레코더를 갖췄습니다. 16비트 CV 출력 8개와 게이트 출력 8개, MIDI 입력·출력 각 4개를 제공하며 컴퓨터 없이도 동작합니다. 38HP 모듈로 가격은 부가세 포함 599유로입니다.",
     "type": "신제품",
-    "addedDate": "2027-01-02"
+    "addedDate": "2027-01-02",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fwww.midiphy.com%2Fimg%2Fscrolldrive%2Floopa-v3%2Fposter-1600.webp&w=640&default=1",
+    "imageSource": "search"
   },
   {
     "id": "news-674",
@@ -109,7 +119,9 @@
     "status": "published",
     "summary": "Peavey가 Legacy Preamp Series에 Nashville 400 프리앰프 페달을 추가해 라인업을 여섯 종으로 늘렸습니다. 페달 스틸 연주자들이 쓰던 Nashville 400/112 앰프의 프리앰프부를 바탕으로 1997년 공장 개조 사양을 반영했고, Pre Gain·Post Gain과 3밴드 EQ, Mid Shift, Active Presence를 갖췄습니다. 9V 전원에서 100mA 미만을 쓰며 가격은 199유로입니다.",
     "type": "신제품",
-    "addedDate": "2027-01-02"
+    "addedDate": "2027-01-02",
+    "imageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fcdn-uploads.gearnews.com%2Fuploads%2F2026%2F12%2FPeavey-Nashville-400-Preamp-New-Model-added-to-Legacy-Preamp-Series.jpg&w=640&default=1",
+    "imageSource": "original"
   },
   {
     "id": "news-667",
