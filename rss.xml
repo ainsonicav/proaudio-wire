@@ -9,6 +9,16 @@
     <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
 
     <item>
+      <title>[행사] ProSoundWeb - 스튜디오에서 대형 공연장으로 옮긴 믹싱 전환기</title>
+      <link>https://news.ainsonic.com/n/news-667.html</link>
+      <description>ProSoundWeb이 20년 넘게 레코딩 믹싱을 해 온 엔지니어가 대형 공연장 라이브 사운드로 옮기며 겪은 전환 과정을 소개했습니다. 스튜디오와 달리 라이브에서는 공연장마다 PA와 공간이 달라 신뢰할 모니터링 기준이 없고, 관객이 들어차면 음향 조건도 바뀐다는 점을 짚었습니다. 핵심 원칙은 믹스 자체를 먼저 완성하고 PA 튜닝은 별도 체계로 다루는 것으로, 두 작업을 섞지 않는 것이 중요하다고 정리했습니다.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">news-667</guid>
+      <category>행사</category>
+      <category>프로오디오</category>
+    </item>
+
+    <item>
       <title>[업데이트] RØDE - RØDECaster Video 펌웨어 v1.5</title>
       <link>https://news.ainsonic.com/n/news-664.html</link>
       <description>Røde가 RØDECaster Video, Video S, Video Core용 펌웨어 v1.5를 공개했습니다. 4K와 FHD 캡처 모드에서 입력 버튼 1~4로 카메라를 전환하고, 전환 기록을 OTIO 파일로 저장해 DaVinci Resolve나 Adobe Premiere Pro에서 편집 타임라인을 자동으로 복원할 수 있습니다. 웹캠 같은 USB-C/UVC 기기도 입력으로 쓸 수 있으며, Video S와 Core는 네 번째 캡처·ISO 녹화 채널이 추가됩니다.</description>
@@ -395,16 +405,6 @@
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">news-631</guid>
       <category>행사</category>
-      <category>프로오디오</category>
-    </item>
-
-    <item>
-      <title>[신제품] TASCAM - Sonicview Rack·Sonicview Matrix App</title>
-      <link>https://news.ainsonic.com/n/news-626.html</link>
-      <description>TASCAM이 방송용 오디오 라우팅 매트릭스 믹서 Sonicview Rack과 N-1 매트릭스 앱 Sonicview Matrix App을 발표했습니다. 4U 랙 본체는 아날로그 16입력·16출력과 리던던트 Dante 64입력·64출력을 갖추고, 96kHz FPGA 믹싱 엔진으로 아날로그 입출력 지연 0.51ms를 냅니다. Matrix App은 최대 32×24 매트릭스 설정을 지원해 방송 N-1과 홀 설비 음향에 쓸 수 있습니다.</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">news-626</guid>
-      <category>신제품</category>
       <category>프로오디오</category>
     </item>
 

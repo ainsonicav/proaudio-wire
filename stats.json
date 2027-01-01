@@ -1,18 +1,18 @@
 {
-  "generated_at": "2027-01-01T21:38:03Z",
+  "generated_at": "2027-01-01T21:40:08Z",
   "window_days": {
     "week": 7,
     "month": 30
   },
   "counts": {
-    "week": 35,
-    "month": 200,
-    "total": 653
+    "week": 36,
+    "month": 201,
+    "total": 654
   },
   "top_brands_week": [
     {
       "brand": "ProSoundWeb",
-      "count": 7
+      "count": 8
     },
     {
       "brand": "iFi Audio",
@@ -34,7 +34,7 @@
   "category_ratio_week": [
     {
       "category": "프로오디오",
-      "count": 24,
+      "count": 25,
       "pct": 69
     },
     {
@@ -56,7 +56,7 @@
   "category_ratio_month": [
     {
       "category": "프로오디오",
-      "count": 134,
+      "count": 135,
       "pct": 67
     },
     {
@@ -78,12 +78,12 @@
   "latency_hours_month": {
     "median": 48.0,
     "p90": 120.0,
-    "sample": 200
+    "sample": 201
   },
   "source_health": [
     {
       "host": "prosoundweb.com",
-      "items": 230,
+      "items": 231,
       "last": "2027-01-01"
     },
     {

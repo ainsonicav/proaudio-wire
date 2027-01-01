@@ -1,5 +1,21 @@
 [
   {
+    "id": "news-667",
+    "date": "2027-01-01",
+    "sourceDate": "2027-01-01",
+    "company": "ProSoundWeb",
+    "brand": "ProSoundWeb",
+    "productName": "스튜디오에서 대형 공연장으로 옮긴 믹싱 전환기",
+    "type": "행사",
+    "summary": "ProSoundWeb이 20년 넘게 레코딩 믹싱을 해 온 엔지니어가 대형 공연장 라이브 사운드로 옮기며 겪은 전환 과정을 소개했습니다. 스튜디오와 달리 라이브에서는 공연장마다 PA와 공간이 달라 신뢰할 모니터링 기준이 없고, 관객이 들어차면 음향 조건도 바뀐다는 점을 짚었습니다. 핵심 원칙은 믹스 자체를 먼저 완성하고 PA 튜닝은 별도 체계로 다루는 것으로, 두 작업을 섞지 않는 것이 중요하다고 정리했습니다.",
+    "link": "https://www.prosoundweb.com/2-what-the-studio-didnt-teach-me-a-multi-platinum-recording-mixers-transition-into-large-venue-live-sound/",
+    "evidence": "In a live environment, there is no trusted monitoring system waiting for you. Every venue sounds different.",
+    "status": "published",
+    "isDomestic": false,
+    "category": "프로오디오",
+    "addedDate": "2027-01-02"
+  },
+  {
     "id": "news-663",
     "date": "2026-12-30",
     "sourceDate": "2026-12-30",
