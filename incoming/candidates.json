@@ -1,5 +1,33 @@
 [
   {
+    "source": "churchproduction",
+    "sourceName": "Church Production Magazine",
+    "title": "Touring Engineer Builds Free Wireless Planner for Church Volunteers",
+    "link": "https://www.churchproduction.com/gear/touring-engineer-builds-free-wireless-planner-for-church-vol/",
+    "sourceDate": "2027-01-02",
+    "date": "2027-01-02",
+    "brand": "",
+    "company": "Church Production Magazine",
+    "category": "프로오디오",
+    "isDomestic": false,
+    "evidence": "SteadyRF suggests frequency for each mic and in-ear monitor and guides user through a test with backup frequencies.",
+    "fetchedAt": "2027-01-02T15:38+09:00"
+  },
+  {
+    "source": "gearnews",
+    "sourceName": "Gearnews",
+    "title": "How to Learn Guitar More Effectively in 2027",
+    "link": "https://www.gearnews.com/how-to-learn-guitar-more-effectively-in-2027/",
+    "sourceDate": "2027-01-02",
+    "date": "2027-01-02",
+    "brand": "",
+    "company": "Gearnews",
+    "category": "레코딩소프트웨어",
+    "isDomestic": false,
+    "evidence": "Understanding how to learn guitar more effectively is vital for making progress. Here's how to push past the beginner barrier. The post How to Learn Guitar More Effectively in 2027 appeared first on gearnews.com .",
+    "fetchedAt": "2027-01-02T15:38+09:00"
+  },
+  {
     "source": "soundonsound",
     "sourceName": "Sound on Sound",
     "title": "Fryette launch the ZMACS 8X8",
@@ -1304,6 +1332,20 @@
   {
     "source": "avnetwork",
     "sourceName": "AVNetwork",
+    "title": "SCN Stocking Stuffers: Mount-It! PRO’s MI-309 Ultra-Slim Full Motion Wall Mount",
+    "link": "https://www.avnetwork.com/products/scn-stocking-stuffers-mount-it-pros-mi-309-ultra-slim-full-motion-wall-mount",
+    "sourceDate": "2026-12-23",
+    "date": "2026-12-23",
+    "brand": "",
+    "company": "AVNetwork",
+    "category": "프로오디오",
+    "isDomestic": false,
+    "evidence": "Santa bringing you a TV this year? Give it a Lift.",
+    "fetchedAt": "2027-01-02T15:38+09:00"
+  },
+  {
+    "source": "avnetwork",
+    "sourceName": "AVNetwork",
     "title": "You Voted. We Listened. Here Is Pro AV's Favorite Holiday Movie of All Time",
     "link": "https://www.avnetwork.com/news/you-voted-we-listened-here-is-pro-avs-favorite-holiday-movie-of-all-time",
     "sourceDate": "2026-12-23",
@@ -1355,48 +1397,6 @@
     "category": "프로오디오",
     "isDomestic": false,
     "evidence": "Event at Merdeka Square featuring more than 200 musicians supported by a main system incorporating VHD2.0 mid-high enclosures and more to deliver coverage to approximately 20,000 in attendance. The post KV2 Audio Delivers Consistency At Jakarta’s Monas Grand Concert 2026 In Indonesia appeared first on ProSoundWeb .",
-    "fetchedAt": "2026-12-24T04:04+09:00"
-  },
-  {
-    "source": "prosoundweb",
-    "sourceName": "ProSoundWeb",
-    "title": "Violet Audio Announces New V3 Firmware For dMix 128 Mixing Platform",
-    "link": "https://www.prosoundweb.com/violet-audio-announces-new-v3-firmware-for-dmix-128-mixing-platform/",
-    "sourceDate": "2026-12-23",
-    "date": "2026-12-23",
-    "brand": "",
-    "company": "ProSoundWeb",
-    "category": "프로오디오",
-    "isDomestic": false,
-    "evidence": "Delivers multitrack recording and playback, expanded USB audio connectivity, additional mixing capacity, and signal processing capabilities. The post Violet Audio Announces New V3 Firmware For dMix 128 Mixing Platform appeared first on ProSoundWeb .",
-    "fetchedAt": "2026-12-24T04:04+09:00"
-  },
-  {
-    "source": "avnetwork",
-    "sourceName": "AVNetwork",
-    "title": "AVDG Helps Expand MTSU’s Esports Level Up Arena",
-    "link": "https://www.avnetwork.com/news/avdg-helps-expand-mtsus-esports-level-up-arena",
-    "sourceDate": "2026-12-23",
-    "date": "2026-12-23",
-    "brand": "",
-    "company": "AVNetwork",
-    "category": "프로오디오",
-    "isDomestic": false,
-    "evidence": "Extron infrastructure and NAV programming connect gaming, live viewing, and student operated production.",
-    "fetchedAt": "2026-12-24T04:04+09:00"
-  },
-  {
-    "source": "avnetwork",
-    "sourceName": "AVNetwork",
-    "title": "Christmas Audiences Take Flight with 'The Snowman' Thanks to Disguise",
-    "link": "https://www.avnetwork.com/news/christmas-audiences-take-flight-with-the-snowman-thanks-to-disguise",
-    "sourceDate": "2026-12-23",
-    "date": "2026-12-23",
-    "brand": "",
-    "company": "AVNetwork",
-    "category": "프로오디오",
-    "isDomestic": false,
-    "evidence": "An interactive journey just in time for the holidays.",
     "fetchedAt": "2026-12-24T04:04+09:00"
   }
 ]
